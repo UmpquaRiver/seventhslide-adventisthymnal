@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jesus, What a Friend for Sinners</title>
+    </titles>
+    <authors>
+      <author type="words">J. Wilbur Chapman</author>
+      <author type="music">Wayne Hooper</author>
+    </authors>
+    <copyright>Words public domain in the United States; melody public domain. Arrangement copyright © 1984 by Wayne Hooper</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="187"/>
+    </songbooks>
+    <comments>
+      <comment>Words: J. Wilbur Chapman, 1910 (1859-1918)</comment>
+      <comment>Music: From Wm. Moore's Columbian Harmony, 1825; Arr. by Wayne Hooper, 1984 (1920- )</comment>
+      <comment>Tune: HOLY MANNA</comment>
+      <comment>Meter: 8.7.8.7. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Jesus! what a <chord name="Gm/Bb"/>Friend <chord name="Dm"/>for <chord name="Gm"/>sin<chord name="C7sus4"/>ners!<br/><chord name="F"/>Jesus! Lov<chord name="Dm"/>er <chord name="Bb"/>of <chord name="C7"/>my <chord name="F"/>soul;<br/>Friends <chord name="C/E"/>may <chord name="Dm"/>fail <chord name="Dm7/C"/>me, <chord name="Bb"/>foes <chord name="F/A"/>as<chord name="Gm7"/>sail <chord name="F/A"/>me,<br/><chord name="C7/Bb"/>He, my <chord name="F/A"/>Sav<chord name="Dm"/>ior, <chord name="Dm7/C"/>makes <chord name="C7"/>me <chord name="F"/>whole.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="F"/>Hal<chord name="C7/G"/>le<chord name="F/A"/>lu<chord name="Gm/Bb"/>jah! <chord name="Am/C"/>what <chord name="Dm7"/>a <chord name="C7/E"/>Sav<chord name="F"/>ior!<br/>Hal<chord name="C7/Bb"/>le<chord name="F/A"/>lu<chord name="C7/G"/>jah! <chord name="Dm/F"/>what <chord name="G7/B"/>a <chord name="Csus4"/>Friend!<chord name="C"/><br/><chord name="F"/>Sav<chord name="C/E"/>ing, <chord name="Dm"/>help<chord name="Dm7/C"/>ing, <chord name="Bb"/>keep<chord name="F/A"/>ing, <chord name="Gm7"/>lov<chord name="F/A"/>ing,<br/><chord name="C"/>He <chord name="C7/Bb"/>is <chord name="F/A"/>with <chord name="Bb"/>me <chord name="Gm"/>to <chord name="C"/>the <chord name="F"/>end.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Jesus! what a <chord name="Gm/Bb"/>Strength <chord name="Dm"/>for <chord name="Gm"/>weak<chord name="C7sus4"/>ness!<br/><chord name="F"/>Let me hide <chord name="Dm"/>my<chord name="Bb"/>self <chord name="C7"/>in <chord name="F"/>Him;<br/>Tempt<chord name="C/E"/>ed, <chord name="Dm"/>tried, <chord name="Dm7/C"/>and <chord name="Bb"/>some<chord name="F/A"/>times <chord name="Gm7"/>fail<chord name="F/A"/>ing,<br/><chord name="C7/Bb"/>He, my <chord name="F/A"/>Strength, <chord name="Dm"/>my <chord name="Dm7/C"/>vic<chord name="C7"/>t'ry <chord name="F"/>wins.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Jesus! what a <chord name="Gm/Bb"/>Help <chord name="Dm"/>in <chord name="Gm"/>sor<chord name="C7sus4"/>row!<br/><chord name="F"/>While the bil<chord name="Dm"/>lows <chord name="Bb"/>o'er <chord name="C7"/>me <chord name="F"/>roll,<br/>E<chord name="C/E"/>ven <chord name="Dm"/>when <chord name="Dm7/C"/>my <chord name="Bb"/>heart <chord name="F/A"/>is <chord name="Gm7"/>break<chord name="F/A"/>ing,<br/><chord name="C7/Bb"/>He, my <chord name="F/A"/>Com<chord name="Dm"/>fort, <chord name="Dm7/C"/>helps <chord name="C7"/>my <chord name="F"/>soul.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Jesus! I do <chord name="Gm/Bb"/>now <chord name="Dm"/>re<chord name="Gm"/>ceive <chord name="C7sus4"/>Him,<br/><chord name="F"/>More than all <chord name="Dm"/>in <chord name="Bb"/>Him <chord name="C7"/>I <chord name="F"/>find,<br/>He <chord name="C/E"/>hath <chord name="Dm"/>grant<chord name="Dm7/C"/>ed <chord name="Bb"/>me <chord name="F/A"/>for<chord name="Gm7"/>give<chord name="F/A"/>ness,<br/><chord name="C7/Bb"/>I am <chord name="F/A"/>His, <chord name="Dm"/>and <chord name="Dm7/C"/>He <chord name="C7"/>is <chord name="F"/>mine.</lines>
+    </verse>
+  </lyrics>
+</song>

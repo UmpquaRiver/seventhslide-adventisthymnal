@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>I Vow to Thee, My Country</title>
+    </titles>
+    <authors>
+      <author type="words">Sir Cecil Spring-Rice</author>
+      <author type="music">Gustav Holst</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="648"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Sir Cecil Spring-Rice, 1918 (1859-1918) alt.</comment>
+      <comment>Music: THAXTED 13.13.13.13.13.13.; From The Planets, 1918; Gustav Holst (1874-1934)</comment>
+      <comment>Tune: THAXTED</comment>
+      <comment>Meter: 13.13.13.13.13.13.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>I <chord name="Eb"/>vow to <chord name="F7/C"/>thee, my <chord name="Bb/D"/>country, all <chord name="Eb"/>earthly things <chord name="F"/>a<chord name="Gm"/>bove,<br/><chord name="Dm/F"/>En<chord name="Eb"/>tire and <chord name="F7/C"/>whole and <chord name="Bb/D"/>perfect, the <chord name="Cm/Eb"/>service of my <chord name="Gm/Bb"/>love:<br/><chord name="Bb/D"/>The <chord name="F"/>love that <chord name="Gm"/>asks the <chord name="F/A"/>reason, <chord name="Bb/D"/>the <chord name="F"/>love that <chord name="Bb"/>stands the <chord name="Eb"/>test,<br/><chord name="Cm"/>That <chord name="Gm"/>lays up<chord name="Bb/F"/>on <chord name="Eb"/>the <chord name="Bb/D"/>al<chord name="Cm7"/>tar <chord name="Bb"/>the <chord name="Cm/Eb"/>dearest and <chord name="Gm/Bb"/>the <chord name="F/A"/>best;<br/><chord name="Dm/F"/>The <chord name="Eb"/>love that <chord name="F7/C"/>never <chord name="Bb/D"/>falters, the <chord name="Eb"/>love that pays <chord name="F"/>the <chord name="Gm"/>price,<br/><chord name="Dm/F"/>The <chord name="Eb"/>love that <chord name="F7/C"/>makes un<chord name="Bb/D"/>daunted the <chord name="Cm/Eb"/>final sacri<chord name="Bb"/>fice.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>And <chord name="Eb"/>there's an<chord name="F7/C"/>other <chord name="Bb/D"/>country, I've <chord name="Eb"/>heard of long <chord name="F"/>a<chord name="Gm"/>go,<br/><chord name="Dm/F"/>Most <chord name="Eb"/>dear to <chord name="F7/C"/>them that <chord name="Bb/D"/>love her, most <chord name="Cm/Eb"/>great to them that <chord name="Gm/Bb"/>know;<br/><chord name="Bb/D"/>We <chord name="F"/>may not <chord name="Gm"/>count her <chord name="F/A"/>armies, <chord name="Bb/D"/>we <chord name="F"/>may not <chord name="Bb"/>see her <chord name="Eb"/>King;<br/><chord name="Cm"/>Her <chord name="Gm"/>fortress <chord name="Bb/F"/>is <chord name="Eb"/>a <chord name="Bb/D"/>faithful <chord name="Cm7"/>heart, <chord name="Bb"/>her <chord name="Cm/Eb"/>pride is suf<chord name="Gm/Bb"/>fer<chord name="F/A"/>ing;<br/><chord name="Dm/F"/>And <chord name="Eb"/>one by <chord name="F7/C"/>one and <chord name="Bb/D"/>fervently we <chord name="Eb"/>pray for her <chord name="F"/>in<chord name="Gm"/>crease,<br/><chord name="Dm/F"/>And her <chord name="Eb"/>ways are <chord name="F7/C"/>ways of <chord name="Bb/D"/>gentleness and <chord name="Cm/Eb"/>all her paths are <chord name="Bb"/>peace.</lines>
+    </verse>
+  </lyrics>
+</song>

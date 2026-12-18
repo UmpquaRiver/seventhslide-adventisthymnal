@@ -1,6 +1,6 @@
-# Seventh-day Adventist Hymnal (1985): public-domain hymns
+# Seventh-day Adventist Hymnal (1985)
 
-359 hymns from the *Seventh-day Adventist Hymnal* (1985), one folder per hymn
+490 hymns from the *Seventh-day Adventist Hymnal* (1985), one folder per hymn
 (`001 - Praise to the Lord`), each with:
 
 - `.mid`: the hymnal's four-part harmony (soprano, alto, tenor, bass on separate tracks), with the words as MIDI lyrics, every stanza in order.
@@ -12,10 +12,12 @@ The notes and words were transcribed from the printed pages. The chords were wor
 
 ## What is included
 
-Only hymns in the public domain in the United States are included. Each hymn's credits and notices were read from its page. A hymn is left out if any of the following applies:
+Each hymn's credits and copyright notices were read from its page. Three groups are included:
 
-- The page prints a copyright or permission notice.
-- Any credited contribution (words, translation, music, arrangement) is dated after 1930.
-- A credited person was living when the hymnal was published.
+- **Public domain.** Every credited contribution (words, translation, music, arrangement) is out of copyright. Each file says "Public domain".
+- **Public domain in the United States.** Everything on the page was published in 1930 or earlier. Some of these are still under copyright in other countries, because a writer or composer died less than 70 years ago. The files say so.
+- **Arranged for this hymnal.** The words and melody are public domain, but the harmony (arrangement or accompaniment) was written for this hymnal in 1984. In one case (No. 615) it is the adaptation of the words. That part is still under copyright, and each file names the holder.
 
-Hymn numbers follow the hymnal. Numbers that are missing were left out for one of the reasons above.
+Songs whose words or tune were newly written for this hymnal are not included, and neither is anything under copyright from another source.
+
+Hymn numbers follow the hymnal. Missing numbers are hymns that fall outside these groups.

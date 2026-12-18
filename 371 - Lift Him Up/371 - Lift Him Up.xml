@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Lift Him Up</title>
+    </titles>
+    <authors>
+      <author type="words">May E. Warren</author>
+      <author type="music">D. S. Hakes</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="371"/>
+    </songbooks>
+    <comments>
+      <comment>Words: May E. Warren</comment>
+      <comment>Music: D. S. Hakes</comment>
+      <comment>Meter: 8.7.8.7.D. Ref.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>Lift Him up, 'tis He that bids you,<br/>Let the dying look and live;<br/><chord name="Bb7"/>To all weary, <chord name="Eb"/>thirsting sinners,<br/>Living <chord name="Bb/F"/>waters <chord name="F7"/>will He <chord name="Bb"/>give;<br/>And though <chord name="Bb7"/>once so <chord name="Eb/Bb"/>meek and lowly,<br/>Yet the <chord name="Bb7"/>Prince of <chord name="Eb/Bb"/>heaven <chord name="Bb"/>was <chord name="Eb"/>He;<br/>And the blind, who grope in darkness,<br/>Through the <chord name="Eb/Bb"/>blood of Christ <chord name="Bb7"/>shall <chord name="Eb"/>see.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Eb"/>Lift Him <chord name="Ab"/>up, the risen <chord name="Eb"/>Savior,<br/>High a<chord name="Bb"/>mid the <chord name="Eb/Bb"/>wait<chord name="Bb7"/>ing <chord name="Eb"/>throng;<br/>Lift Him <chord name="Ab"/>up, 'tis He that <chord name="Eb"/>speaketh,<br/>Now He <chord name="Eb/Bb"/>bids you flee <chord name="Bb7"/>from <chord name="Eb"/>wrong.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb"/>Lift Him up, this precious Savior,<br/>Let the multitude behold;<br/><chord name="Bb7"/>They with willing <chord name="Eb"/>hearts shall seek Him,<br/>He will <chord name="Bb/F"/>draw them <chord name="F7"/>to His <chord name="Bb"/>fold;<br/>They shall <chord name="Bb7"/>gather <chord name="Eb/Bb"/>from the wayside,<br/>Hastening <chord name="Bb7"/>on with <chord name="Eb/Bb"/>joy<chord name="Bb"/>ous <chord name="Eb"/>feet,<br/>They shall bear the cross of Jesus,<br/>And shall <chord name="Eb/Bb"/>find salva<chord name="Bb7"/>tion <chord name="Eb"/>sweet.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb"/>Lift Him up in all His glory,<br/>'Tis the Son of God on high;<br/><chord name="Bb7"/>Lift Him up, His <chord name="Eb"/>love shall<br/>draw them,<br/>E'en the <chord name="Bb/F"/>careless <chord name="F7"/>shall draw <chord name="Bb"/>nigh;<br/>Let them <chord name="Bb7"/>hear a<chord name="Eb/Bb"/>gain the story<br/>Of the <chord name="Bb7"/>cross, the <chord name="Eb/Bb"/>death <chord name="Bb"/>of <chord name="Eb"/>shame;<br/>And from tongue to tongue<br/>repeat it;<br/>Mighty <chord name="Eb/Bb"/>throngs shall bless<br/><chord name="Bb7"/>His <chord name="Eb"/>name.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Eb"/>O then lift Him up in singing,<br/>Lift the Savior up in prayer;<br/><chord name="Bb7"/>He, the glori<chord name="Eb"/>ous Redeemer,<br/>All the <chord name="Bb/F"/>sins of <chord name="F7"/>men did <chord name="Bb"/>bear;<br/>Yes, the <chord name="Bb7"/>young shall <chord name="Eb/Bb"/>bow<br/>before Him,<br/>And the <chord name="Bb7"/>old their <chord name="Eb/Bb"/>voic<chord name="Bb"/>es <chord name="Eb"/>raise;<br/>All the deaf shall hear hosannah;<br/>And the <chord name="Eb/Bb"/>dumb shall shout <chord name="Bb7"/>His <chord name="Eb"/>praise.</lines>
+    </verse>
+  </lyrics>
+</song>

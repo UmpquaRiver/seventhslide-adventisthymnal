@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Don't You See My Jesus Coming?</title>
+    </titles>
+    <authors>
+      <author type="music">Wayne Hooper</author>
+    </authors>
+    <copyright>Words and melody public domain. Arrangement copyright © 1984 by Wayne Hooper</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>D</key>
+    <verseOrder>v1 c v2 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="454"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Hymns and Spiritual Songs . . ., 1812; Millennial Harp, 1843</comment>
+      <comment>Music: C. C. Abbott's Pocket Companion, 1822; Arr. by Wayne Hooper, 1984 (1920-     )</comment>
+      <comment>Tune: WARRENTON</comment>
+      <comment>Meter: 8.7.8.7. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Don't you see my <chord name="G"/>Jesus com<chord name="D"/>ing,<br/>See Him come in <chord name="G"/>yon<chord name="A"/>der <chord name="D"/>cloud?<br/>With ten thousand <chord name="G"/>angels round <chord name="D"/>Him,<br/>How they do my <chord name="G"/>Je<chord name="A"/>sus <chord name="D"/>crowd!</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="D"/>I am bound for the <chord name="A"/>kingdom,<br/><chord name="A7/C#"/>Will you <chord name="D"/>go to glory with <chord name="A7/E"/>me?<br/><chord name="D/F#"/>Hal<chord name="G"/>le<chord name="A"/>lu<chord name="D/F#"/>jah! O <chord name="A7"/>praise ye the <chord name="D"/>Lord!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Don't you see the <chord name="G"/>saints ascend<chord name="D"/>ing,<br/>Hear them shouting <chord name="G"/>thro' <chord name="A"/>the <chord name="D"/>air.<br/>Jesus smiling, <chord name="G"/>trumpets sound<chord name="D"/>ing,<br/>Now His glory <chord name="G"/>they <chord name="A"/>shall <chord name="D"/>share.</lines>
+    </verse>
+  </lyrics>
+</song>

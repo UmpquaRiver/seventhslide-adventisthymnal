@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Mine Eyes Have Seen the Glory</title>
+    </titles>
+    <authors>
+      <author type="words">Julia Ward Howe</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="647"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Julia Ward Howe, 1861 (1819-1910) alt.</comment>
+      <comment>Music: BATTLE HYMN 15.15.15.6.Ref.; Arr. from camp meeting song</comment>
+      <comment>Tune: BATTLE HYMN</comment>
+      <comment>Meter: 15.15.15.6. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>Mine eyes have seen the glory of the coming of the Lord;<br/>He is <chord name="Eb"/>trampling out the vintage where the <chord name="Bb"/>grapes of wrath are stored;<br/>He has loosed the fateful lightning of His terrible swift sword;<br/>His <chord name="Eb"/>truth is <chord name="Bb/F"/>march<chord name="F"/>ing <chord name="Bb"/>on.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Bb"/>Glory! glory! Hallelujah!<br/><chord name="Eb"/>Glory! glory! Halle<chord name="Bb"/>lujah!<br/>Glory! glory! Hallelujah!<br/>His <chord name="Cm/Eb"/>truth is <chord name="Bb/F"/>march<chord name="F7"/>ing <chord name="Bb"/>on.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>He has sounded forth the trumpet that shall never call retreat;<br/>He is <chord name="Eb"/>sifting out the hearts of men be<chord name="Bb"/>fore His judgment seat;<br/>O be swift, my soul, to answer Him; be jubilant, my feet!<br/>Our <chord name="Eb"/>God is <chord name="Bb/F"/>march<chord name="F"/>ing <chord name="Bb"/>on.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>In the beauty of the lilies Christ was born across the sea,<br/>With a <chord name="Eb"/>glory in His bosom that trans<chord name="Bb"/>figures you and me;<br/>As He died to make men holy, let us live to make men free!<br/>While <chord name="Eb"/>God is <chord name="Bb/F"/>march<chord name="F"/>ing <chord name="Bb"/>on.</lines>
+    </verse>
+  </lyrics>
+</song>

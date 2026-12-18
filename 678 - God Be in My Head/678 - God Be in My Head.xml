@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>God Be in My Head</title>
+    </titles>
+    <authors>
+      <author type="music">H. Walford Davies</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">72</tempo>
+    <key>A</key>
+    <verseOrder>v1 v2</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="678"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Sarum Primer, 1558</comment>
+      <comment>Music: GOD BE IN MY HEAD Irregular; H. Walford Davies (1869-1941)</comment>
+      <comment>Tune: GOD BE IN MY HEAD</comment>
+      <comment>Meter: Irregular</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="A"/>God be in my <chord name="E"/>head,<br/>and in my <chord name="G#m"/>un<chord name="C#m/E"/>der<chord name="B7"/>stand<chord name="E"/>ing;<br/><chord name="A"/>God be in mine <chord name="E"/>eyes,<br/>and <chord name="G#m"/>in <chord name="C#m/E"/>my <chord name="B7"/>look<chord name="E"/>ing;<br/><chord name="A"/>God be in my <chord name="E"/>mouth,<br/>and <chord name="C#/E#"/>in <chord name="D/F#"/>my <chord name="C#7sus4"/>speak<chord name="C#7"/><chord name="F#m"/>ing;</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="A"/>God be in my <chord name="A7"/>heart,<br/><chord name="A7/G"/>and <chord name="D/F#"/>in my <chord name="A7sus4"/>think<chord name="A7"/><chord name="D"/>ing;<br/><chord name="A"/>God be at mine<chord name="A7"/> <chord name="D"/>end,<br/>and at <chord name="G/B"/>my <chord name="D"/>de<chord name="Esus4"/>part<chord name="E"/><chord name="A"/>ing.</lines>
+    </verse>
+  </lyrics>
+</song>

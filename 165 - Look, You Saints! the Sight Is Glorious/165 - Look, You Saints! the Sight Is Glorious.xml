@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Look, You Saints! the Sight Is Glorious</title>
+    </titles>
+    <authors>
+      <author type="words">Thomas Kelly</author>
+      <author type="music">William Owen</author>
+      <author type="music">Melvin West</author>
+    </authors>
+    <copyright>Words and melody public domain. Arrangement by Melvin West, 1984</copyright>
+    <tempo type="bpm">112</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="165"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Thomas Kelly (1769-1854) alt.</comment>
+      <comment>Music: William Owen (1814-1893); Arr. by Melvin West, 1984 (1930- )</comment>
+      <comment>Tune: BRYN CALFARIA</comment>
+      <comment>Meter: 8.7.8.7.4.4.4.7.7.</comment>
+      <comment>Time signature: 3/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Gm"/>Look, you saints, <chord name="D"/>the <chord name="Gm"/>sight is <chord name="Gm/D"/>glo<chord name="D"/>rious,<br/><chord name="Gm"/>See <chord name="F"/>the <chord name="Bb"/>Man <chord name="Cm7"/>of <chord name="Dsus4"/>sor<chord name="D"/>rows <chord name="Gm"/>now;<br/><chord name="D"/>From <chord name="D7/C"/>the <chord name="Gm/Bb"/>fight <chord name="D"/>re<chord name="Gm"/>turned vic<chord name="Gm/D"/>to<chord name="D"/>rious,<br/><chord name="Gm"/>Ev<chord name="F"/>ery <chord name="Bb"/>knee <chord name="Cm7"/>to <chord name="Dsus4"/>Him <chord name="D"/>shall <chord name="Gm"/>bow.<br/>Crown Him! Crown Him! <chord name="D/F#"/>Crown <chord name="Gm"/>Him!<br/><chord name="Cm"/>Crown <chord name="D"/>Him! <chord name="Gm"/>Crown <chord name="F"/>Him! <chord name="Bb"/>Crown Him!<br/><chord name="Cm7"/>Crowns <chord name="F"/>be<chord name="Bb"/>come <chord name="Eb"/>the <chord name="Cm/A"/>victor's <chord name="D"/>brow.<br/><chord name="Gm"/>Crowns <chord name="F"/>be<chord name="Bb"/>come <chord name="Cm7"/>the <chord name="Dsus4"/>vic<chord name="D"/>tor's <chord name="Gm"/>brow.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Gm"/>Crown the Sav<chord name="D"/>ior! <chord name="Gm"/>angels <chord name="Gm/D"/>crown <chord name="D"/>Him!<br/><chord name="Gm"/>Rich <chord name="F"/>the <chord name="Bb"/>tro<chord name="Cm7"/>phies <chord name="Dsus4"/>Je<chord name="D"/>sus <chord name="Gm"/>brings;<br/><chord name="D"/>On <chord name="D7/C"/>the <chord name="Gm/Bb"/>seat <chord name="D"/>of <chord name="Gm"/>power en<chord name="Gm/D"/>throne <chord name="D"/>Him<br/><chord name="Gm"/>While <chord name="F"/>the <chord name="Bb"/>vault <chord name="Cm7"/>of <chord name="Dsus4"/>heav<chord name="D"/>en <chord name="Gm"/>rings.<br/>Crown Him! Crown Him! <chord name="D/F#"/>Crown <chord name="Gm"/>Him!<br/><chord name="Cm"/>Crown <chord name="D"/>Him! <chord name="Gm"/>Crown <chord name="F"/>Him! <chord name="Bb"/>Crown Him!<br/><chord name="Cm7"/>Crown <chord name="F"/>the <chord name="Bb"/>Sav<chord name="Eb"/>ior, <chord name="Cm/A"/>King of <chord name="D"/>kings.<br/><chord name="Gm"/>Crown <chord name="F"/>the <chord name="Bb"/>Sav<chord name="Cm7"/>ior, <chord name="Dsus4"/>King <chord name="D"/>of <chord name="Gm"/>kings.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Gm"/>Sinners in <chord name="D"/>de<chord name="Gm"/>rision <chord name="Gm/D"/>crowned <chord name="D"/>Him,<br/><chord name="Gm"/>Mock<chord name="F"/>ing <chord name="Bb"/>thus <chord name="Cm7"/>the <chord name="Dsus4"/>Sav<chord name="D"/>ior's <chord name="Gm"/>claim;<br/><chord name="D"/>Saints <chord name="D7/C"/>and <chord name="Gm/Bb"/>an<chord name="D"/>gels <chord name="Gm"/>crowd a<chord name="Gm/D"/>round <chord name="D"/>Him,<br/><chord name="Gm"/>Own <chord name="F"/>His <chord name="Bb"/>ti<chord name="Cm7"/>tle, <chord name="Dsus4"/>praise <chord name="D"/>His <chord name="Gm"/>name.<br/>Crown Him! Crown Him! <chord name="D/F#"/>Crown <chord name="Gm"/>Him!<br/><chord name="Cm"/>Crown <chord name="D"/>Him! <chord name="Gm"/>Crown <chord name="F"/>Him! <chord name="Bb"/>Crown Him!<br/><chord name="Cm7"/>Spread <chord name="F"/>a<chord name="Bb"/>broad <chord name="Eb"/>the <chord name="Cm/A"/>victor's <chord name="D"/>fame!<br/><chord name="Gm"/>Spread <chord name="F"/>a<chord name="Bb"/>broad <chord name="Cm7"/>the <chord name="Dsus4"/>vic<chord name="D"/>tor's <chord name="Gm"/>fame!</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Gm"/>Hark! those bursts <chord name="D"/>of <chord name="Gm"/>accla<chord name="Gm/D"/>ma<chord name="D"/>tion!<br/><chord name="Gm"/>Hark! <chord name="F"/>those <chord name="Bb"/>loud <chord name="Cm7"/>tri<chord name="Dsus4"/>um<chord name="D"/>phant <chord name="Gm"/>chords!<br/><chord name="D"/>Je<chord name="D7/C"/>sus <chord name="Gm/Bb"/>takes <chord name="D"/>the <chord name="Gm"/>highest <chord name="Gm/D"/>sta<chord name="D"/>tion;<br/><chord name="Gm"/>Oh, <chord name="F"/>what <chord name="Bb"/>joy <chord name="Cm7"/>the <chord name="Dsus4"/>sight <chord name="D"/>af<chord name="Gm"/>fords!<br/>Crown Him! Crown Him! <chord name="D/F#"/>Crown <chord name="Gm"/>Him!<br/><chord name="Cm"/>Crown <chord name="D"/>Him! <chord name="Gm"/>Crown <chord name="F"/>Him! <chord name="Bb"/>Crown Him!<br/><chord name="Cm7"/>King <chord name="F"/>of <chord name="Bb"/>kings <chord name="Eb"/>and <chord name="Cm/A"/>Lord of <chord name="D"/>lords!<br/><chord name="Gm"/>King <chord name="F"/>of <chord name="Bb"/>kings <chord name="Cm7"/>and <chord name="Dsus4"/>Lord <chord name="D"/>of <chord name="Gm"/>lords!</lines>
+    </verse>
+  </lyrics>
+</song>

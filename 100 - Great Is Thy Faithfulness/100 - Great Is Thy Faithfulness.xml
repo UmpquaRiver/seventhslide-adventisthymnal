@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Great Is Thy Faithfulness</title>
+    </titles>
+    <authors>
+      <author type="words">Thomas O. Chisholm</author>
+      <author type="music">William M. Runyan</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">88</tempo>
+    <key>Db</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="100"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Thomas O. Chisholm, 1923 (1866-1960)</comment>
+      <comment>Music: William M. Runyan, 1925 (1870-1957)</comment>
+      <comment>Tune: FAITHFULNESS</comment>
+      <comment>Meter: 11.10.11.10. Ref.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>Great is Thy <chord name="Gb"/>faithfulness,<br/><chord name="Ab7"/>O God my <chord name="Gb/Db"/>Fa<chord name="Db"/>ther,<br/><chord name="Gb"/>There is no <chord name="Db/F"/>shadow of <chord name="Eb/Bb"/>turn<chord name="Bb7"/>ing <chord name="Eb7"/>with <chord name="Ab"/>Thee;<br/><chord name="Ab7"/>Thou changest <chord name="Db"/>not,<br/>Thy compas<chord name="Ebm"/>sions, <chord name="Db/F"/>they <chord name="Gb"/>fail not;<br/><chord name="Gdim7"/>As <chord name="C/G"/>Thou <chord name="Gdim7"/>hast <chord name="Db/Ab"/>been Thou forever <chord name="Ab7"/>wilt <chord name="Db"/>be.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Ab"/>Great is Thy <chord name="Gb/Db"/>faithful<chord name="Db"/>ness!<br/><chord name="Bb7"/>Great is Thy <chord name="Abm/Eb"/>faithful<chord name="Ebm"/>ness!<br/><chord name="Ab7"/>Morning by <chord name="Db"/>morning new <chord name="Ab/Eb"/>mercies <chord name="Eb7"/>I <chord name="Ab"/>see;<br/><chord name="Ab7"/>All I have <chord name="Db"/>needed Thy hand <chord name="Ebm"/>hath <chord name="Db/F"/>pro<chord name="Gb"/>vided,<br/><chord name="Gdim7"/>Great <chord name="C/G"/>is <chord name="Gdim7"/>Thy <chord name="Db/Ab"/>faithfulness! Lord <chord name="Ab7"/>unto <chord name="Db"/>me!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>Summer and <chord name="Gb"/>winter,<br/>and <chord name="Ab7"/>springtime and <chord name="Gb/Db"/>har<chord name="Db"/>vest,<br/><chord name="Gb"/>Sun, moon, and <chord name="Db/F"/>stars in their <chord name="Eb/Bb"/>cours<chord name="Bb7"/>es <chord name="Eb7"/>a<chord name="Ab"/>bove,<br/><chord name="Ab7"/>Join with all <chord name="Db"/>nature in man<chord name="Ebm"/>i<chord name="Db/F"/>fold <chord name="Gb"/>witness<br/><chord name="Gdim7"/>To <chord name="C/G"/>Thy <chord name="Gdim7"/>great <chord name="Db/Ab"/>faithfulness, mercy, <chord name="Ab7"/>and <chord name="Db"/>love.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>Pardon for <chord name="Gb"/>sin and a <chord name="Ab7"/>peace that en<chord name="Gb/Db"/>dur<chord name="Db"/>eth,<br/><chord name="Gb"/>Thy own dear <chord name="Db/F"/>presence to <chord name="Eb/Bb"/>cheer <chord name="Bb7"/>and<br/><chord name="Eb7"/>to <chord name="Ab"/>guide;<br/><chord name="Ab7"/>Strength for to<chord name="Db"/>day and bright hope <chord name="Ebm"/>for <chord name="Db/F"/>to<chord name="Gb"/>morrow,<br/><chord name="Gdim7"/>Bless<chord name="C/G"/>ings <chord name="Gdim7"/>all <chord name="Db/Ab"/>mine, with ten<br/>thousand <chord name="Ab7"/>be<chord name="Db"/>side.</lines>
+    </verse>
+  </lyrics>
+</song>

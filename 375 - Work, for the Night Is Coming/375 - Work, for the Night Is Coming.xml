@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Work, for the Night Is Coming</title>
+    </titles>
+    <authors>
+      <author type="words">Anna L. Coghill</author>
+      <author type="music">Lowell Mason</author>
+      <author type="music">Melvin West</author>
+    </authors>
+    <copyright>Words and melody public domain. Arrangement copyright © 1984 by Melvin West</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="375"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Mrs. Anna L. Coghill, 1854 (1836-1907) alt.</comment>
+      <comment>Music: Lowell Mason, 1864 (1792-1872); Arr. by Melvin West, 1984 (1930-     )</comment>
+      <comment>Tune: WORK SONG</comment>
+      <comment>Meter: 7.6.7.5.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>Work, for the night is <chord name="Ab"/>com<chord name="Eb"/>ing;<br/>Work through the <chord name="Cm"/>morn<chord name="Bb"/>ing <chord name="Eb"/>hours;<br/>Work while the dew <chord name="Eb7"/>is <chord name="Ab"/>spark<chord name="Eb"/>ling;<br/>Work <chord name="Ab"/>'mid <chord name="Eb/Bb"/>spring<chord name="Bb7"/>ing <chord name="Eb"/>flowers;<br/><chord name="Bb"/>Work while the <chord name="Fm/Ab"/>day <chord name="C7/G"/>grows <chord name="Fm"/>bright<chord name="Bb"/>er,<br/><chord name="Eb"/>Under the <chord name="Cm"/>glow<chord name="F7"/>ing <chord name="Bb"/>sun;<br/><chord name="Eb"/>Work, for the night <chord name="Eb7/G"/>is <chord name="Ab"/>com<chord name="Eb"/>ing,<br/><chord name="Cm"/>When <chord name="Ab"/>man's <chord name="Eb/Bb"/>work <chord name="Bb"/>is <chord name="Eb"/>done.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb"/>Work, for the night is <chord name="Ab"/>com<chord name="Eb"/>ing;<br/>Work through the <chord name="Cm"/>sun<chord name="Bb"/>ny <chord name="Eb"/>noon;<br/>Fill brightest hours <chord name="Eb7"/>with <chord name="Ab"/>la<chord name="Eb"/>bor,<br/>Rest <chord name="Ab"/>comes <chord name="Eb/Bb"/>sure <chord name="Bb7"/>and <chord name="Eb"/>soon;<br/><chord name="Bb"/>Give every <chord name="Fm/Ab"/>fly<chord name="C7/G"/>ing <chord name="Fm"/>min<chord name="Bb"/>ute<br/><chord name="Eb"/>Something to <chord name="Cm"/>keep <chord name="F7"/>in <chord name="Bb"/>store;<br/><chord name="Eb"/>Work, for the night <chord name="Eb7/G"/>is <chord name="Ab"/>com<chord name="Eb"/>ing,<br/><chord name="Cm"/>When <chord name="Ab"/>man <chord name="Eb/Bb"/>works <chord name="Bb"/>no <chord name="Eb"/>more.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb"/>Work, for the night is <chord name="Ab"/>com<chord name="Eb"/>ing:<br/>Under the <chord name="Cm"/>sun<chord name="Bb"/>set <chord name="Eb"/>skies,<br/>While their bright tints <chord name="Eb7"/>are <chord name="Ab"/>glow<chord name="Eb"/>ing,<br/>Work <chord name="Ab"/>for <chord name="Eb/Bb"/>day<chord name="Bb7"/>light <chord name="Eb"/>flies;<br/><chord name="Bb"/>Work till the <chord name="Fm/Ab"/>last <chord name="C7/G"/>beam <chord name="Fm"/>fad<chord name="Bb"/>eth,<br/><chord name="Eb"/>Fadeth to <chord name="Cm"/>shine <chord name="F7"/>no <chord name="Bb"/>more;<br/><chord name="Eb"/>Work, for the Lord <chord name="Eb7/G"/>is <chord name="Ab"/>com<chord name="Eb"/>ing,<br/><chord name="Cm"/>When <chord name="Ab"/>man's <chord name="Eb/Bb"/>work <chord name="Bb"/>is <chord name="Eb"/>o'er.</lines>
+    </verse>
+  </lyrics>
+</song>

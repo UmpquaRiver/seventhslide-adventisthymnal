@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>'Tis Almost Time for the Lord to Come</title>
+    </titles>
+    <authors>
+      <author type="words">G. W. Sederquist</author>
+      <author type="music">G. W. Sederquist</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Db</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="212"/>
+    </songbooks>
+    <comments>
+      <comment>Words: G. W. Sederquist, c. 1902</comment>
+      <comment>Music: G. W. Sederquist</comment>
+      <comment>Meter: 9.6.8.9. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>'Tis almost time for the <chord name="Gb"/>Lord to come,<br/>I <chord name="Db"/>hear the people <chord name="Ab"/>say;<br/>The <chord name="Db"/>stars of heaven are <chord name="Gb"/>growing dim,<br/>It <chord name="Db"/>must <chord name="Db/Ab"/>be the breaking of <chord name="Ab7"/>the <chord name="Db"/>day.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Db"/>O it must be the breaking of the day!<br/><chord name="Ab7"/>O it must be the breaking of the <chord name="Db"/>day!<br/>The night is almost gone, The <chord name="Gb"/>day is coming <chord name="Db"/>on;<br/>O it must be the <chord name="Ab7"/>breaking of the <chord name="Db"/>day!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>The signs foretold in the <chord name="Gb"/>sun and moon,<br/>In <chord name="Db"/>earth and sea and <chord name="Ab"/>sky,<br/>A<chord name="Db"/>loud proclaim to <chord name="Gb"/>all mankind,<br/>The <chord name="Db"/>coming <chord name="Db/Ab"/>of the Master draw<chord name="Ab7"/>eth <chord name="Db"/>nigh.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>It must be time for the <chord name="Gb"/>waiting church<br/>To <chord name="Db"/>cast her pride a<chord name="Ab"/>way,<br/>With <chord name="Db"/>girded loins and <chord name="Gb"/>burning lamps,<br/>To <chord name="Db"/>look <chord name="Db/Ab"/>for the breaking of <chord name="Ab7"/>the <chord name="Db"/>day.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>Go quickly out in the <chord name="Gb"/>streets and lanes<br/>And <chord name="Db"/>in the broad high<chord name="Ab"/>way,<br/>And <chord name="Db"/>call the maimed, the <chord name="Gb"/>halt, and blind,<br/>To be <chord name="Db"/>ready <chord name="Db/Ab"/>for the breaking of <chord name="Ab7"/>the <chord name="Db"/>day.</lines>
+    </verse>
+  </lyrics>
+</song>

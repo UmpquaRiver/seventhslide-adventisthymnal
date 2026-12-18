@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Ye Watchers and Ye Holy Ones</title>
+    </titles>
+    <authors>
+      <author type="words">Athelstan Riley</author>
+      <author type="music">Ralph Vaughan Williams</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">112</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="91"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Athelstan Riley, 1906 (1858-1945)</comment>
+      <comment>Music: Geistliche Kirchengesänge, Köln, 1623; Arr. by Ralph Vaughan Williams (1872-1958)</comment>
+      <comment>Tune: LASST UNS ERFREUEN</comment>
+      <comment>Meter: 8.8.8.8.8. Alleluias</comment>
+      <comment>Time signature: 3/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>Ye watchers and ye <chord name="Cm"/>ho<chord name="Fm7"/>ly <chord name="Eb/Bb"/>ones,<chord name="Bb"/><br/><chord name="Eb/G"/>Bright seraphs, cheru<chord name="Cm"/>bim <chord name="Fm7"/>and <chord name="Eb/Bb"/>thrones,<chord name="Bb"/><br/><chord name="Eb/G"/>Raise the <chord name="Ab"/>glad <chord name="Eb"/>strain, <chord name="Cm"/>Alle<chord name="F"/>lu<chord name="Bb"/>ia!<br/><chord name="Eb/G"/>Cry out, do<chord name="Cm"/>min<chord name="Bb7/D"/>ions, <chord name="Eb"/>prince<chord name="Ab/C"/>doms, <chord name="Bbsus4"/>powers,<chord name="Bb"/><br/><chord name="Eb/G"/>Virtues, archan<chord name="Ab/C"/>gels, angels' <chord name="Eb/G"/>choirs,</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Ab/C"/>Alle<chord name="Bb7/Ab"/>lu<chord name="Eb/G"/>ia, <chord name="Fm7"/>Alle<chord name="Bb7"/>lu<chord name="Cm"/>ia, Alle<chord name="F"/>lu<chord name="Bb"/>ia,<br/><chord name="Cm"/>Allelu<chord name="Bb/D"/>ia,<chord name="C7/E"/> <chord name="Fm"/>Alle<chord name="Bb7"/>lu<chord name="Eb"/>ia!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb"/>O higher than the <chord name="Cm"/>cher<chord name="Fm7"/>u<chord name="Eb/Bb"/>bim,<chord name="Bb"/><br/><chord name="Eb/G"/>More glorious than the <chord name="Cm"/>ser<chord name="Fm7"/>a<chord name="Eb/Bb"/>phim,<chord name="Bb"/><br/><chord name="Eb/G"/>Lead their <chord name="Ab"/>prais<chord name="Eb"/>es, <chord name="Cm"/>Alle<chord name="F"/>lu<chord name="Bb"/>ia!<br/><chord name="Eb/G"/>Thou bearer <chord name="Cm"/>of <chord name="Bb7/D"/>the e<chord name="Eb"/>ter<chord name="Ab/C"/>nal <chord name="Bbsus4"/>Word,<chord name="Bb"/><br/><chord name="Eb/G"/>Most gracious, mag<chord name="Ab/C"/>nify the <chord name="Eb/G"/>Lord.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb"/>O friends, in gladness <chord name="Cm"/>let <chord name="Fm7"/>us <chord name="Eb/Bb"/>sing,<chord name="Bb"/><br/><chord name="Eb/G"/>Supernal anthems <chord name="Cm"/>ech<chord name="Fm7"/>o<chord name="Eb/Bb"/>ing,<chord name="Bb"/><br/><chord name="Eb/G"/>Alle<chord name="Ab"/>lu<chord name="Eb"/>ia, <chord name="Cm"/>Alle<chord name="F"/>lu<chord name="Bb"/>ia!<br/><chord name="Eb/G"/>To God the <chord name="Cm"/>Fa<chord name="Bb7/D"/>ther, <chord name="Eb"/>God <chord name="Ab/C"/>the <chord name="Bbsus4"/>Son,<chord name="Bb"/><br/><chord name="Eb/G"/>And God the Spir<chord name="Ab/C"/>it, Three in <chord name="Eb/G"/>One.</lines>
+    </verse>
+  </lyrics>
+</song>

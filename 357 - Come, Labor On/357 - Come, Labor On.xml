@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Come, Labor On</title>
+    </titles>
+    <authors>
+      <author type="words">Jane L. Borthwick</author>
+      <author type="music">T. Tertius Noble</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>Ab</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="357"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Jane L. Borthwick, 1863 (1813-1897) alt.</comment>
+      <comment>Music: T. Tertius Noble, 1916 (1867-1953)</comment>
+      <comment>Tune: ORA LABORA</comment>
+      <comment>Meter: 4.10.10.10.4.</comment>
+      <comment>Time signature: 4/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Ab"/>Come, <chord name="Db"/>la<chord name="Eb"/>bor <chord name="Ab"/>on.<br/><chord name="Fm"/>Who <chord name="Cm"/>dares <chord name="Db"/>stand <chord name="Eb"/>i<chord name="Fm"/>dle<chord name="Fm7/Eb"/> <chord name="Db"/>on <chord name="Bbm"/>the <chord name="Ab/C"/>har<chord name="Db"/>vest <chord name="Ab"/>plain<br/><chord name="Fm"/>While all <chord name="Fm7/Eb"/>a<chord name="G7/D"/>round <chord name="Db7"/>him <chord name="C7sus4"/>waves the <chord name="C7"/>golden <chord name="Fm"/>grain?<chord name="Fm7/Eb"/><br/><chord name="Db"/>And <chord name="Eb7/Db"/>to each <chord name="Ab/C"/>ser<chord name="Eb7/Bb"/>vant <chord name="Fm/Ab"/>does the Mas<chord name="Eb"/>ter <chord name="Ab"/>say,<br/><chord name="Ab7/Gb"/>"Go <chord name="Db/F"/>work<chord name="Bbm7"/><chord name="Eb7"/> to<chord name="Ab"/>day."</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Ab"/>Come, <chord name="Db"/>la<chord name="Eb"/>bor <chord name="Ab"/>on.<br/><chord name="Fm"/>Claim <chord name="Cm"/>the <chord name="Db"/>high <chord name="Eb"/>call<chord name="Fm"/>ing<chord name="Fm7/Eb"/> <chord name="Db"/>an<chord name="Bbm"/>gels <chord name="Ab/C"/>can<chord name="Db"/>not <chord name="Ab"/>share;<br/><chord name="Fm"/>To young <chord name="Fm7/Eb"/>and <chord name="G7/D"/>old <chord name="Db7"/>the <chord name="C7sus4"/>gospel <chord name="C7"/>gladness <chord name="Fm"/>bear;<chord name="Fm7/Eb"/><br/><chord name="Db"/>Re<chord name="Eb7/Db"/>deem the <chord name="Ab/C"/>time; <chord name="Eb7/Bb"/>its <chord name="Fm/Ab"/>hours too swift<chord name="Eb"/>ly <chord name="Ab"/>fly.<br/><chord name="Ab7/Gb"/>The <chord name="Db/F"/>night<chord name="Bbm7"/><chord name="Eb7"/> draws <chord name="Ab"/>nigh.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Ab"/>Come, <chord name="Db"/>la<chord name="Eb"/>bor <chord name="Ab"/>on.<br/><chord name="Fm"/>No <chord name="Cm"/>time <chord name="Db"/>for <chord name="Eb"/>rest; <chord name="Fm"/>till<chord name="Fm7/Eb"/> <chord name="Db"/>glows <chord name="Bbm"/>the <chord name="Ab/C"/>west<chord name="Db"/>ern <chord name="Ab"/>sky,<br/><chord name="Fm"/>Till the <chord name="Fm7/Eb"/>long <chord name="G7/D"/>shad<chord name="Db7"/>ows <chord name="C7sus4"/>o'er our <chord name="C7"/>pathway <chord name="Fm"/>lie,<chord name="Fm7/Eb"/><br/><chord name="Db"/>And <chord name="Eb7/Db"/>a glad <chord name="Ab/C"/>sound <chord name="Eb7/Bb"/>comes <chord name="Fm/Ab"/>with the set<chord name="Eb"/>ting <chord name="Ab"/>sun,<br/><chord name="Ab7/Gb"/>"Well <chord name="Db/F"/>done,<chord name="Bbm7"/><chord name="Eb7"/> well <chord name="Ab"/>done!"</lines>
+    </verse>
+  </lyrics>
+</song>

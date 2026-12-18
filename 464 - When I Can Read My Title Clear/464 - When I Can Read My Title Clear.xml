@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>When I Can Read My Title Clear</title>
+    </titles>
+    <authors>
+      <author type="words">Isaac Watts</author>
+      <author type="music">Wayne Hooper</author>
+    </authors>
+    <copyright>Words and melody public domain. Arrangement copyright © 1984 by Wayne Hooper</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="464"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Isaac Watts, 1707 (1674-1748)</comment>
+      <comment>Music: Traditional American melody; Arr. by Wayne Hooper, 1984 (1920-     )</comment>
+      <comment>Tune: PISGAH</comment>
+      <comment>Meter: 8.6.8.6.6.6.8.6.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>When I <chord name="Am7"/>can <chord name="G/B"/>read my <chord name="C"/>title <chord name="Em"/>clear<br/>To <chord name="Bm"/>man<chord name="G"/>sions <chord name="C"/>in the <chord name="G/D"/>skies<chord name="D"/><br/><chord name="C/D"/>I'll <chord name="G"/>bid <chord name="Bm7/F#"/>fare<chord name="Em7"/>well <chord name="Bm/D"/>to <chord name="C"/>ev<chord name="F#dim7/C"/>ery <chord name="G/B"/>fear,<br/>And <chord name="Am7"/>wipe my <chord name="D7"/>weeping <chord name="G"/>eyes;<br/>And wipe <chord name="Am7"/>my <chord name="G/B"/>weeping <chord name="C"/>eyes,<chord name="Em"/><br/>And <chord name="Bm"/>wipe <chord name="G"/>my <chord name="C"/>weeping <chord name="A7"/>eyes,<chord name="D"/><br/><chord name="C/D"/>I'll <chord name="G"/>bid <chord name="Bm7/F#"/>fare<chord name="Em7"/>well <chord name="Bm/D"/>to <chord name="C"/>ev<chord name="F#dim7/C"/>ery <chord name="G/B"/>fear,<br/>And <chord name="Am7"/>wipe my <chord name="D7"/>weeping <chord name="G"/>eyes.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Should earth <chord name="Am7"/>a<chord name="G/B"/>gainst my <chord name="C"/>soul en<chord name="Em"/>gage,<br/>And <chord name="Bm"/>fi<chord name="G"/>ery <chord name="C"/>darts be <chord name="G/D"/>hurled,<chord name="D"/><br/><chord name="C/D"/>Then <chord name="G"/>I <chord name="Bm7/F#"/>can <chord name="Em7"/>smile <chord name="Bm/D"/>at <chord name="C"/>Sa<chord name="F#dim7/C"/>tan's <chord name="G/B"/>rage,<br/>And <chord name="Am7"/>face a <chord name="D7"/>frowning <chord name="G"/>world;<br/>And face <chord name="Am7"/>a <chord name="G/B"/>frowning <chord name="C"/>world,<chord name="Em"/><br/>And <chord name="Bm"/>face <chord name="G"/>a <chord name="C"/>frowning <chord name="A7"/>world,<chord name="D"/><br/><chord name="C/D"/>Then <chord name="G"/>I <chord name="Bm7/F#"/>can <chord name="Em7"/>smile <chord name="Bm/D"/>at <chord name="C"/>Sa<chord name="F#dim7/C"/>tan's <chord name="G/B"/>rage,<br/>And <chord name="Am7"/>face a <chord name="D7"/>frowning <chord name="G"/>world.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Let cares <chord name="Am7"/>like <chord name="G/B"/>a wild <chord name="C"/>deluge <chord name="Em"/>come,<br/>And <chord name="Bm"/>storms <chord name="G"/>of <chord name="C"/>sorrow <chord name="G/D"/>fall!<chord name="D"/><br/><chord name="C/D"/>May <chord name="G"/>I <chord name="Bm7/F#"/>but <chord name="Em7"/>safe<chord name="Bm/D"/>ly <chord name="C"/>reach <chord name="F#dim7/C"/>my <chord name="G/B"/>home,<br/>My <chord name="Am7"/>God, my <chord name="D7"/>heav'n, my <chord name="G"/>all;<br/>My God, <chord name="Am7"/>my <chord name="G/B"/>heav'n, my <chord name="C"/>all,<chord name="Em"/><br/>My <chord name="Bm"/>God, <chord name="G"/>my <chord name="C"/>heav'n, my <chord name="A7"/>all,<chord name="D"/><br/><chord name="C/D"/>May <chord name="G"/>I <chord name="Bm7/F#"/>but <chord name="Em7"/>safe<chord name="Bm/D"/>ly <chord name="C"/>reach <chord name="F#dim7/C"/>my <chord name="G/B"/>home,<br/>My <chord name="Am7"/>God, my <chord name="D7"/>heav'n, my <chord name="G"/>all.</lines>
+    </verse>
+  </lyrics>
+</song>

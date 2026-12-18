@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Come, You Faithful</title>
+    </titles>
+    <authors>
+      <author type="words">John of Damascus</author>
+      <author type="translation" lang="en">John M. Neale</author>
+      <author type="music">Arthur S. Sullivan</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="169"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John of Damascus, 8th century; Tr. by John M. Neale, 1859 (1818-1866)</comment>
+      <comment>Music: Arthur S. Sullivan, 1872 (1842-1900)</comment>
+      <comment>Tune: ST. KEVIN</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Come, you faithful, raise <chord name="C7/G"/>the <chord name="F/A"/>strain<br/><chord name="Dm"/>Of <chord name="C"/>tri<chord name="F"/>um<chord name="Gm/Bb"/>phant <chord name="F/C"/>glad<chord name="C"/>ness;<br/><chord name="G7/D"/>God has <chord name="G7/F"/>brought His <chord name="C/E"/>people <chord name="Am"/>forth<br/><chord name="C/G"/>Into <chord name="G7"/>joy from <chord name="C"/>sadness.<br/><chord name="C7"/>Now rejoice, Je<chord name="F"/>ru<chord name="C"/>sa<chord name="F"/>lem,<br/><chord name="D"/>And with <chord name="Gm"/>true <chord name="Bb"/>af<chord name="F/C"/>fec<chord name="C"/>tion<br/><chord name="F"/>Welcome in unwearied <chord name="F7/A"/>strains<br/><chord name="Bb"/>Jesus' <chord name="F/A"/>res<chord name="Gm7"/>ur<chord name="C7"/>rec<chord name="F"/>tion.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>'Tis the spring of souls <chord name="C7/G"/>to<chord name="F/A"/>day;<br/><chord name="Dm"/>Christ <chord name="C"/>has <chord name="F"/>burst <chord name="Gm/Bb"/>His <chord name="F/C"/>pris<chord name="C"/>on;<br/><chord name="G7/D"/>From the <chord name="G7/F"/>frost and <chord name="C/E"/>gloom of <chord name="Am"/>death<br/><chord name="C/G"/>Light and <chord name="G7"/>life have <chord name="C"/>risen.<br/><chord name="C7"/>All the winter <chord name="F"/>of <chord name="C"/>our <chord name="F"/>sins,<br/><chord name="D"/>Long and <chord name="Gm"/>dark, <chord name="Bb"/>is <chord name="F/C"/>fly<chord name="C"/>ing<br/><chord name="F"/>From His light, to whom we <chord name="F7/A"/>give<br/><chord name="Bb"/>Thanks and <chord name="F/A"/>praise <chord name="Gm7"/>un<chord name="C7"/>dy<chord name="F"/>ing.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>"Alleluia!" now <chord name="C7/G"/>we <chord name="F/A"/>cry<br/><chord name="Dm"/>To <chord name="C"/>our <chord name="F"/>King <chord name="Gm/Bb"/>im<chord name="F/C"/>mor<chord name="C"/>tal,<br/><chord name="G7/D"/>Who, tri<chord name="G7/F"/>umphant, <chord name="C/E"/>burst the <chord name="Am"/>bars<br/><chord name="C/G"/>Of the <chord name="G7"/>tomb's dark <chord name="C"/>portal;<br/><chord name="C7"/>"Alleluia!" <chord name="F"/>with <chord name="C"/>the <chord name="F"/>Son,<br/><chord name="D"/>God the <chord name="Gm"/>Fa<chord name="Bb"/>ther <chord name="F/C"/>prais<chord name="C"/>ing;<br/><chord name="F"/>"Alleluia!" yet a<chord name="F7/A"/>gain<br/><chord name="Bb"/>To the <chord name="F/A"/>Spir<chord name="Gm7"/>it <chord name="C7"/>rais<chord name="F"/>ing.</lines>
+    </verse>
+  </lyrics>
+</song>

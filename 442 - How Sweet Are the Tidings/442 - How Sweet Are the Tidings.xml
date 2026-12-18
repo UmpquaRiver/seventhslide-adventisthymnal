@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>How Sweet Are the Tidings</title>
+    </titles>
+    <authors>
+      <author type="music">John R. Thomas</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Db</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="442"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Anon.</comment>
+      <comment>Music: Arranged from John R. Thomas, 1858</comment>
+      <comment>Tune: BONNIE ELOISE</comment>
+      <comment>Meter: 12.8.12.8. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>How sweet are the tidings that greet the <chord name="Bbm"/>pil<chord name="Ab"/>grim's <chord name="Db"/>ear,<br/>As he wanders in <chord name="Bbm"/>exile from <chord name="Ab"/>home!<br/><chord name="Db"/>Soon, soon will the Savior in glo<chord name="Bbm"/>ry <chord name="Ab"/>ap<chord name="Db"/>pear,<br/><chord name="Gb"/>And <chord name="Db/Ab"/>soon <chord name="Ab7"/>will the king<chord name="Db/Ab"/>dom<chord name="Ab7"/> <chord name="Db"/>come.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Db"/>He's <chord name="Gb"/>coming, coming, com<chord name="Db"/>ing soon I know,<br/>Coming back to this <chord name="Bbm"/>earth a<chord name="Ab"/>gain;<br/><chord name="Db"/>And the weary <chord name="Gb"/>pilgrims <chord name="Db"/>will to <chord name="Bbm"/>glo<chord name="Ab"/>ry <chord name="Db"/>go,<br/><chord name="Gb"/>When the <chord name="Db/Ab"/>Sav<chord name="Ab7"/>ior comes <chord name="Db/Ab"/>to<chord name="Ab7"/> <chord name="Db"/>reign.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>The mossy old graves where the pil<chord name="Bbm"/>grims<chord name="Ab"/> <chord name="Db"/>sleep<br/>Shall be open as <chord name="Bbm"/>wide as be<chord name="Ab"/>fore,<br/><chord name="Db"/>And the millions that sleep in the might<chord name="Bbm"/>y<chord name="Ab"/> <chord name="Db"/>deep<br/><chord name="Gb"/>Shall <chord name="Db/Ab"/>live <chord name="Ab7"/>on this earth <chord name="Db/Ab"/>once<chord name="Ab7"/> <chord name="Db"/>more.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>There we'll meet ne'er to part in our happy <chord name="Bbm"/>E<chord name="Ab"/>den <chord name="Db"/>home,<br/>Sweet songs of re<chord name="Bbm"/>demption we'll <chord name="Ab"/>sing;<br/><chord name="Db"/>From the north, from the south, all the ran<chord name="Bbm"/>somed <chord name="Ab"/>shall <chord name="Db"/>come,<br/><chord name="Gb"/>And <chord name="Db/Ab"/>wor<chord name="Ab7"/>ship our heaven<chord name="Db/Ab"/>ly<chord name="Ab7"/> <chord name="Db"/>King.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>Hallelujah, Amen! hallelu<chord name="Bbm"/>jah <chord name="Ab"/>a<chord name="Db"/>gain!<br/>Soon, if faithful, we <chord name="Bbm"/>all shall be <chord name="Ab"/>there;<br/><chord name="Db"/>O, be watchful, be hopeful, be joy<chord name="Bbm"/>ful <chord name="Ab"/>till <chord name="Db"/>then,<br/><chord name="Gb"/>And a <chord name="Db/Ab"/>crown <chord name="Ab7"/>of bright glo<chord name="Db/Ab"/>ry <chord name="Ab7"/>we'll <chord name="Db"/>wear.</lines>
+    </verse>
+  </lyrics>
+</song>

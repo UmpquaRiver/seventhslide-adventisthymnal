@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Son of God, Eternal Savior</title>
+    </titles>
+    <authors>
+      <author type="words">Somerset C. Lowry</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="637"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Somerset C. Lowry (1855-1932)</comment>
+      <comment>Music: IN BABILONE 8.7.8.7.D.; Dutch folk tune, 18th century</comment>
+      <comment>Tune: IN BABILONE</comment>
+      <comment>Meter: 8.7.8.7.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Son <chord name="D7/A"/>of <chord name="G/B"/>God, <chord name="Em"/>e<chord name="C"/>ter<chord name="D"/>nal <chord name="G"/>Savior,<br/><chord name="Am7"/>Source <chord name="D"/>of <chord name="G/B"/>life <chord name="Am/C"/>and <chord name="D"/>truth and <chord name="G"/>grace,<br/>Word <chord name="D7/A"/>made <chord name="G/B"/>flesh, <chord name="Em"/>whose <chord name="C"/>birth <chord name="D"/>a<chord name="B/D#"/>mong <chord name="Em"/>us<br/><chord name="Am7"/>Hal<chord name="D"/>lows <chord name="G/B"/>all <chord name="Am/C"/>our <chord name="D"/>human <chord name="G"/>race,<br/><chord name="Em"/>You <chord name="Dm"/>our <chord name="C"/>head, <chord name="G7/D"/>who <chord name="Am/E"/>throned <chord name="E"/>in <chord name="Asus4"/>glo<chord name="Am"/>ry,<br/><chord name="D"/>For <chord name="D7/C"/>Your <chord name="G/B"/>own <chord name="Em"/>will <chord name="D/F#"/>ev<chord name="G"/>er <chord name="A7"/>plead:<chord name="D"/><br/><chord name="G"/>Fill <chord name="D7/A"/>us <chord name="G/B"/>with <chord name="Em"/>Your <chord name="C"/>love <chord name="D"/>and <chord name="G"/>pity,<br/><chord name="Am7"/>Heal <chord name="D"/>our <chord name="G/B"/>wrongs, <chord name="Am/C"/>and <chord name="D"/>help our <chord name="G"/>need.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Bind <chord name="D7/A"/>us <chord name="G/B"/>all <chord name="Em"/>as <chord name="C"/>one <chord name="D"/>to<chord name="G"/>gether<br/><chord name="Am7"/>In <chord name="D"/>Your <chord name="G/B"/>church<chord name="Am/C"/>'s <chord name="D"/>sacred <chord name="G"/>fold,<br/>Weak <chord name="D7/A"/>and <chord name="G/B"/>health<chord name="Em"/>y, <chord name="C"/>poor <chord name="D"/>and <chord name="B/D#"/>wealth<chord name="Em"/>y,<br/><chord name="Am7"/>Sad <chord name="D"/>and <chord name="G/B"/>joy<chord name="Am/C"/>ful, <chord name="D"/>young and <chord name="G"/>old.<br/><chord name="Em"/>Is <chord name="Dm"/>there <chord name="C"/>want <chord name="G7/D"/>or <chord name="Am/E"/>pain <chord name="E"/>or <chord name="Asus4"/>sor<chord name="Am"/>row?<br/><chord name="D"/>Make <chord name="D7/C"/>us <chord name="G/B"/>all <chord name="Em"/>the <chord name="D/F#"/>bur<chord name="G"/>den <chord name="A7"/>share.<chord name="D"/><br/><chord name="G"/>Are <chord name="D7/A"/>there <chord name="G/B"/>spir<chord name="Em"/>its <chord name="C"/>crushed <chord name="D"/>and <chord name="G"/>broken?<br/><chord name="Am7"/>Teach <chord name="D"/>us, <chord name="G/B"/>Lord, <chord name="Am/C"/>to <chord name="D"/>soothe their <chord name="G"/>care.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>As <chord name="D7/A"/>You, <chord name="G/B"/>Lord, <chord name="Em"/>have <chord name="C"/>lived <chord name="D"/>for <chord name="G"/>others,<br/><chord name="Am7"/>So <chord name="D"/>may <chord name="G/B"/>we <chord name="Am/C"/>for <chord name="D"/>others <chord name="G"/>live.<br/>Free<chord name="D7/A"/>ly <chord name="G/B"/>have <chord name="Em"/>Your <chord name="C"/>gifts <chord name="D"/>been <chord name="B/D#"/>grant<chord name="Em"/>ed;<br/><chord name="Am7"/>Free<chord name="D"/>ly <chord name="G/B"/>may <chord name="Am/C"/>Your <chord name="D"/>servants <chord name="G"/>give.<br/><chord name="Em"/>Yours <chord name="Dm"/>the <chord name="C"/>gold <chord name="G7/D"/>and <chord name="Am/E"/>Yours <chord name="E"/>the <chord name="Asus4"/>sil<chord name="Am"/>ver,<br/><chord name="D"/>Yours <chord name="D7/C"/>the <chord name="G/B"/>wealth <chord name="Em"/>of <chord name="D/F#"/>land <chord name="G"/>and <chord name="A7"/>sea;<chord name="D"/><br/><chord name="G"/>We <chord name="D7/A"/>but <chord name="G/B"/>stew<chord name="Em"/>ards <chord name="C"/>of <chord name="D"/>Your <chord name="G"/>bounty<br/><chord name="Am7"/>Held <chord name="D"/>in <chord name="G/B"/>sol<chord name="Am/C"/>emn <chord name="D"/>trust will <chord name="G"/>be.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>Come, <chord name="D7/A"/>O <chord name="G/B"/>Christ, <chord name="Em"/>and <chord name="C"/>reign <chord name="D"/>a<chord name="G"/>mong us,<br/><chord name="Am7"/>King <chord name="D"/>of <chord name="G/B"/>love <chord name="Am/C"/>and <chord name="D"/>Prince of <chord name="G"/>Peace;<br/>Hush <chord name="D7/A"/>the <chord name="G/B"/>storm <chord name="Em"/>of <chord name="C"/>strife <chord name="D"/>and <chord name="B/D#"/>pas<chord name="Em"/>sion,<br/><chord name="Am7"/>Bid <chord name="D"/>its <chord name="G/B"/>cru<chord name="Am/C"/>el <chord name="D"/>discords <chord name="G"/>cease.<br/><chord name="Em"/>By <chord name="Dm"/>Your <chord name="C"/>pa<chord name="G7/D"/>tient <chord name="Am/E"/>years <chord name="E"/>of <chord name="Asus4"/>toil<chord name="Am"/>ing,<br/><chord name="D"/>By <chord name="D7/C"/>Your <chord name="G/B"/>si<chord name="Em"/>lent <chord name="D/F#"/>hours <chord name="G"/>of <chord name="A7"/>pain,<chord name="D"/><br/><chord name="G"/>Quench <chord name="D7/A"/>our <chord name="G/B"/>fe<chord name="Em"/>vered <chord name="C"/>thirst <chord name="D"/>of <chord name="G"/>pleasure,<br/><chord name="Am7"/>Stem <chord name="D"/>our <chord name="G/B"/>self<chord name="Am/C"/>ish <chord name="D"/>greed of <chord name="G"/>gain.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="G"/>Son <chord name="D7/A"/>of <chord name="G/B"/>God, <chord name="Em"/>e<chord name="C"/>ter<chord name="D"/>nal <chord name="G"/>Savior,<br/><chord name="Am7"/>Source <chord name="D"/>of <chord name="G/B"/>life <chord name="Am/C"/>and <chord name="D"/>truth and <chord name="G"/>grace,<br/>Word <chord name="D7/A"/>made <chord name="G/B"/>flesh, <chord name="Em"/>whose <chord name="C"/>birth <chord name="D"/>a<chord name="B/D#"/>mong <chord name="Em"/>us<br/><chord name="Am7"/>Hal<chord name="D"/>lows <chord name="G/B"/>all <chord name="Am/C"/>our <chord name="D"/>human <chord name="G"/>race:<br/><chord name="Em"/>By <chord name="Dm"/>Your <chord name="C"/>pray<chord name="G7/D"/>ing, <chord name="Am/E"/>by <chord name="E"/>Your <chord name="Asus4"/>will<chord name="Am"/>ing<br/><chord name="D"/>That <chord name="D7/C"/>Your <chord name="G/B"/>peo<chord name="Em"/>ple <chord name="D/F#"/>should <chord name="G"/>be <chord name="A7"/>one,<chord name="D"/><br/><chord name="G"/>Grant, <chord name="D7/A"/>oh, <chord name="G/B"/>grant <chord name="Em"/>our <chord name="C"/>hope's <chord name="D"/>fru<chord name="G"/>ition:<br/><chord name="Am7"/>Here <chord name="D"/>on <chord name="G/B"/>earth <chord name="Am/C"/>Your <chord name="D"/>will be <chord name="G"/>done.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>In the Heart of Jesus</title>
+    </titles>
+    <authors>
+      <author type="words">Alice Pugh</author>
+      <author type="music">C. H. Forrest</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="577"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Alice Pugh</comment>
+      <comment>Music: HEART OF JESUS 6.5.6.5.D.; C. H. Forrest, c. 1897</comment>
+      <comment>Tune: HEART OF JESUS</comment>
+      <comment>Meter: 6.5.6.5.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>In the <chord name="G"/>heart of <chord name="C7sus4"/>Je<chord name="C7"/>sus<br/><chord name="F/A"/>There is <chord name="Bb"/>love for <chord name="F"/>you,<br/>Love most <chord name="G7/F"/>pure and <chord name="C/E"/>tender,<br/><chord name="Bb/D"/>Love most <chord name="G7"/>deep and <chord name="C"/>true;<chord name="C7/Bb"/><br/><chord name="F/A"/>Why should <chord name="Dm/F"/>you <chord name="F7"/>be <chord name="F7/Bb"/>lone<chord name="Bb"/>ly,<br/><chord name="D7"/>Why for friendship <chord name="Gm"/>sigh,<br/>When the <chord name="F/C"/>heart <chord name="C7/Bb"/>of <chord name="F/A"/>Jesus<br/><chord name="G7"/>Has a <chord name="C7"/>full sup<chord name="F"/>ply?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>In the <chord name="G"/>mind of <chord name="C7sus4"/>Je<chord name="C7"/>sus<br/><chord name="F/A"/>There is <chord name="Bb"/>thought for <chord name="F"/>you,<br/>Warm as <chord name="G7/F"/>summer <chord name="C/E"/>sunshine,<br/><chord name="Bb/D"/>Sweet as <chord name="G7"/>morning <chord name="C"/>dew;<chord name="C7/Bb"/><br/><chord name="F/A"/>Why should <chord name="Dm/F"/>you <chord name="F7"/>be <chord name="F7/Bb"/>fear<chord name="Bb"/>ful,<br/><chord name="D7"/>Why take anxious <chord name="Gm"/>thought,<br/>Since the <chord name="F/C"/>mind <chord name="C7/Bb"/>of <chord name="F/A"/>Jesus<br/><chord name="G7"/>Cares for <chord name="C7"/>those He <chord name="F"/>bought?</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>In the <chord name="G"/>field of <chord name="C7sus4"/>Je<chord name="C7"/>sus<br/><chord name="F/A"/>There is <chord name="Bb"/>work for <chord name="F"/>you;<br/>Such as <chord name="G7/F"/>even <chord name="C/E"/>angels<br/><chord name="Bb/D"/>Might re<chord name="G7"/>joice to <chord name="C"/>do;<chord name="C7/Bb"/><br/><chord name="F/A"/>Why stand <chord name="Dm/F"/>i<chord name="F7"/>dly <chord name="F7/Bb"/>sigh<chord name="Bb"/>ing<br/><chord name="D7"/>For some lifework <chord name="Gm"/>grand,<br/>While the <chord name="F/C"/>field <chord name="C7/Bb"/>of <chord name="F/A"/>Jesus<br/><chord name="G7"/>Seeks your <chord name="C7"/>reaping <chord name="F"/>hand?</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>In the <chord name="G"/>home of <chord name="C7sus4"/>Je<chord name="C7"/>sus<br/><chord name="F/A"/>There's a <chord name="Bb"/>place for <chord name="F"/>you;<br/>Glorious, <chord name="G7/F"/>bright, and <chord name="C/E"/>joyous,<br/><chord name="Bb/D"/>Calm and <chord name="G7"/>peaceful, <chord name="C"/>too;<chord name="C7/Bb"/><br/><chord name="F/A"/>Why then, <chord name="Dm/F"/>like <chord name="F7"/>a <chord name="F7/Bb"/>wan<chord name="Bb"/>derer,<br/><chord name="D7"/>Roam with weary <chord name="Gm"/>pace,<br/>If the <chord name="F/C"/>home <chord name="C7/Bb"/>of <chord name="F/A"/>Jesus<br/><chord name="G7"/>Holds for <chord name="C7"/>you a <chord name="F"/>place?</lines>
+    </verse>
+  </lyrics>
+</song>

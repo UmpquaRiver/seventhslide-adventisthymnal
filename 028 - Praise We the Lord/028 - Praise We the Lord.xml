@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Praise We the Lord</title>
+    </titles>
+    <authors>
+      <author type="words">J. Steuart Wilson</author>
+      <author type="music">Martin Shaw</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">108</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="28"/>
+    </songbooks>
+    <comments>
+      <comment>Words: J. Steuart Wilson, 1928 (1889-1966)</comment>
+      <comment>Music: French carol melody; Arr. by Martin Shaw (1875-1958)</comment>
+      <comment>Tune: FRAGRANCE</comment>
+      <comment>Meter: 9.8.9.8.9.8.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Praise we <chord name="A"/>the <chord name="Bm"/>Lord, <chord name="A/C#"/>who <chord name="Bm"/>made <chord name="A"/>all <chord name="G"/>beau<chord name="F#m/A"/><chord name="Em/G"/>ty<br/><chord name="D/F#"/>For <chord name="G"/>all <chord name="A7/E"/>our <chord name="D"/>sens<chord name="A/C#"/>es <chord name="Bm"/>to <chord name="Em/G"/>en<chord name="A"/><chord name="D"/>joy;<br/>Owe we <chord name="F#m"/>our <chord name="G"/>hum<chord name="A"/>ble <chord name="Bm"/>thanks <chord name="G"/>and <chord name="F#m"/>du<chord name="A"/>ty<br/><chord name="D"/>That sim<chord name="A/C#"/>ple <chord name="Bm"/>plea<chord name="A"/>sures <chord name="D"/>nev<chord name="G/B"/>er <chord name="A"/>cloy;<br/><chord name="D"/>Praise we <chord name="F#7/C#"/>the <chord name="Bm"/>Lord, <chord name="A"/>who <chord name="D/F#"/>made all <chord name="G"/>beau<chord name="Bm"/><chord name="G"/>ty<br/><chord name="D/F#"/>For all <chord name="A7/E"/>our <chord name="Bm"/>sens<chord name="F#m"/>es <chord name="G"/>to en<chord name="A"/><chord name="D"/>joy.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Praise Him <chord name="A"/>who <chord name="Bm"/>loves <chord name="A/C#"/>to <chord name="Bm"/>see <chord name="A"/>young <chord name="G"/>lov<chord name="F#m/A"/><chord name="Em/G"/>ers,<br/><chord name="D/F#"/>Fresh <chord name="G"/>hearts <chord name="A7/E"/>that <chord name="D"/>swell <chord name="A/C#"/>with <chord name="Bm"/>youth<chord name="Em/G"/>ful<chord name="A"/> <chord name="D"/>pride;<br/>Thank Him <chord name="F#m"/>who <chord name="G"/>sends <chord name="A"/>the <chord name="Bm"/>sun <chord name="G"/>a<chord name="F#m"/>bove <chord name="A"/>us,<br/><chord name="D"/>As bride<chord name="A/C#"/>groom <chord name="Bm"/>fit <chord name="A"/>to <chord name="D"/>meet <chord name="G/B"/>his <chord name="A"/>bride;<br/><chord name="D"/>Praise Him <chord name="F#7/C#"/>who <chord name="Bm"/>loves <chord name="A"/>to <chord name="D/F#"/>see young <chord name="G"/>lov<chord name="Bm"/><chord name="G"/>ers,<br/><chord name="D/F#"/>Fresh hearts <chord name="A7/E"/>that <chord name="Bm"/>swell <chord name="F#m"/>with <chord name="G"/>youthful<chord name="A"/> <chord name="D"/>pride.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Praise Him <chord name="A"/>who <chord name="Bm"/>by <chord name="A/C#"/>a <chord name="Bm"/>sim<chord name="A"/>ple <chord name="G"/>flow<chord name="F#m/A"/><chord name="Em/G"/>er<br/><chord name="D/F#"/>Lifts <chord name="G"/>up <chord name="A7/E"/>our <chord name="D"/>hearts <chord name="A/C#"/>to <chord name="Bm"/>things <chord name="Em/G"/>a<chord name="A"/><chord name="D"/>bove;<br/>Thank Him <chord name="F#m"/>who <chord name="G"/>gives <chord name="A"/>to <chord name="Bm"/>each <chord name="G"/>one <chord name="F#m"/>pow<chord name="A"/>er<br/><chord name="D"/>To find <chord name="A/C#"/>a <chord name="Bm"/>friend <chord name="A"/>to <chord name="D"/>know <chord name="G/B"/>and <chord name="A"/>love;<br/><chord name="D"/>Praise Him <chord name="F#7/C#"/>who <chord name="Bm"/>by <chord name="A"/>a <chord name="D/F#"/>simple <chord name="G"/>flow<chord name="Bm"/><chord name="G"/>er<br/><chord name="D/F#"/>Lifts up <chord name="A7/E"/>our <chord name="Bm"/>hearts <chord name="F#m"/>to <chord name="G"/>things a<chord name="A"/><chord name="D"/>bove.</lines>
+    </verse>
+  </lyrics>
+</song>

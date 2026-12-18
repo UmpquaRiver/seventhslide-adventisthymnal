@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Day by Day</title>
+    </titles>
+    <authors>
+      <author type="words">Carolina Sandell Berg</author>
+      <author type="translation" lang="en">A. L. Skoog</author>
+      <author type="music">Oscar Ahnfelt</author>
+      <author type="music">Melvin West</author>
+    </authors>
+    <copyright>Words and melody public domain. Arrangement copyright © 1984 by Melvin West</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="532"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Carolina Sandell Berg, 1865 (1832-1903); Tr. by A. L. Skoog (1856-1934)</comment>
+      <comment>Music: BLOTT EN DAG 10.9.10.9.D.; Oscar Ahnfelt (1813-1882); Arr. by Melvin West, 1984 (1930- )</comment>
+      <comment>Tune: BLOTT EN DAG</comment>
+      <comment>Meter: 10.9.10.9.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Day by day and with each passing <chord name="G"/>mo<chord name="Em/G"/>ment,<br/>Strength I <chord name="A"/>find to meet my <chord name="A7"/>trials <chord name="D"/>here;<br/>Trusting in my Father's wise be<chord name="G"/>stow<chord name="Em/G"/>ment,<br/><chord name="E/G#"/>I've no <chord name="A"/>cause for worry <chord name="A7"/>or for <chord name="D"/>fear.<br/>He whose heart is kind beyond all <chord name="G"/>measure<br/><chord name="Em/G"/>Gives <chord name="B/F#"/>un<chord name="Em"/>to each <chord name="A7/C#"/>day what <chord name="Bm7"/>He <chord name="A7/C#"/>deems <chord name="D"/>best.<br/><chord name="A"/>Loving<chord name="Bm"/>ly, its <chord name="D7/A"/>part of pain and <chord name="G"/>plea<chord name="Em/G"/>sure,<br/><chord name="E/G#"/>Mingling <chord name="A"/>toil with peace <chord name="A7"/>and <chord name="D"/>rest.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Every day the Lord Himself is <chord name="G"/>near <chord name="Em/G"/>me<br/>With a <chord name="A"/>special mercy <chord name="A7"/>for each <chord name="D"/>hour;<br/>All my cares He fain would bear,<br/>and <chord name="G"/>cheer <chord name="Em/G"/>me, <chord name="E/G#"/>He whose <chord name="A"/>name<br/>is Counsel<chord name="A7"/>lor and <chord name="D"/>power.<br/>The protection of His child and <chord name="G"/>treasure<br/><chord name="Em/G"/>Is <chord name="B/F#"/>a <chord name="Em"/>charge that <chord name="A7/C#"/>on Him<chord name="Bm7"/>self <chord name="A7/C#"/>He <chord name="D"/>laid;<br/><chord name="A"/>As your <chord name="Bm"/>days, your <chord name="D7/A"/>strength<br/>shall be in <chord name="G"/>mea<chord name="Em/G"/>sure,<br/><chord name="E/G#"/>This the <chord name="A"/>pledge to me <chord name="A7"/>He <chord name="D"/>made.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Help me then in every tribu<chord name="G"/>la<chord name="Em/G"/>tion<br/>So to <chord name="A"/>trust Thy promis<chord name="A7"/>es, O <chord name="D"/>Lord,<br/>That I lose not faith's sweet conso<chord name="G"/>la<chord name="Em/G"/>tion<br/><chord name="E/G#"/>Offered <chord name="A"/>me within Thy <chord name="A7"/>holy <chord name="D"/>Word.<br/>Help me, Lord,<br/>when toil and trouble <chord name="G"/>meeting,<br/><chord name="Em/G"/>E'er <chord name="B/F#"/>to <chord name="Em"/>take, as <chord name="A7/C#"/>from a <chord name="Bm7"/>Fa<chord name="A7/C#"/>ther's <chord name="D"/>hand,<br/><chord name="A"/>One by <chord name="Bm"/>one, the <chord name="D7/A"/>days, the moments <chord name="G"/>fleet<chord name="Em/G"/>ing,<br/><chord name="E/G#"/>Till I <chord name="A"/>reach the prom<chord name="A7"/>ised <chord name="D"/>land.</lines>
+    </verse>
+  </lyrics>
+</song>

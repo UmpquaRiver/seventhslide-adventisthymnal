@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>For Thee, O Dear, Dear Country</title>
+    </titles>
+    <authors>
+      <author type="words">Bernard of Cluny</author>
+      <author type="translation" lang="en">John Mason Neale</author>
+      <author type="music">T. Tertius Noble</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="424"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Bernard of Cluny, c. 1145; Tr. by John Mason Neale, 1858 (1818-1866) alt.</comment>
+      <comment>Music: T. Tertius Noble, 1895 (1867-1953)</comment>
+      <comment>Tune: ELY CATHEDRAL</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>For thee, <chord name="G/F#"/>O <chord name="Em7"/>dear, <chord name="G/D"/>dear <chord name="D7/C"/>coun<chord name="G/B"/>try,<br/><chord name="Em"/>Mine <chord name="A7/C#"/>eyes their <chord name="G/D"/>vig<chord name="D7"/>ils <chord name="G"/>keep;<br/><chord name="D7/C"/>For <chord name="G/B"/>ve<chord name="D7/A"/>ry <chord name="G"/>love <chord name="Em"/>be<chord name="C#m7b5"/>hold<chord name="Em"/><chord name="F#"/>ing<br/><chord name="F#7/E"/>Thy <chord name="Bm/D"/>ho<chord name="Em"/>ly <chord name="A7/C#"/>name, <chord name="F#7"/>they <chord name="Bm"/>weep.<br/>The <chord name="E7/G#"/>mention <chord name="D7/F#"/>of <chord name="E/G#"/>thy <chord name="Am"/>glo<chord name="E/B"/><chord name="Am/C"/>ry<br/>Is <chord name="D7/F#"/>unction <chord name="C/E"/>to <chord name="D7/F#"/>the <chord name="Gsus4"/>breast,<chord name="G"/><br/><chord name="G7/F"/>And <chord name="C/E"/>med<chord name="G/D"/>i<chord name="C"/>cine <chord name="G/B"/>in <chord name="Am7"/>sick<chord name="G/B"/>ness,<br/><chord name="C"/>And <chord name="G/D"/>love, <chord name="C/E"/>and <chord name="G/D"/>life, <chord name="D7"/>and <chord name="G"/>rest.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>O one, <chord name="G/F#"/>O <chord name="Em7"/>on<chord name="G/D"/>ly <chord name="D7/C"/>man<chord name="G/B"/>sion!<br/><chord name="Em"/>O <chord name="A7/C#"/>Para<chord name="G/D"/>dise <chord name="D7"/>of <chord name="G"/>joy!<br/><chord name="D7/C"/>Where <chord name="G/B"/>tears <chord name="D7/A"/>are <chord name="G"/>ev<chord name="Em"/>er <chord name="C#m7b5"/>ban<chord name="Em"/><chord name="F#"/>ish'd<br/><chord name="F#7/E"/>And <chord name="Bm/D"/>smiles <chord name="Em"/>have <chord name="A7/C#"/>no <chord name="F#7"/>al<chord name="Bm"/>loy;<br/>Thy <chord name="E7/G#"/>loveli<chord name="D7/F#"/>ness <chord name="E/G#"/>op<chord name="Am"/>press<chord name="E/B"/><chord name="Am/C"/>es<br/>All <chord name="D7/F#"/>human <chord name="C/E"/>thought <chord name="D7/F#"/>and <chord name="Gsus4"/>heart,<chord name="G"/><br/><chord name="G7/F"/>And <chord name="C/E"/>none, <chord name="G/D"/>O <chord name="C"/>Peace, <chord name="G/B"/>O <chord name="Am7"/>Si<chord name="G/B"/>on,<br/><chord name="C"/>Can <chord name="G/D"/>sing <chord name="C/E"/>thee <chord name="G/D"/>as <chord name="D7"/>thou <chord name="G"/>art.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>With jas<chord name="G/F#"/>per <chord name="Em7"/>glow <chord name="G/D"/>thy <chord name="D7/C"/>bul<chord name="G/B"/>warks,<br/><chord name="Em"/>Thy <chord name="A7/C#"/>streets with <chord name="G/D"/>em<chord name="D7"/>eralds <chord name="G"/>blaze;<br/><chord name="D7/C"/>The <chord name="G/B"/>sar<chord name="D7/A"/>dius <chord name="G"/>and <chord name="Em"/>the <chord name="C#m7b5"/>to<chord name="Em"/><chord name="F#"/>paz<br/><chord name="F#7/E"/>U<chord name="Bm/D"/>nite <chord name="Em"/>in <chord name="A7/C#"/>thee <chord name="F#7"/>their <chord name="Bm"/>rays;<br/>Thine <chord name="E7/G#"/>ageless <chord name="D7/F#"/>walls <chord name="E/G#"/>are <chord name="Am"/>bond<chord name="E/B"/><chord name="Am/C"/>ed<br/>With <chord name="D7/F#"/>ame<chord name="C/E"/>thyst <chord name="D7/F#"/>un<chord name="Gsus4"/>priced;<chord name="G"/><br/><chord name="G7/F"/>The <chord name="C/E"/>saints <chord name="G/D"/>shall <chord name="C"/>build <chord name="G/B"/>thy <chord name="Am7"/>fab<chord name="G/B"/>ric,<br/><chord name="C"/>And <chord name="G/D"/>the <chord name="C/E"/>corner<chord name="G/D"/>stone <chord name="D7"/>is <chord name="G"/>Christ.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>The cross <chord name="G/F#"/>is <chord name="Em7"/>all <chord name="G/D"/>thy <chord name="D7/C"/>splen<chord name="G/B"/>dor,<br/><chord name="Em"/>The <chord name="A7/C#"/>Cruci<chord name="G/D"/>fied <chord name="D7"/>thy <chord name="G"/>praise;<br/><chord name="D7/C"/>His <chord name="G/B"/>laud <chord name="D7/A"/>and <chord name="G"/>ben<chord name="Em"/>e<chord name="C#m7b5"/>dic<chord name="Em"/><chord name="F#"/>tion<br/><chord name="F#7/E"/>Thy <chord name="Bm/D"/>ran<chord name="Em"/>som'd <chord name="A7/C#"/>saints <chord name="F#7"/>shall <chord name="Bm"/>raise;<br/>Up<chord name="E7/G#"/>on the <chord name="D7/F#"/>Rock <chord name="E/G#"/>of <chord name="Am"/>A<chord name="E/B"/><chord name="Am/C"/>ges<br/>They <chord name="D7/F#"/>build thy <chord name="C/E"/>ho<chord name="D7/F#"/>ly <chord name="Gsus4"/>tower;<chord name="G"/><br/><chord name="G7/F"/>Thine <chord name="C/E"/>is <chord name="G/D"/>the <chord name="C"/>vic<chord name="G/B"/>tor's <chord name="Am7"/>lau<chord name="G/B"/>rel,<br/><chord name="C"/>And <chord name="G/D"/>thine <chord name="C/E"/>the <chord name="G/D"/>gold<chord name="D7"/>en <chord name="G"/>dower.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="G"/>O sweet <chord name="G/F#"/>and <chord name="Em7"/>bless<chord name="G/D"/>ed <chord name="D7/C"/>coun<chord name="G/B"/>try,<br/><chord name="Em"/>The <chord name="A7/C#"/>home of <chord name="G/D"/>God's <chord name="D7"/>e<chord name="G"/>lect!<br/><chord name="D7/C"/>O <chord name="G/B"/>sweet <chord name="D7/A"/>and <chord name="G"/>bless<chord name="Em"/>ed <chord name="C#m7b5"/>coun<chord name="Em"/><chord name="F#"/>try<br/><chord name="F#7/E"/>That <chord name="Bm/D"/>ea<chord name="Em"/>ger <chord name="A7/C#"/>hearts <chord name="F#7"/>ex<chord name="Bm"/>pect!<br/>Je<chord name="E7/G#"/>sus, in <chord name="D7/F#"/>mer<chord name="E/G#"/>cy <chord name="Am"/>bring<chord name="E/B"/> <chord name="Am/C"/>us<br/>To <chord name="D7/F#"/>that dear <chord name="C/E"/>land <chord name="D7/F#"/>of <chord name="Gsus4"/>rest,<chord name="G"/><br/><chord name="G7/F"/>Who <chord name="C/E"/>art, <chord name="G/D"/>with <chord name="C"/>God <chord name="G/B"/>the <chord name="Am7"/>Fa<chord name="G/B"/>ther,<br/><chord name="C"/>And <chord name="G/D"/>Spir<chord name="C/E"/>it, <chord name="G/D"/>ev<chord name="D7"/>er <chord name="G"/>blest.</lines>
+    </verse>
+  </lyrics>
+</song>

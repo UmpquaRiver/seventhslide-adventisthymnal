@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Sing a Song of Bethlehem</title>
+    </titles>
+    <authors>
+      <author type="words">Louis F. Benson</author>
+      <author type="music">Lucy Broadwood</author>
+      <author type="music">Ralph Vaughan Williams</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="144"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Louis F. Benson, 1899 (1855-1930)</comment>
+      <comment>Music: Mel. coll. by Lucy Broadwood; Arr. by Ralph Vaughan Williams (1872-1958)</comment>
+      <comment>Tune: KINGSFOLD</comment>
+      <comment>Meter: C.M.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Em"/>O sing a <chord name="C"/>song <chord name="D7/C"/>of <chord name="G/B"/>Beth<chord name="Em"/>le<chord name="D"/>hem,<br/><chord name="G/B"/>Of shepherds <chord name="Am7"/>watch<chord name="C"/>ing <chord name="Dsus4"/>there,<chord name="D"/><br/><chord name="G/B"/>And <chord name="C"/>of the <chord name="Am7"/>news <chord name="D"/>that <chord name="G/B"/>came <chord name="A7/E"/>to <chord name="D"/>them<br/><chord name="G/B"/>From angels <chord name="Am/C"/>in the <chord name="Em"/>air:<br/>The <chord name="Bm"/>light that <chord name="Em7"/>shone <chord name="G"/>on <chord name="Am/C"/>Beth<chord name="D"/>le<chord name="G"/>hem<br/>Fills all the world <chord name="C"/>to<chord name="Dsus4"/>day;<chord name="D"/><br/><chord name="G/B"/>Of <chord name="C"/>Jesus' <chord name="Am"/>birth and <chord name="G"/>peace <chord name="Em7"/>on <chord name="D"/>earth<br/><chord name="G/B"/>The an<chord name="Bm"/>gels <chord name="Am/C"/>sing al<chord name="Em"/>way.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Em"/>O sing a <chord name="C"/>song <chord name="D7/C"/>of <chord name="G/B"/>Naz<chord name="Em"/>a<chord name="D"/>reth,<br/><chord name="G/B"/>Of sunny <chord name="Am7"/>days <chord name="C"/>of <chord name="Dsus4"/>joy,<chord name="D"/><br/><chord name="G/B"/>O <chord name="C"/>sing of <chord name="Am7"/>fra<chord name="D"/>grant <chord name="G/B"/>flow<chord name="A7/E"/>ers <chord name="D"/>breath,<br/><chord name="G/B"/>And of the <chord name="Am/C"/>sinless <chord name="Em"/>Boy:<br/>For <chord name="Bm"/>now the <chord name="Em7"/>flowers <chord name="G"/>of <chord name="Am/C"/>Naz<chord name="D"/>a<chord name="G"/>reth<br/>In every heart <chord name="C"/>may <chord name="Dsus4"/>grow;<chord name="D"/><br/><chord name="G/B"/>Now <chord name="C"/>spreads the <chord name="Am"/>fame of <chord name="G"/>His <chord name="Em7"/>dear <chord name="D"/>name<br/><chord name="G/B"/>On all <chord name="Bm"/>the <chord name="Am/C"/>winds that <chord name="Em"/>blow.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Em"/>O sing a <chord name="C"/>song <chord name="D7/C"/>of <chord name="G/B"/>Cal<chord name="Em"/>va<chord name="D"/>ry,<br/><chord name="G/B"/>Its glory <chord name="Am7"/>and <chord name="C"/>dis<chord name="Dsus4"/>may;<chord name="D"/><br/><chord name="G/B"/>Of <chord name="C"/>Him who <chord name="Am7"/>hung <chord name="D"/>up<chord name="G/B"/>on <chord name="A7/E"/>the <chord name="D"/>tree,<br/><chord name="G/B"/>And took our <chord name="Am/C"/>sins a<chord name="Em"/>way:<br/>For <chord name="Bm"/>He who <chord name="Em7"/>died <chord name="G"/>on <chord name="Am/C"/>Cal<chord name="D"/>va<chord name="G"/>ry<br/>Is risen from <chord name="C"/>the <chord name="Dsus4"/>grave;<chord name="D"/><br/><chord name="G/B"/>And <chord name="C"/>Christ, our <chord name="Am"/>Lord, by <chord name="G"/>heaven <chord name="Em7"/>a<chord name="D"/>dored,<br/><chord name="G/B"/>Is might<chord name="Bm"/>y <chord name="Am/C"/>now to <chord name="Em"/>save.</lines>
+    </verse>
+  </lyrics>
+</song>

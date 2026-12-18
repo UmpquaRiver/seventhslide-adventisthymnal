@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Abide With Me, 'Tis Eventide</title>
+    </titles>
+    <authors>
+      <author type="words">M. Lowrie Hofford</author>
+      <author type="music">Harrison Millard</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>D</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="46"/>
+    </songbooks>
+    <comments>
+      <comment>Words: M. Lowrie Hofford</comment>
+      <comment>Music: Harrison Millard (1830-1895)</comment>
+      <comment>Tune: WELCOME GUEST</comment>
+      <comment>Meter: C.M.D. Ref.</comment>
+      <comment>Time signature: 3/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Abide with me, 'tis even<chord name="A"/>tide!<br/>The <chord name="A7"/>day is past and <chord name="D"/>gone;<br/>The shadows of the evening <chord name="A"/>fall;<br/>The <chord name="G/B"/>night is <chord name="A7"/>coming <chord name="D"/>on!<br/>With<chord name="G"/>in my heart a welcome <chord name="D"/>guest,<br/>With<chord name="A/E"/>in my <chord name="E7"/>home a<chord name="A"/>bide;</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="A"/>O <chord name="A7"/>Savior, stay this <chord name="G/D"/>night with <chord name="D"/>me;<br/>Be<chord name="A"/>hold, 'tis <chord name="A7"/>even<chord name="D"/>tide!<br/><chord name="A/C#"/>O <chord name="Bm"/>Savior, <chord name="G"/>stay this <chord name="D"/>night with me;<chord name="G"/><br/>Be<chord name="Em7"/>hold, 'tis <chord name="A7"/>even<chord name="D"/>tide.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Abide with me, 'tis even<chord name="A"/>tide!<br/>Thy <chord name="A7"/>walk today with <chord name="D"/>me<br/>Has made my heart within me <chord name="A"/>burn,<br/>As <chord name="G/B"/>I com<chord name="A7"/>muned with <chord name="D"/>Thee.<br/>Thy <chord name="G"/>earnest words have filled my <chord name="D"/>soul<br/>And <chord name="A/E"/>kept me <chord name="E7"/>near Thy <chord name="A"/>side;</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Abide with me, 'tis even<chord name="A"/>tide!<br/>And <chord name="A7"/>lone will be the <chord name="D"/>night,<br/>If I cannot commune with <chord name="A"/>Thee,<br/>Nor <chord name="G/B"/>find in <chord name="A7"/>Thee my <chord name="D"/>light.<br/>The <chord name="G"/>darkness of the world, I <chord name="D"/>fear,<br/>Would <chord name="A/E"/>in my <chord name="E7"/>home a<chord name="A"/>bide;</lines>
+    </verse>
+  </lyrics>
+</song>

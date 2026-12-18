@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>From the Eastern Mountains</title>
+    </titles>
+    <authors>
+      <author type="words">Godfrey Thring</author>
+      <author type="music">William H. Ferguson</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="360"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Godfrey Thring, 1873 (1823-1903)</comment>
+      <comment>Music: William H. Ferguson (1874-1950)</comment>
+      <comment>Tune: CUDDESON</comment>
+      <comment>Meter: 6.5.6.5.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>From <chord name="C"/>the <chord name="D7/C"/>east<chord name="G/B"/>ern <chord name="Am7"/>mountains<br/><chord name="D"/>Press<chord name="D7"/>ing <chord name="Em7"/>on <chord name="D7/F#"/>they <chord name="G"/>come,<br/>Wise men <chord name="D7/A"/>in <chord name="G"/>their <chord name="Em"/>wis<chord name="A7/E"/><chord name="D/F#"/>dom,<chord name="D7/F#"/><br/><chord name="G"/>To His <chord name="Bm"/>hum<chord name="A"/>ble <chord name="D"/>home;<chord name="D7/C"/><br/><chord name="G/B"/>Stirred by <chord name="D7/A"/>deep <chord name="G"/>de<chord name="Bm7b5"/>vo<chord name="Am/E"/>tion,<chord name="E"/><br/><chord name="Am"/>Hast<chord name="Dm6"/>ing <chord name="Dm/F"/>from <chord name="Em"/>a<chord name="Am"/>far,<chord name="C/G"/><br/><chord name="D7/F#"/>Ev<chord name="Am7/E"/>er <chord name="G/D"/>jour<chord name="D7/C"/>neying <chord name="G/B"/>onward,<br/><chord name="C"/>Guided <chord name="G/D"/>by <chord name="D7sus4"/>a<chord name="D7"/> <chord name="G"/>star.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>There <chord name="C"/>their <chord name="D7/C"/>Lord <chord name="G/B"/>and <chord name="Am7"/>Savior<br/><chord name="D"/>Meek <chord name="D7"/>and <chord name="Em7"/>low<chord name="D7/F#"/>ly <chord name="G"/>lay,<br/>Wondrous <chord name="D7/A"/>light <chord name="G"/>that <chord name="Em"/>led<chord name="A7/E"/> <chord name="D/F#"/>them<chord name="D7/F#"/><br/><chord name="G"/>Onward <chord name="Bm"/>on <chord name="A"/>their <chord name="D"/>way,<chord name="D7/C"/><br/><chord name="G/B"/>Ever <chord name="D7/A"/>now <chord name="G"/>to <chord name="Bm7b5"/>light<chord name="Am/E"/>en<chord name="E"/><br/><chord name="Am"/>Na<chord name="Dm6"/>tions <chord name="Dm/F"/>from <chord name="Em"/>a<chord name="Am"/>far,<chord name="C/G"/><br/><chord name="D7/F#"/>As <chord name="Am7/E"/>they <chord name="G/D"/>jour<chord name="D7/C"/>ney <chord name="G/B"/>homeward<br/><chord name="C"/>By that <chord name="G/D"/>guid<chord name="D7sus4"/>ing<chord name="D7"/> <chord name="G"/>star.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Gath<chord name="C"/>er <chord name="D7/C"/>in <chord name="G/B"/>the <chord name="Am7"/>outcasts<br/><chord name="D"/>All <chord name="D7"/>who've <chord name="Em7"/>gone <chord name="D7/F#"/>a<chord name="G"/>stray,<br/>Throw Thy <chord name="D7/A"/>ra<chord name="G"/>diance <chord name="Em"/>o'er<chord name="A7/E"/> <chord name="D/F#"/>them,<chord name="D7/F#"/><br/><chord name="G"/>Guide them <chord name="Bm"/>on <chord name="A"/>their <chord name="D"/>way;<chord name="D7/C"/><br/><chord name="G/B"/>Those who <chord name="D7/A"/>nev<chord name="G"/>er <chord name="Bm7b5"/>knew<chord name="Am/E"/> <chord name="E"/>Thee,<br/><chord name="Am"/>Those <chord name="Dm6"/>who've <chord name="Dm/F"/>wan<chord name="Em"/>dered <chord name="Am"/>far,<chord name="C/G"/><br/><chord name="D7/F#"/>Guide <chord name="Am7/E"/>them <chord name="G/D"/>by <chord name="D7/C"/>the <chord name="G/B"/>brightness<br/><chord name="C"/>Of Thy <chord name="G/D"/>guid<chord name="D7sus4"/>ing<chord name="D7"/> <chord name="G"/>star.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>Un<chord name="C"/>til <chord name="D7/C"/>ev<chord name="G/B"/>ery <chord name="Am7"/>nation,<br/><chord name="D"/>Wheth<chord name="D7"/>er <chord name="Em7"/>bond <chord name="D7/F#"/>or <chord name="G"/>free,<br/>'Neath Thy <chord name="D7/A"/>star<chord name="G"/>lit <chord name="Em"/>ban<chord name="A7/E"/><chord name="D/F#"/>ner,<chord name="D7/F#"/><br/><chord name="G"/>Jesus <chord name="Bm"/>fol<chord name="A"/>lows <chord name="D"/>thee.<chord name="D7/C"/><br/><chord name="G/B"/>O'er the <chord name="D7/A"/>dis<chord name="G"/>tant <chord name="Bm7b5"/>moun<chord name="Am/E"/><chord name="E"/>tains<br/><chord name="Am"/>To <chord name="Dm6"/>that <chord name="Dm/F"/>heav<chord name="Em"/>enly <chord name="Am"/>home,<chord name="C/G"/><br/><chord name="D7/F#"/>Where <chord name="Am7/E"/>no <chord name="G/D"/>sin <chord name="D7/C"/>nor <chord name="G/B"/>sorrow<br/><chord name="C"/>Ever<chord name="G/D"/>more <chord name="D7sus4"/>shall<chord name="D7"/> <chord name="G"/>come.</lines>
+    </verse>
+  </lyrics>
+</song>

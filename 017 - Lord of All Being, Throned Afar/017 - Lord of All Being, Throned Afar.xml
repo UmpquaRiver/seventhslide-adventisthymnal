@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Lord of All Being, Throned Afar</title>
+    </titles>
+    <authors>
+      <author type="words">Oliver Wendell Holmes</author>
+      <author type="music">Frederick M. A. Venua</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="17"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Oliver Wendell Holmes, 1848 (1809-1894)</comment>
+      <comment>Music: Arr. from Frederick M. A. Venua, c. 1810 (1788-1872)</comment>
+      <comment>Tune: PARK STREET</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Lord of all being, <chord name="Gm/Bb"/>throned<chord name="F/C"/> <chord name="C"/>a<chord name="F"/>far,<br/>Thy glory flames from <chord name="C/G"/>sun <chord name="G7"/>and <chord name="C"/>star;<br/>Center and <chord name="F/C"/>soul of <chord name="C7"/>every <chord name="F"/>sphere,<br/><chord name="D7/F#"/>Yet to each <chord name="Gm"/>lov<chord name="Gm7/F"/>ing <chord name="C7/E"/>heart how <chord name="F"/>near!<br/>Yet to each <chord name="Csus4"/>lov<chord name="C"/><chord name="F/A"/>ing <chord name="Gm/Bb"/>heart<chord name="F/C"/> <chord name="C"/>how <chord name="F"/>near!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Sun of our life, Thy <chord name="Gm/Bb"/>quick<chord name="F/C"/><chord name="C"/>ening <chord name="F"/>ray<br/>Sheds on our path the <chord name="C/G"/>glow <chord name="G7"/>of <chord name="C"/>day;<br/>Star of our <chord name="F/C"/>hope, Thy <chord name="C7"/>softened <chord name="F"/>light<br/><chord name="D7/F#"/>Cheers the long <chord name="Gm"/>watch<chord name="Gm7/F"/>es <chord name="C7/E"/>of the <chord name="F"/>night,<br/>Cheers the long <chord name="Csus4"/>watch<chord name="C"/><chord name="F/A"/>es <chord name="Gm/Bb"/>of<chord name="F/C"/> <chord name="C"/>the <chord name="F"/>night.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Our midnight is Thy <chord name="Gm/Bb"/>smile<chord name="F/C"/> <chord name="C"/>with<chord name="F"/>drawn;<br/>Our noontide is Thy <chord name="C/G"/>gra<chord name="G7"/>cious <chord name="C"/>dawn;<br/>Our rainbow <chord name="F/C"/>arch, Thy <chord name="C7"/>mercy's <chord name="F"/>sign;<br/><chord name="D7/F#"/>All, save the <chord name="Gm"/>clouds <chord name="Gm7/F"/>of <chord name="C7/E"/>sin, are <chord name="F"/>Thine,<br/>All, save the <chord name="Csus4"/>clouds<chord name="C"/> <chord name="F/A"/>of <chord name="Gm/Bb"/>sin,<chord name="F/C"/> <chord name="C"/>are <chord name="F"/>Thine.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Lord of all life, be<chord name="Gm/Bb"/>low,<chord name="F/C"/> <chord name="C"/>a<chord name="F"/>bove,<br/>Whose light is truth, whose <chord name="C/G"/>warmth <chord name="G7"/>is <chord name="C"/>love,<br/>Before Thy <chord name="F/C"/>ever-<chord name="C7"/>blazing <chord name="F"/>throne<br/><chord name="D7/F#"/>We ask no <chord name="Gm"/>lus<chord name="Gm7/F"/>ter <chord name="C7/E"/>of our <chord name="F"/>own,<br/>We ask no <chord name="Csus4"/>lus<chord name="C"/><chord name="F/A"/>ter <chord name="Gm/Bb"/>of<chord name="F/C"/> <chord name="C"/>our <chord name="F"/>own.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="F"/>Grant us Thy truth to <chord name="Gm/Bb"/>make<chord name="F/C"/> <chord name="C"/>us <chord name="F"/>free,<br/>And kindling hearts that <chord name="C/G"/>burn <chord name="G7"/>for <chord name="C"/>Thee;<br/>Till all Thy <chord name="F/C"/>living <chord name="C7"/>altars <chord name="F"/>claim<br/><chord name="D7/F#"/>One holy <chord name="Gm"/>light, <chord name="Gm7/F"/>one <chord name="C7/E"/>heavenly <chord name="F"/>flame!<br/>One holy <chord name="Csus4"/>light,<chord name="C"/> <chord name="F/A"/>one <chord name="Gm/Bb"/>heaven<chord name="F/C"/><chord name="C"/>ly <chord name="F"/>flame.</lines>
+    </verse>
+  </lyrics>
+</song>

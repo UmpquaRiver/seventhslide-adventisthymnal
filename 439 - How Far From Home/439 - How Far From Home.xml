@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>How Far From Home?</title>
+    </titles>
+    <authors>
+      <author type="words">Annie R. Smith</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Db</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="439"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Annie R. Smith, 1853 (1828-1855)</comment>
+      <comment>Music: Arranged</comment>
+      <comment>Tune: TIS MIDNIGHT HOUR</comment>
+      <comment>Meter: 8.8.8.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>How far from home? I <chord name="Gb"/>asked, as <chord name="Db"/>on<br/>I <chord name="Ab7"/>bent my steps— the <chord name="Gb/Db"/>watch<chord name="Db"/>man spake:<br/>"The long, dark night is <chord name="Gb"/>almost <chord name="Db"/>gone,<br/>The <chord name="Ab7"/>morning soon will <chord name="Db"/>break.<br/>Then <chord name="Ab7"/>weep no more, but <chord name="Gb/Db"/>speed <chord name="Db"/>thy flight,<br/>With <chord name="Ab7"/>Hope's bright star thy <chord name="Gb/Db"/>guid<chord name="Db"/>ing ray,<br/>Till thou shalt reach the <chord name="Gb"/>realms of <chord name="Db"/>light,<br/>In <chord name="Ab7"/>everlasting <chord name="Db"/>day."</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>I asked the warrior <chord name="Gb"/>on the <chord name="Db"/>field;<br/>This <chord name="Ab7"/>was his soul-in<chord name="Gb/Db"/>spir<chord name="Db"/>ing song:<br/>"With courage, bold, the <chord name="Gb"/>sword I'll <chord name="Db"/>wield,<br/>The <chord name="Ab7"/>battle is not <chord name="Db"/>long.<br/>Then <chord name="Ab7"/>weep no more, but <chord name="Gb/Db"/>well <chord name="Db"/>endure<br/>The <chord name="Ab7"/>conflict, till thy <chord name="Gb/Db"/>work <chord name="Db"/>is done;<br/>For this we know, the <chord name="Gb"/>prize is <chord name="Db"/>sure,<br/>When <chord name="Ab7"/>victory is <chord name="Db"/>won."</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>I asked again; earth, <chord name="Gb"/>sea, and <chord name="Db"/>sun<br/>Seemed, <chord name="Ab7"/>with one voice, to <chord name="Gb/Db"/>make <chord name="Db"/>reply:<br/>"Time's wasting sands are <chord name="Gb"/>nearly <chord name="Db"/>run,<br/>E<chord name="Ab7"/>ternity is <chord name="Db"/>nigh.<br/>Then <chord name="Ab7"/>weep no more— with <chord name="Gb/Db"/>warn<chord name="Db"/>ing tones,<br/>Por<chord name="Ab7"/>tentous signs are <chord name="Gb/Db"/>thick<chord name="Db"/>ening round,<br/>The whole creation, <chord name="Gb"/>waiting, <chord name="Db"/>groans,<br/>To <chord name="Ab7"/>hear the trumpet <chord name="Db"/>sound."</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>Not far from home! O <chord name="Gb"/>blessed <chord name="Db"/>thought!<br/>The <chord name="Ab7"/>traveler's lonely <chord name="Gb/Db"/>heart <chord name="Db"/>to cheer;<br/>Which oft a healing <chord name="Gb"/>balm has <chord name="Db"/>brought,<br/>And <chord name="Ab7"/>dried the mourner's <chord name="Db"/>tear.<br/>Then <chord name="Ab7"/>weep no more, since <chord name="Gb/Db"/>we <chord name="Db"/>shall meet<br/>Where <chord name="Ab7"/>weary footsteps <chord name="Gb/Db"/>nev<chord name="Db"/>er roam—<br/>Our trials past, our <chord name="Gb"/>joys com<chord name="Db"/>plete,<br/>Safe <chord name="Ab7"/>in our Father's <chord name="Db"/>home.</lines>
+    </verse>
+  </lyrics>
+</song>

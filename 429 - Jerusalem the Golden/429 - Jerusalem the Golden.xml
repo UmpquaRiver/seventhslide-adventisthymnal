@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jerusalem the Golden</title>
+    </titles>
+    <authors>
+      <author type="words">Bernard of Cluny</author>
+      <author type="translation" lang="en">John M. Neale</author>
+      <author type="music">Alexander Ewing</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>C</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="429"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Bernard of Cluny, 12th century; Tr. by John M. Neale, 1851 (1818-1866)</comment>
+      <comment>Music: Alexander Ewing, 1853 (1830-1895)</comment>
+      <comment>Tune: EWING</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>Jerusalem the <chord name="G"/>gold<chord name="C"/>en,<br/>With milk and <chord name="E7"/>honey <chord name="Am"/>blest,<br/><chord name="F"/>Be<chord name="C"/>neath thy <chord name="E7"/>contem<chord name="Am"/>pla<chord name="G"/>tion<br/><chord name="C"/>Sink <chord name="Am"/>heart <chord name="C"/>and <chord name="G"/>voice <chord name="Am"/>op<chord name="G"/>pressed.<br/>I <chord name="F"/>know <chord name="C"/>not, <chord name="F"/>O <chord name="E"/>I <chord name="Am"/>know <chord name="G"/>not<br/>What <chord name="C"/>holy <chord name="Dm/F"/>joys <chord name="D7/A"/>are <chord name="G"/>there;<br/><chord name="G7/F"/>What <chord name="C/E"/>radi<chord name="E/G#"/>ancy <chord name="E7"/>of <chord name="Am"/>glo<chord name="G"/>ry,<br/><chord name="C"/>What <chord name="Am"/>bliss <chord name="C/E"/>be<chord name="G"/>yond com<chord name="C"/>pare.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>They stand, those halls of <chord name="G"/>Zi<chord name="C"/>on,<br/>All jubi<chord name="E7"/>lant with <chord name="Am"/>song,<br/><chord name="F"/>And <chord name="C"/>bright with <chord name="E7"/>many an <chord name="Am"/>an<chord name="G"/>gel,<br/><chord name="C"/>And <chord name="Am"/>all <chord name="C"/>the <chord name="G"/>mar<chord name="Am"/>tyr <chord name="G"/>throng.<br/>The <chord name="F"/>Prince <chord name="C"/>is <chord name="F"/>ev<chord name="E"/>er <chord name="Am"/>in <chord name="G"/>them,<br/>The <chord name="C"/>daylight <chord name="Dm/F"/>is <chord name="D7/A"/>se<chord name="G"/>rene;<br/><chord name="G7/F"/>The <chord name="C/E"/>pastures <chord name="E/G#"/>of <chord name="E7"/>the <chord name="Am"/>bless<chord name="G"/>ed<br/><chord name="C"/>Are <chord name="Am"/>decked <chord name="C/E"/>in <chord name="G"/>glorious <chord name="C"/>sheen.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>There is the throne of <chord name="G"/>Da<chord name="C"/>vid,<br/>And there, from <chord name="E7"/>care re<chord name="Am"/>leased,<br/><chord name="F"/>The <chord name="C"/>shout of <chord name="E7"/>them that <chord name="Am"/>tri<chord name="G"/>umph,<br/><chord name="C"/>The <chord name="Am"/>song <chord name="C"/>of <chord name="G"/>them <chord name="Am"/>that <chord name="G"/>feast;<br/>And <chord name="F"/>they <chord name="C"/>who, <chord name="F"/>with <chord name="E"/>their <chord name="Am"/>Lead<chord name="G"/>er,<br/>Have <chord name="C"/>conquered <chord name="Dm/F"/>in <chord name="D7/A"/>the <chord name="G"/>fight,<br/><chord name="G7/F"/>For<chord name="C/E"/>ever <chord name="E/G#"/>and <chord name="E7"/>for<chord name="Am"/>ev<chord name="G"/>er<br/><chord name="C"/>Are <chord name="Am"/>clad <chord name="C/E"/>in <chord name="G"/>robes of <chord name="C"/>white.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="C"/>O sweet and blessed <chord name="G"/>coun<chord name="C"/>try,<br/>The home of <chord name="E7"/>God's e<chord name="Am"/>lect!<br/><chord name="F"/>O <chord name="C"/>sweet and <chord name="E7"/>blessed <chord name="Am"/>coun<chord name="G"/>try,<br/><chord name="C"/>That <chord name="Am"/>ea<chord name="C"/>ger <chord name="G"/>hearts <chord name="Am"/>ex<chord name="G"/>pect!<br/>Je<chord name="F"/>sus, <chord name="C"/>in <chord name="F"/>mer<chord name="E"/>cy <chord name="Am"/>bring <chord name="G"/>us<br/>To <chord name="C"/>that dear <chord name="Dm/F"/>land <chord name="D7/A"/>of <chord name="G"/>rest;<br/><chord name="G7/F"/>Who <chord name="C/E"/>art, with <chord name="E/G#"/>God <chord name="E7"/>the <chord name="Am"/>Fa<chord name="G"/>ther,<br/><chord name="C"/>And <chord name="Am"/>Spir<chord name="C/E"/>it, <chord name="G"/>ever <chord name="C"/>blest.</lines>
+    </verse>
+  </lyrics>
+</song>

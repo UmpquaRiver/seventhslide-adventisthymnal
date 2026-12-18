@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Be Thou My Vision</title>
+    </titles>
+    <authors>
+      <author type="translation" lang="en">Mary Byrne</author>
+      <author type="translation" lang="en">Eleanor Hull</author>
+      <author type="music">David Evans</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="547"/>
+    </songbooks>
+    <comments>
+      <comment>Words: 8th century Irish, Tr. by Mary Byrne, 1905 (1880-1931); Versified by Eleanor Hull, 1912 (1860-1935)</comment>
+      <comment>Music: SLANE 10.10.9.10.; Arr. by David Evans (1874-1948)</comment>
+      <comment>Tune: SLANE</comment>
+      <comment>Meter: 10.10.9.10.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb/G"/>Be <chord name="Ab"/>Thou <chord name="Eb/G"/>my <chord name="Fm"/>vi<chord name="Bb/D"/>sion, <chord name="Fm"/>O <chord name="Cm"/>Lord <chord name="Cm7/Bb"/>of <chord name="Ab"/>my <chord name="Eb"/>heart;<br/><chord name="Bb/D"/>Naught <chord name="F7/C"/>be <chord name="Bb"/>all <chord name="F/A"/>else <chord name="Gm"/>to <chord name="Eb"/>me <chord name="Cm"/>Save <chord name="Bb/D"/>that <chord name="Eb"/>Thou <chord name="Bb"/>art,<br/><chord name="Ab"/>Thou <chord name="Fm"/>my <chord name="Cm"/>best thought,<chord name="Gm"/> By <chord name="Bb/D"/>day <chord name="Eb/G"/>or <chord name="Bb7/F"/>by <chord name="Cm/Eb"/>night,<chord name="Fm"/><chord name="Bb/D"/><br/><chord name="Cm"/>Waking <chord name="Bb"/>or <chord name="Cm/G"/>sleep<chord name="Eb"/>ing, Thy <chord name="Fm/Ab"/>pres<chord name="Cm"/>ence <chord name="Ab"/>my <chord name="Eb"/>light.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb/G"/>Be <chord name="Ab"/>Thou <chord name="Eb/G"/>my <chord name="Fm"/>wis<chord name="Bb/D"/>dom, <chord name="Fm"/>Be <chord name="Cm"/>Thou <chord name="Cm7/Bb"/>my <chord name="Ab"/>true <chord name="Eb"/>word;<br/><chord name="Bb/D"/>I <chord name="F7/C"/>ev<chord name="Bb"/>er <chord name="F/A"/>with<chord name="Gm"/> <chord name="Eb"/>Thee, <chord name="Cm"/>Thou <chord name="Bb/D"/>with <chord name="Eb"/>me, <chord name="Bb"/>Lord;<br/><chord name="Ab"/>Thou <chord name="Fm"/>my <chord name="Cm"/>great Fa<chord name="Gm"/>ther, <chord name="Bb/D"/>I <chord name="Eb/G"/>Thy <chord name="Bb7/F"/>true <chord name="Cm/Eb"/>son;<chord name="Fm"/><chord name="Bb/D"/><br/><chord name="Cm"/>Thou in <chord name="Bb"/>me <chord name="Cm/G"/>dwell<chord name="Eb"/>ing, and <chord name="Fm/Ab"/>I <chord name="Cm"/>with <chord name="Ab"/>Thee <chord name="Eb"/>one.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb/G"/>Rich<chord name="Ab"/>es <chord name="Eb/G"/>I <chord name="Fm"/>heed <chord name="Bb/D"/>not, <chord name="Fm"/>Nor <chord name="Cm"/>man's <chord name="Cm7/Bb"/>emp<chord name="Ab"/>ty <chord name="Eb"/>praise;<br/><chord name="Bb/D"/>Thou <chord name="F7/C"/>my <chord name="Bb"/>in<chord name="F/A"/>her<chord name="Gm"/>it<chord name="Eb"/>ance, <chord name="Cm"/>Now <chord name="Bb/D"/>and <chord name="Eb"/>al<chord name="Bb"/>ways:<br/><chord name="Ab"/>Thou <chord name="Fm"/>and <chord name="Cm"/>Thou on<chord name="Gm"/>ly, <chord name="Bb/D"/>first <chord name="Eb/G"/>in <chord name="Bb7/F"/>my <chord name="Cm/Eb"/>heart,<chord name="Fm"/><chord name="Bb/D"/><br/><chord name="Cm"/>High King <chord name="Bb"/>of <chord name="Cm/G"/>heav<chord name="Eb"/>en, my <chord name="Fm/Ab"/>trea<chord name="Cm"/>sure <chord name="Ab"/>Thou <chord name="Eb"/>art.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Eb/G"/>High <chord name="Ab"/>King <chord name="Eb/G"/>of <chord name="Fm"/>heav<chord name="Bb/D"/>en, <chord name="Fm"/>When <chord name="Cm"/>vic<chord name="Cm7/Bb"/>t'ry <chord name="Ab"/>is <chord name="Eb"/>won<br/><chord name="Bb/D"/>May <chord name="F7/C"/>I <chord name="Bb"/>reach <chord name="F/A"/>heav<chord name="Gm"/>en's <chord name="Eb"/>joys, <chord name="Cm"/>O <chord name="Bb/D"/>bright <chord name="Eb"/>heaven's <chord name="Bb"/>Sun!<br/><chord name="Ab"/>Heart <chord name="Fm"/>of <chord name="Cm"/>my own <chord name="Gm"/>heart, what<chord name="Bb/D"/>ev<chord name="Eb/G"/>er <chord name="Bb7/F"/>be<chord name="Cm/Eb"/>fall,<chord name="Fm"/><chord name="Bb/D"/><br/><chord name="Cm"/>Still be <chord name="Bb"/>my <chord name="Cm/G"/>vi<chord name="Eb"/>sion, O <chord name="Fm/Ab"/>rul<chord name="Cm"/>er <chord name="Ab"/>of <chord name="Eb"/>all.</lines>
+    </verse>
+  </lyrics>
+</song>

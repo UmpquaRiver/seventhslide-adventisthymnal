@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Just as I Am</title>
+    </titles>
+    <authors>
+      <author type="words">Charlotte Elliott</author>
+      <author type="music">Arthur H. Brown</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4 v5 v6</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="313"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Charlotte Elliott, 1834 (1789-1871)</comment>
+      <comment>Music: Arthur H. Brown (1830-1926)</comment>
+      <comment>Tune: SAFFRON WALDEN</comment>
+      <comment>Meter: 8.8.8.6.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Just <chord name="A7/G"/>as <chord name="Bm"/>I <chord name="D/F#"/>am, with<chord name="Em7"/>out <chord name="G/D"/>one <chord name="A7/C#"/>plea,<br/><chord name="D"/>But that Thy <chord name="Em/G"/>blood<chord name="A7/G"/> <chord name="D/F#"/>was <chord name="Em"/>shed<chord name="A7/E"/> <chord name="D"/>for <chord name="A"/>me,<br/>And that <chord name="A7/G"/>Thou <chord name="D/F#"/>bid'st <chord name="D7/F#"/>me <chord name="G"/>come <chord name="Em7"/>to <chord name="A"/>Thee,<br/><chord name="F#m"/>O <chord name="Bm"/>Lamb <chord name="G"/>of <chord name="D/A"/>God, <chord name="A7"/>I <chord name="D"/>come.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Just <chord name="A7/G"/>as <chord name="Bm"/>I <chord name="D/F#"/>am, and <chord name="Em7"/>wait<chord name="G/D"/>ing <chord name="A7/C#"/>not<br/><chord name="D"/>To rid my <chord name="Em/G"/>soul<chord name="A7/G"/> <chord name="D/F#"/>of <chord name="Em"/>one<chord name="A7/E"/> <chord name="D"/>dark <chord name="A"/>blot,<br/>To Thee <chord name="A7/G"/>whose <chord name="D/F#"/>blood <chord name="D7/F#"/>can <chord name="G"/>cleanse <chord name="Em7"/>each <chord name="A"/>spot,<br/><chord name="F#m"/>O <chord name="Bm"/>Lamb <chord name="G"/>of <chord name="D/A"/>God, <chord name="A7"/>I <chord name="D"/>come.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Just <chord name="A7/G"/>as <chord name="Bm"/>I <chord name="D/F#"/>am, though <chord name="Em7"/>tossed <chord name="G/D"/>a<chord name="A7/C#"/>bout<br/><chord name="D"/>With many a <chord name="Em/G"/>con<chord name="A7/G"/><chord name="D/F#"/>flict, <chord name="Em"/>man<chord name="A7/E"/><chord name="D"/>y a <chord name="A"/>doubt;<br/>"Fightings <chord name="A7/G"/>with<chord name="D/F#"/>in, <chord name="D7/F#"/>and <chord name="G"/>fears <chord name="Em7"/>with<chord name="A"/>out,"<br/><chord name="F#m"/>O <chord name="Bm"/>Lamb <chord name="G"/>of <chord name="D/A"/>God, <chord name="A7"/>I <chord name="D"/>come.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Just <chord name="A7/G"/>as <chord name="Bm"/>I <chord name="D/F#"/>am, poor, <chord name="Em7"/>wretch<chord name="G/D"/>ed, <chord name="A7/C#"/>blind;<br/><chord name="D"/>Sight, riches, <chord name="Em/G"/>heal<chord name="A7/G"/><chord name="D/F#"/>ing <chord name="Em"/>of<chord name="A7/E"/> <chord name="D"/>the <chord name="A"/>mind,<br/>Yea, all <chord name="A7/G"/>I <chord name="D/F#"/>need, <chord name="D7/F#"/>in <chord name="G"/>Thee <chord name="Em7"/>I <chord name="A"/>find,<br/><chord name="F#m"/>O <chord name="Bm"/>Lamb <chord name="G"/>of <chord name="D/A"/>God, <chord name="A7"/>I <chord name="D"/>come.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="D"/>Just <chord name="A7/G"/>as <chord name="Bm"/>I <chord name="D/F#"/>am, Thou <chord name="Em7"/>wilt <chord name="G/D"/>re<chord name="A7/C#"/>ceive,<br/><chord name="D"/>Wilt welcome, <chord name="Em/G"/>par<chord name="A7/G"/><chord name="D/F#"/>don, <chord name="Em"/>cleanse,<chord name="A7/E"/> <chord name="D"/>re<chord name="A"/>lieve;<br/>Because <chord name="A7/G"/>Thy <chord name="D/F#"/>prom<chord name="D7/F#"/>ise <chord name="G"/>I <chord name="Em7"/>be<chord name="A"/>lieve,<br/><chord name="F#m"/>O <chord name="Bm"/>Lamb <chord name="G"/>of <chord name="D/A"/>God, <chord name="A7"/>I <chord name="D"/>come.</lines>
+    </verse>
+    <verse name="v6">
+      <lines><chord name="D"/>Just <chord name="A7/G"/>as <chord name="Bm"/>I <chord name="D/F#"/>am, Thy <chord name="Em7"/>love <chord name="G/D"/>I <chord name="A7/C#"/>own<br/><chord name="D"/>Has broken <chord name="Em/G"/>ev<chord name="A7/G"/><chord name="D/F#"/>ery <chord name="Em"/>bar<chord name="A7/E"/><chord name="D"/>rier <chord name="A"/>down;<br/>Now to <chord name="A7/G"/>be <chord name="D/F#"/>Thine, <chord name="D7/F#"/>and <chord name="G"/>Thine <chord name="Em7"/>a<chord name="A"/>lone,<br/><chord name="F#m"/>O <chord name="Bm"/>Lamb <chord name="G"/>of <chord name="D/A"/>God, <chord name="A7"/>I <chord name="D"/>come.</lines>
+    </verse>
+  </lyrics>
+</song>

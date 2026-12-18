@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Songs of Thankfulness and Praise</title>
+    </titles>
+    <authors>
+      <author type="words">Christopher Wordsworth</author>
+      <author type="music">Martin Shaw</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="145"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Christopher Wordsworth (1807-1885)</comment>
+      <comment>Music: Martin Shaw (1875-1958)</comment>
+      <comment>Tune: RILEY</comment>
+      <comment>Meter: 7.7.7.7.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Songs of <chord name="C"/>thank<chord name="D"/>ful<chord name="G/B"/>ness <chord name="Em"/>and <chord name="D"/>praise,<br/><chord name="G"/>Jesus, <chord name="C"/>Lord, <chord name="D"/>to <chord name="G/B"/>You <chord name="C"/>we <chord name="G"/>raise,<br/><chord name="C"/>Mani<chord name="G"/>fest<chord name="D/F#"/>ed <chord name="Em7"/>by <chord name="A7"/>the <chord name="D"/>star<br/><chord name="G"/>To the <chord name="C"/>sag<chord name="D"/>es <chord name="G/B"/>from <chord name="C"/>a<chord name="G"/>far;<br/>Branch of <chord name="C/E"/>roy<chord name="G"/>al <chord name="Am/C"/>Da<chord name="E"/>vid's <chord name="Am"/>stem<br/><chord name="D/F#"/>In <chord name="C/E"/>Your <chord name="Bm/D"/>birth <chord name="Am/C"/>at <chord name="G/B"/>Beth<chord name="C"/>le<chord name="Dsus4"/>hem;<chord name="D"/><br/><chord name="G"/>Anthems <chord name="C"/>be <chord name="D"/>to <chord name="G/B"/>You <chord name="Em"/>ad<chord name="D"/>dressed,<br/><chord name="G"/>God in <chord name="C"/>man <chord name="D"/>made <chord name="G/B"/>man<chord name="C"/>i<chord name="G"/>fest.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Mani<chord name="C"/>fest <chord name="D"/>at <chord name="G/B"/>Jor<chord name="Em"/>dan's <chord name="D"/>stream,<br/><chord name="G"/>Prophet, <chord name="C"/>Priest, <chord name="D"/>and <chord name="G/B"/>King <chord name="C"/>su<chord name="G"/>preme;<br/><chord name="C"/>And at <chord name="G"/>Ca<chord name="D/F#"/>na, <chord name="Em7"/>wed<chord name="A7"/>ding <chord name="D"/>guest,<br/><chord name="G"/>In Your <chord name="C"/>God<chord name="D"/>head <chord name="G/B"/>man<chord name="C"/>i<chord name="G"/>fest;<br/>Mani<chord name="C/E"/>fest <chord name="G"/>in <chord name="Am/C"/>power <chord name="E"/>di<chord name="Am"/>vine,<br/><chord name="D/F#"/>Chang<chord name="C/E"/>ing <chord name="Bm/D"/>wa<chord name="Am/C"/>ter <chord name="G/B"/>in<chord name="C"/>to <chord name="Dsus4"/>wine;<chord name="D"/><br/><chord name="G"/>Anthems <chord name="C"/>be <chord name="D"/>to <chord name="G/B"/>You <chord name="Em"/>ad<chord name="D"/>dressed,<br/><chord name="G"/>God in <chord name="C"/>man <chord name="D"/>made <chord name="G/B"/>man<chord name="C"/>i<chord name="G"/>fest.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Mani<chord name="C"/>fest <chord name="D"/>in <chord name="G/B"/>mak<chord name="Em"/>ing <chord name="D"/>whole<br/><chord name="G"/>Palsied <chord name="C"/>limbs <chord name="D"/>and <chord name="G/B"/>faint<chord name="C"/>ing <chord name="G"/>soul;<br/><chord name="C"/>Mani<chord name="G"/>fest <chord name="D/F#"/>in <chord name="Em7"/>val<chord name="A7"/>iant <chord name="D"/>fight,<br/><chord name="G"/>Quelling <chord name="C"/>all <chord name="D"/>the <chord name="G/B"/>dev<chord name="C"/>il's <chord name="G"/>might;<br/>Mani<chord name="C/E"/>fest <chord name="G"/>in <chord name="Am/C"/>gra<chord name="E"/>cious <chord name="Am"/>will,<br/><chord name="D/F#"/>Ev<chord name="C/E"/>er <chord name="Bm/D"/>bring<chord name="Am/C"/>ing <chord name="G/B"/>good <chord name="C"/>from <chord name="Dsus4"/>ill;<chord name="D"/><br/><chord name="G"/>Anthems <chord name="C"/>be <chord name="D"/>to <chord name="G/B"/>You <chord name="Em"/>ad<chord name="D"/>dressed,<br/><chord name="G"/>God in <chord name="C"/>man <chord name="D"/>made <chord name="G/B"/>man<chord name="C"/>i<chord name="G"/>fest.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>Grant us <chord name="C"/>grace <chord name="D"/>to <chord name="G/B"/>see <chord name="Em"/>You, <chord name="D"/>Lord,<br/><chord name="G"/>Mirrored <chord name="C"/>in <chord name="D"/>Your <chord name="G/B"/>ho<chord name="C"/>ly <chord name="G"/>Word;<br/><chord name="C"/>May we <chord name="G"/>im<chord name="D/F#"/>i<chord name="Em7"/>tate <chord name="A7"/>Your <chord name="D"/>way,<br/><chord name="G"/>And be <chord name="C"/>pure, <chord name="D"/>as <chord name="G/B"/>pure <chord name="C"/>we <chord name="G"/>may,<br/>That we <chord name="C/E"/>like <chord name="G"/>to <chord name="Am/C"/>You <chord name="E"/>may <chord name="Am"/>be<br/><chord name="D/F#"/>At <chord name="C/E"/>Your <chord name="Bm/D"/>great <chord name="Am/C"/>e<chord name="G/B"/>piph<chord name="C"/>a<chord name="Dsus4"/>ny;<chord name="D"/><br/><chord name="G"/>Let us <chord name="C"/>praise <chord name="D"/>You, <chord name="G/B"/>ev<chord name="Em"/>er <chord name="D"/>blest,<br/><chord name="G"/>God in <chord name="C"/>man <chord name="D"/>made <chord name="G/B"/>man<chord name="C"/>i<chord name="G"/>fest.</lines>
+    </verse>
+  </lyrics>
+</song>

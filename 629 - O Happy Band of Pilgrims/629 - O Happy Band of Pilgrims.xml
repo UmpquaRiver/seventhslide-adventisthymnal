@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Happy Band of Pilgrims</title>
+    </titles>
+    <authors>
+      <author type="words">Joseph the Hymnographer</author>
+      <author type="translation" lang="en">John M. Neale</author>
+      <author type="music">Melchior Vulpius</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="629"/>
+    </songbooks>
+    <comments>
+      <comment>Words: From Joseph the Hymnographer, c. 840 (c. 800-883); Tr. by John M. Neale, 1862 (1818-1866)</comment>
+      <comment>Music: VULPIUS 7.6.7.6.; Arr. from Melchior Vulpius (1560-1616)</comment>
+      <comment>Tune: VULPIUS</comment>
+      <comment>Meter: 7.6.7.6.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>O hap<chord name="A/C#"/>py <chord name="D"/>band <chord name="G/B"/>of <chord name="A"/>pil<chord name="D"/>grims,<br/><chord name="G"/>If <chord name="D/F#"/>on<chord name="Em"/>ward <chord name="D"/>ye <chord name="A"/>will <chord name="D"/>tread<br/>With <chord name="G"/>Je<chord name="A7/E"/>sus <chord name="Bm"/>as <chord name="A/C#"/>your <chord name="D"/>fel<chord name="E"/><chord name="A"/>low,<br/><chord name="D"/>To <chord name="G/B"/>Jesus as <chord name="A"/>your <chord name="D"/>Head!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>O hap<chord name="A/C#"/>py <chord name="D"/>if <chord name="G/B"/>ye <chord name="A"/>la<chord name="D"/>bor<br/><chord name="G"/>As <chord name="D/F#"/>Je<chord name="Em"/>sus <chord name="D"/>did <chord name="A"/>for <chord name="D"/>men;<br/>O <chord name="G"/>hap<chord name="A7/E"/>py <chord name="Bm"/>if <chord name="A/C#"/>ye <chord name="D"/>hun<chord name="E"/><chord name="A"/>ger<br/><chord name="D"/>As <chord name="G/B"/>Jesus hun<chord name="A"/>gered <chord name="D"/>then!</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>The tri<chord name="A/C#"/>als <chord name="D"/>that <chord name="G/B"/>be<chord name="A"/>set <chord name="D"/>you,<br/><chord name="G"/>The <chord name="D/F#"/>sor<chord name="Em"/>rows <chord name="D"/>ye <chord name="A"/>en<chord name="D"/>dure,<br/>The <chord name="G"/>man<chord name="A7/E"/>i<chord name="Bm"/>fold <chord name="A/C#"/>temp<chord name="D"/>ta<chord name="E"/><chord name="A"/>tions<br/><chord name="D"/>That <chord name="G/B"/>death alone <chord name="A"/>can <chord name="D"/>cure,</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>What are <chord name="A/C#"/>they <chord name="D"/>but <chord name="G/B"/>His <chord name="A"/>jew<chord name="D"/>els<br/><chord name="G"/>Of <chord name="D/F#"/>right <chord name="Em"/>ce<chord name="D"/>les<chord name="A"/>tial <chord name="D"/>worth?<br/>What <chord name="G"/>are <chord name="A7/E"/>they <chord name="Bm"/>but <chord name="A/C#"/>the <chord name="D"/>lad<chord name="E"/><chord name="A"/>der<br/><chord name="D"/>Set <chord name="G/B"/>up to heaven <chord name="A"/>on <chord name="D"/>earth?</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="D"/>O hap<chord name="A/C#"/>py <chord name="D"/>band <chord name="G/B"/>of <chord name="A"/>pil<chord name="D"/>grims,<br/><chord name="G"/>Look <chord name="D/F#"/>up<chord name="Em"/>ward <chord name="D"/>to <chord name="A"/>the <chord name="D"/>skies,<br/>Where <chord name="G"/>such <chord name="A7/E"/>a <chord name="Bm"/>light <chord name="A/C#"/>af<chord name="D"/>flic<chord name="E"/><chord name="A"/>tion<br/><chord name="D"/>Shall <chord name="G/B"/>win you such <chord name="A"/>a <chord name="D"/>prize!</lines>
+    </verse>
+  </lyrics>
+</song>

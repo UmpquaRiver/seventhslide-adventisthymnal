@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Still, Still With Thee</title>
+    </titles>
+    <authors>
+      <author type="words">Harriet Beecher Stowe</author>
+      <author type="music">Felix Mendelssohn</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="498"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Harriet Beecher Stowe, 1853 (1812-1896)</comment>
+      <comment>Music: Arr. from Felix Mendelssohn (1809-1847)</comment>
+      <comment>Tune: CONSOLATION</comment>
+      <comment>Meter: 11.10.11.10.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Still, still with <chord name="G/B"/>Thee, <chord name="D"/>when <chord name="Em/G"/>pur<chord name="D/F#"/>ple <chord name="A7/E"/>morn<chord name="D"/>ing break<chord name="A"/>eth,<br/><chord name="Am"/>When <chord name="Em/G"/>the <chord name="B7/F#"/>bird <chord name="Em"/>waketh, <chord name="Em/A"/>and <chord name="A7"/>the shadows <chord name="D"/>flee;<br/>Fairer than <chord name="Bm"/>morn<chord name="F#7/C#"/>ing, <chord name="Bm/D"/>love<chord name="B7/D#"/>li<chord name="Em"/>er <chord name="B7/A"/>than <chord name="Gaug"/>day<chord name="Em/G"/>light,<br/><chord name="Am"/>Dawns <chord name="Em/G"/>the <chord name="B7/F#"/>sweet <chord name="Em"/>conscious<chord name="Em/A"/>ness, <chord name="A7"/>I am with <chord name="D"/>Thee.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Alone with <chord name="G/B"/>Thee, <chord name="D"/>a<chord name="Em/G"/>mid <chord name="D/F#"/>the <chord name="A7/E"/>mys<chord name="D"/>tic shad<chord name="A"/>ows,<br/><chord name="Am"/>The <chord name="Em/G"/>sol<chord name="B7/F#"/>emn <chord name="Em"/>hush of <chord name="Em/A"/>na<chord name="A7"/>ture newly <chord name="D"/>born;<br/>Alone with <chord name="Bm"/>Thee <chord name="F#7/C#"/>in <chord name="Bm/D"/>breath<chord name="B7/D#"/>less <chord name="Em"/>ad<chord name="B7/A"/>o<chord name="Gaug"/>ra<chord name="Em/G"/>tion,<br/><chord name="Am"/>In <chord name="Em/G"/>the <chord name="B7/F#"/>calm <chord name="Em"/>dew and <chord name="Em/A"/>fresh<chord name="A7"/>ness of the <chord name="D"/>morn.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Still, still with <chord name="G/B"/>Thee! <chord name="D"/>As <chord name="Em/G"/>to <chord name="D/F#"/>each <chord name="A7/E"/>new<chord name="D"/>born morn<chord name="A"/>ing<br/><chord name="Am"/>A <chord name="Em/G"/>fresh <chord name="B7/F#"/>and <chord name="Em"/>solemn <chord name="Em/A"/>splen<chord name="A7"/>dor still is <chord name="D"/>given,<br/>So does this <chord name="Bm"/>bless<chord name="F#7/C#"/>ed <chord name="Bm/D"/>con<chord name="B7/D#"/>scious<chord name="Em"/>ness, <chord name="B7/A"/>a<chord name="Gaug"/>wak<chord name="Em/G"/>ing,<br/><chord name="Am"/>Breathe <chord name="Em/G"/>each <chord name="B7/F#"/>day <chord name="Em"/>nearness <chord name="Em/A"/>un<chord name="A7"/>to Thee and <chord name="D"/>heaven.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>So shall it <chord name="G/B"/>be <chord name="D"/>at <chord name="Em/G"/>last, <chord name="D/F#"/>in <chord name="A7/E"/>that <chord name="D"/>bright morn<chord name="A"/>ing,<br/><chord name="Am"/>When <chord name="Em/G"/>the <chord name="B7/F#"/>soul <chord name="Em"/>waketh <chord name="Em/A"/>and <chord name="A7"/>life's shadows <chord name="D"/>flee;<br/>O in that <chord name="Bm"/>hour, <chord name="F#7/C#"/>fair<chord name="Bm/D"/>er <chord name="B7/D#"/>than <chord name="Em"/>day<chord name="B7/A"/>light <chord name="Gaug"/>dawn<chord name="Em/G"/>ing,<br/><chord name="Am"/>Shall <chord name="Em/G"/>rise <chord name="B7/F#"/>the <chord name="Em"/>glorious <chord name="Em/A"/>thought,<br/><chord name="A7"/>I am with <chord name="D"/>Thee.</lines>
+    </verse>
+  </lyrics>
+</song>

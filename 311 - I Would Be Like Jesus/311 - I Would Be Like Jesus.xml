@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>I Would Be Like Jesus</title>
+    </titles>
+    <authors>
+      <author type="words">James Rowe</author>
+      <author type="music">B. D. Ackley</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="311"/>
+    </songbooks>
+    <comments>
+      <comment>Words: James Rowe (1865-1933)</comment>
+      <comment>Music: B. D. Ackley (1872-1958)</comment>
+      <comment>Meter: C.M. Ref.</comment>
+      <comment>Time signature: 6/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Earthly <chord name="Gdim7"/>pleasures <chord name="G"/>vainly<br/><chord name="Am7/G"/>call <chord name="G"/>me;<br/>I would be like <chord name="Am7"/>Je<chord name="D7"/>sus;<br/>Nothing <chord name="Ddim7"/>worldly <chord name="D7"/>shall en<chord name="D7/C"/>thrall me;<br/><chord name="G/B"/>I <chord name="D"/>would <chord name="G"/>be <chord name="A7/E"/>like <chord name="D"/>Jesus.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="G"/>Be like <chord name="C/G"/>Je<chord name="G"/>sus, <chord name="A7"/>this my song,<br/><chord name="D"/>In <chord name="D7"/>the home and <chord name="G"/>in the throng;<br/>Be like Je<chord name="D"/>sus, <chord name="G"/>all <chord name="G7/B"/>day <chord name="C"/>long!<br/><chord name="G/D"/>I would be like <chord name="D7"/>Je<chord name="G"/>sus.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>He has <chord name="Gdim7"/>broken <chord name="G"/>every <chord name="Am7/G"/>fet<chord name="G"/>ter,<br/>I would be like <chord name="Am7"/>Je<chord name="D7"/>sus;<br/>That my <chord name="Ddim7"/>soul may <chord name="D7"/>serve Him <chord name="D7/C"/>better,<br/><chord name="G/B"/>I <chord name="D"/>would <chord name="G"/>be <chord name="A7/E"/>like <chord name="D"/>Jesus.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>All the <chord name="Gdim7"/>way from <chord name="G"/>earth to <chord name="Am7/G"/>glo<chord name="G"/>ry,<br/>I would be like <chord name="Am7"/>Je<chord name="D7"/>sus;<br/>Telling <chord name="Ddim7"/>o'er and <chord name="D7"/>o'er the <chord name="D7/C"/>story,<br/><chord name="G/B"/>I <chord name="D"/>would <chord name="G"/>be <chord name="A7/E"/>like <chord name="D"/>Jesus.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>That in <chord name="Gdim7"/>heaven <chord name="G"/>He may <chord name="Am7/G"/>meet <chord name="G"/>me,<br/>I would be like <chord name="Am7"/>Je<chord name="D7"/>sus;<br/>That His <chord name="Ddim7"/>words "Well <chord name="D7"/>done"<br/>may <chord name="D7/C"/>greet me,<br/><chord name="G/B"/>I <chord name="D"/>would <chord name="G"/>be <chord name="A7/E"/>like <chord name="D"/>Jesus.</lines>
+    </verse>
+  </lyrics>
+</song>

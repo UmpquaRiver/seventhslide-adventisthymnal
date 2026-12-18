@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>To the Name That Brings Salvation</title>
+    </titles>
+    <authors>
+      <author type="translation" lang="en">John Mason Neale</author>
+      <author type="translation" lang="en">Robert F. Neill</author>
+      <author type="music">Johann Christoph Bach</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="646"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Late 15th century; Tr. by John Mason Neale (1818-1866); and Robert F. Neill</comment>
+      <comment>Music: ST. LEONARD 8.7.8.7.7.7.; Johann Christoph Bach (1642-1703)</comment>
+      <comment>Tune: ST. LEONARD</comment>
+      <comment>Meter: 8.7.8.7.7.7.</comment>
+      <comment>Time signature: 4/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>To the <chord name="Gm7/F"/>name <chord name="C/E"/>that <chord name="Dm"/>brings <chord name="Gm/Bb"/>sal<chord name="C"/>vation<br/><chord name="Gm"/>Let <chord name="C"/>the <chord name="Dm"/>na<chord name="F/A"/>tions <chord name="Bb"/>bow <chord name="C7"/>the <chord name="F"/>head;<br/>Let them <chord name="Gm7/F"/>kneel <chord name="C/E"/>in <chord name="Dm"/>ad<chord name="Gm/Bb"/>o<chord name="C"/>ration<br/><chord name="Gm"/>When <chord name="C"/>this <chord name="Dm"/>name <chord name="F/A"/>of <chord name="Bb"/>names <chord name="C7"/>is <chord name="F"/>said;<br/>Let them <chord name="G7/F"/>pray <chord name="C/E"/>for <chord name="Dm7"/>res<chord name="G"/>to<chord name="C"/>ration<br/><chord name="Bb"/>Of <chord name="C"/>all <chord name="Dm"/>things <chord name="F/A"/>in <chord name="Csus4"/>Christ <chord name="C"/>the <chord name="F"/>head.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>He through <chord name="Gm7/F"/>ev<chord name="C/E"/>ery <chord name="Dm"/>gen<chord name="Gm/Bb"/>er<chord name="C"/>ation<br/><chord name="Gm"/>Rules <chord name="C"/>in <chord name="Dm"/>end<chord name="F/A"/>less <chord name="Bb"/>maj<chord name="C7"/>es<chord name="F"/>ty;<br/>May the <chord name="Gm7/F"/>kings <chord name="C/E"/>of <chord name="Dm"/>ev<chord name="Gm/Bb"/>ery <chord name="C"/>nation<br/><chord name="Gm"/>Now <chord name="C"/>fore<chord name="Dm"/>swear <chord name="F/A"/>their <chord name="Bb"/>en<chord name="C7"/>mi<chord name="F"/>ty,<br/>And with <chord name="G7/F"/>hum<chord name="C/E"/>ble <chord name="Dm7"/>ven<chord name="G"/>er<chord name="C"/>ation<br/><chord name="Bb"/>In <chord name="C"/>the <chord name="Dm"/>love <chord name="F/A"/>of <chord name="Csus4"/>God <chord name="C"/>a<chord name="F"/>gree.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Lord, we <chord name="Gm7/F"/>pray <chord name="C/E"/>for <chord name="Dm"/>up<chord name="Gm/Bb"/>right <chord name="C"/>rulers:<br/><chord name="Gm"/>Guard <chord name="C"/>them <chord name="Dm"/>sure<chord name="F/A"/>ly <chord name="Bb"/>in <chord name="C7"/>their <chord name="F"/>need<br/>From the <chord name="Gm7/F"/>van<chord name="C/E"/>i<chord name="Dm"/>ty <chord name="Gm/Bb"/>of <chord name="C"/>power<br/><chord name="Gm"/>And <chord name="C"/>the <chord name="Dm"/>emp<chord name="F/A"/>ti<chord name="Bb"/>ness <chord name="C7"/>of <chord name="F"/>greed;<br/>Let them <chord name="G7/F"/>see <chord name="C/E"/>the <chord name="Dm7"/>truth <chord name="G"/>of <chord name="C"/>lowness,<br/><chord name="Bb"/>And <chord name="C"/>on <chord name="Dm"/>jus<chord name="F/A"/>tice <chord name="Csus4"/>let <chord name="C"/>them <chord name="F"/>feed.</lines>
+    </verse>
+  </lyrics>
+</song>

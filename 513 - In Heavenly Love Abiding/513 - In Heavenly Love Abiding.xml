@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>In Heavenly Love Abiding</title>
+    </titles>
+    <authors>
+      <author type="words">Anna Waring</author>
+      <author type="music">David Evans</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="513"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Anna Waring, 1850 (1820-1910)</comment>
+      <comment>Music: Finnish Hymn Arr. by David Evans, 1927 (1874-1948)</comment>
+      <comment>Tune: NYLAND</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb/D"/>In <chord name="Eb"/>heaven<chord name="Bb7/F"/>ly <chord name="Eb/G"/>love <chord name="Cm"/>a<chord name="Fm"/>bid<chord name="Bb/D"/>ing,<br/><chord name="Bb7/F"/>No <chord name="Eb"/>change <chord name="Ab"/>my <chord name="Eb/G"/>heart <chord name="Fm"/>shall <chord name="Cm"/>fear;<br/><chord name="Bb/D"/>And <chord name="Eb"/>safe <chord name="Bb"/>is <chord name="Eb/G"/>such <chord name="Cm"/>con<chord name="Fm"/>fid<chord name="Bb/D"/>ing,<br/><chord name="Gm"/>For <chord name="Cm"/>noth<chord name="Ab"/><chord name="Eb/G"/>ing <chord name="Fm7"/>chang<chord name="Bb"/>es <chord name="Eb"/>here.<br/>The storm <chord name="Bb7/F"/>may <chord name="Ab"/>roar <chord name="Eb"/>with<chord name="Fsus4"/>out<chord name="F"/> <chord name="Bb"/>me,<br/><chord name="Eb/G"/>My <chord name="Ab"/>heart <chord name="Eb/G"/>may <chord name="Fm"/>low<chord name="Bb7/F"/> <chord name="Eb"/>be <chord name="Bbsus4"/>laid;<br/><chord name="Bb/D"/>But <chord name="Eb"/>God <chord name="Bb7/F"/>is <chord name="Eb/G"/>round <chord name="Cm"/>a<chord name="Fm"/>bout <chord name="Bb/D"/>me,<br/><chord name="Bb7"/>And <chord name="Cm"/>can<chord name="Ab"/> <chord name="Eb/G"/>I <chord name="Fm7"/>be <chord name="Bb"/>dis<chord name="Eb"/>mayed?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb/D"/>Wher<chord name="Eb"/>ev<chord name="Bb7/F"/>er <chord name="Eb/G"/>He <chord name="Cm"/>may <chord name="Fm"/>guide <chord name="Bb/D"/>me,<br/><chord name="Bb7/F"/>No <chord name="Eb"/>want <chord name="Ab"/>shall <chord name="Eb/G"/>turn <chord name="Fm"/>me <chord name="Cm"/>back;<br/><chord name="Bb/D"/>My <chord name="Eb"/>Shep<chord name="Bb"/>herd <chord name="Eb/G"/>is <chord name="Cm"/>be<chord name="Fm"/>side <chord name="Bb/D"/>me,<br/><chord name="Gm"/>And <chord name="Cm"/>noth<chord name="Ab"/><chord name="Eb/G"/>ing <chord name="Fm7"/>can <chord name="Bb"/>I <chord name="Eb"/>lack.<br/>His wis<chord name="Bb7/F"/>dom <chord name="Ab"/>ev<chord name="Eb"/>er <chord name="Fsus4"/>wak<chord name="F"/><chord name="Bb"/>eth,<br/><chord name="Eb/G"/>His <chord name="Ab"/>sight <chord name="Eb/G"/>is <chord name="Fm"/>nev<chord name="Bb7/F"/><chord name="Eb"/>er <chord name="Bbsus4"/>dim;<br/><chord name="Bb/D"/>He <chord name="Eb"/>knows <chord name="Bb7/F"/>the <chord name="Eb/G"/>way <chord name="Cm"/>He <chord name="Fm"/>tak<chord name="Bb/D"/>eth,<br/><chord name="Bb7"/>And <chord name="Cm"/>I<chord name="Ab"/> <chord name="Eb/G"/>will <chord name="Fm7"/>walk <chord name="Bb"/>with <chord name="Eb"/>Him.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb/D"/>Green <chord name="Eb"/>pas<chord name="Bb7/F"/>tures <chord name="Eb/G"/>are <chord name="Cm"/>be<chord name="Fm"/>fore <chord name="Bb/D"/>me,<br/><chord name="Bb7/F"/>Which <chord name="Eb"/>yet <chord name="Ab"/>I <chord name="Eb/G"/>have <chord name="Fm"/>not <chord name="Cm"/>seen;<br/><chord name="Bb/D"/>Bright <chord name="Eb"/>skies <chord name="Bb"/>will <chord name="Eb/G"/>soon <chord name="Cm"/>be <chord name="Fm"/>o'er <chord name="Bb/D"/>me,<br/><chord name="Gm"/>Where <chord name="Cm"/>dark<chord name="Ab"/><chord name="Eb/G"/>est <chord name="Fm7"/>clouds <chord name="Bb"/>have <chord name="Eb"/>been.<br/>My hope <chord name="Bb7/F"/>I <chord name="Ab"/>can<chord name="Eb"/>not <chord name="Fsus4"/>mea<chord name="F"/><chord name="Bb"/>sure,<br/><chord name="Eb/G"/>My <chord name="Ab"/>path <chord name="Eb/G"/>to <chord name="Fm"/>life<chord name="Bb7/F"/> <chord name="Eb"/>is <chord name="Bbsus4"/>free;<br/><chord name="Bb/D"/>My <chord name="Eb"/>Sav<chord name="Bb7/F"/>ior <chord name="Eb/G"/>has <chord name="Cm"/>my trea<chord name="Fm"/><chord name="Bb/D"/>sure,<br/><chord name="Bb7"/>And <chord name="Cm"/>He<chord name="Ab"/> <chord name="Eb/G"/>will <chord name="Fm7"/>walk <chord name="Bb"/>with <chord name="Eb"/>me.</lines>
+    </verse>
+  </lyrics>
+</song>

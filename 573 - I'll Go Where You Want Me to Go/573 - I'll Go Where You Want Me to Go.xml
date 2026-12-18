@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>I'll Go Where You Want Me to Go</title>
+    </titles>
+    <authors>
+      <author type="words">Mary Brown</author>
+      <author type="music">Carrie E. Rounsefell</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">132</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="573"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Mary Brown, 19th century</comment>
+      <comment>Music: 9.7.9.7.D.Ref.; Carrie E. Rounsefell (1861-1930)</comment>
+      <comment>Meter: 9.7.9.7.D. Ref.</comment>
+      <comment>Time signature: 6/8</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>It may not be on the <chord name="Ab"/>mountain's height,<br/>Or <chord name="Eb"/>over the stormy <chord name="Bb"/>sea;<br/>It <chord name="Eb"/>may not <chord name="Bb7/F"/>be at the <chord name="Eb/G"/>battle's <chord name="Ab"/>front<br/>My <chord name="Eb/Bb"/>Lord will have <chord name="Bb7"/>need of <chord name="Eb"/>me;<br/>But <chord name="Bb7"/>if by a still, small <chord name="Eb"/>voice He calls<br/>To <chord name="Bb7"/>paths I do not <chord name="Eb"/>know,<br/>I'll answer, dear <chord name="Bb7/F"/>Lord, with my <chord name="Eb/G"/>hand in <chord name="Ab"/>Thine,<br/>I'll <chord name="Eb/Bb"/>go where You want me<chord name="Bb7"/> to <chord name="Eb"/>go.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Eb"/>I'll <chord name="Bb"/>go where You want me to <chord name="Eb"/>go, dear Lord,<br/>O'er <chord name="Bb7"/>mountain, or plain, or <chord name="Eb"/>sea;<br/>I'll say what You <chord name="Bb7/F"/>want me to <chord name="Eb/G"/>say, dear <chord name="Ab"/>Lord,<br/>I'll <chord name="Eb/Bb"/>be what You want me<chord name="Bb7"/> to <chord name="Eb"/>be.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb"/>Perhaps today there are <chord name="Ab"/>loving words<br/>Which <chord name="Eb"/>Jesus would have me <chord name="Bb"/>speak;<br/>There <chord name="Eb"/>may be <chord name="Bb7/F"/>now, in the <chord name="Eb/G"/>paths of <chord name="Ab"/>sin,<br/>Some <chord name="Eb/Bb"/>wand'rer whom <chord name="Bb7"/>I should <chord name="Eb"/>seek.<br/>O <chord name="Bb7"/>Savior, if Thou wilt <chord name="Eb"/>be my Guide,<br/>Tho' <chord name="Bb7"/>dark and rugged the <chord name="Eb"/>way,<br/>My voice shall <chord name="Bb7/F"/>echo the <chord name="Eb/G"/>message <chord name="Ab"/>sweet,<br/>I'll <chord name="Eb/Bb"/>say what You want me<chord name="Bb7"/> to <chord name="Eb"/>say.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb"/>There's surely somewhere a <chord name="Ab"/>lowly place<br/>In <chord name="Eb"/>earth's harvest fields so <chord name="Bb"/>wide,<br/>Where <chord name="Eb"/>I may <chord name="Bb7/F"/>labor thro' <chord name="Eb/G"/>life's short <chord name="Ab"/>day<br/>For <chord name="Eb/Bb"/>Jesus, the <chord name="Bb7"/>Cruci<chord name="Eb"/>fied.<br/>So, <chord name="Bb7"/>trusting my all un<chord name="Eb"/>to Thy care,<br/>I <chord name="Bb7"/>know Thou lovest <chord name="Eb"/>me!<br/>I'll do Thy <chord name="Bb7/F"/>will with a <chord name="Eb/G"/>heart sin<chord name="Ab"/>cere,<br/>I'll <chord name="Eb/Bb"/>be what You want me<chord name="Bb7"/> to <chord name="Eb"/>be.</lines>
+    </verse>
+  </lyrics>
+</song>

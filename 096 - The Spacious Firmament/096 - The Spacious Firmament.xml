@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>The Spacious Firmament</title>
+    </titles>
+    <authors>
+      <author type="words">Joseph Addison</author>
+      <author type="music">F. J. Haydn</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="96"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Joseph Addison, 1712 (1672-1719)</comment>
+      <comment>Music: Arr. from F. J. Haydn, 1798 (1732-1809)</comment>
+      <comment>Tune: CREATION</comment>
+      <comment>Meter: L.M.D.</comment>
+      <comment>Time signature: 2/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>The spacious <chord name="D"/>firma<chord name="G"/>ment <chord name="C"/>on <chord name="G/D"/>high,<chord name="D"/><br/>With <chord name="D7/C"/>all <chord name="D/A"/>the <chord name="D7/F#"/>blue,<chord name="G"/> e<chord name="Am/C"/>the<chord name="A7/C#"/>real <chord name="Dsus4"/>sky,<chord name="D"/><br/>And <chord name="G"/>spangled <chord name="D"/>heavens, a <chord name="G"/>shin<chord name="C"/>ing <chord name="G/D"/>frame,<chord name="D"/><br/>Their <chord name="D7/C"/>great <chord name="D/A"/>O<chord name="D7/F#"/>rig<chord name="G"/>i<chord name="C"/>nal <chord name="D7"/>pro<chord name="G"/>claim.<br/>Th'unwearied sun from <chord name="D"/>day to <chord name="G"/>day<br/><chord name="D"/>Does <chord name="G/D"/>his Cre<chord name="D7"/>ator's <chord name="G/D"/>power dis<chord name="D"/>play,<br/>And pub<chord name="D7/C"/>lish<chord name="G/B"/>es to <chord name="D"/>every <chord name="G"/>land<br/><chord name="D"/>The <chord name="G"/>work of <chord name="Am/C"/>an al<chord name="G/D"/>might<chord name="D7"/>y <chord name="G"/>hand.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Soon as the <chord name="D"/>evening <chord name="G"/>shades <chord name="C"/>pre<chord name="G/D"/>vail,<chord name="D"/><br/>The <chord name="D7/C"/>moon <chord name="D/A"/>takes <chord name="D7/F#"/>up<chord name="G"/> the <chord name="Am/C"/>won<chord name="A7/C#"/>drous <chord name="Dsus4"/>tale;<chord name="D"/><br/>And <chord name="G"/>nightly <chord name="D"/>to the <chord name="G"/>lis<chord name="C"/>tening <chord name="G/D"/>earth<chord name="D"/><br/>Re<chord name="D7/C"/>peats <chord name="D/A"/>the <chord name="D7/F#"/>sto<chord name="G"/>ry <chord name="C"/>of <chord name="D7"/>her <chord name="G"/>birth;<br/>While all the stars that <chord name="D"/>round her <chord name="G"/>burn,<br/><chord name="D"/>And <chord name="G/D"/>all the <chord name="D7"/>planets <chord name="G/D"/>in their <chord name="D"/>turn,<br/>Confirm <chord name="D7/C"/>the <chord name="G/B"/>tidings <chord name="D"/>as they <chord name="G"/>roll,<br/><chord name="D"/>And <chord name="G"/>spread the <chord name="Am/C"/>truth from <chord name="G/D"/>pole <chord name="D7"/>to <chord name="G"/>pole.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>What though in <chord name="D"/>solemn <chord name="G"/>si<chord name="C"/>lence <chord name="G/D"/>all<chord name="D"/><br/>Move <chord name="D7/C"/>round <chord name="D/A"/>the <chord name="D7/F#"/>dark<chord name="G"/> ter<chord name="Am/C"/>res<chord name="A7/C#"/>trial <chord name="Dsus4"/>ball?<chord name="D"/><br/>What <chord name="G"/>though no <chord name="D"/>real <chord name="G"/>voice <chord name="C"/>nor <chord name="G/D"/>sound<chord name="D"/><br/>A<chord name="D7/C"/>mid <chord name="D/A"/>their <chord name="D7/F#"/>ra<chord name="G"/>diant <chord name="C"/>orbs <chord name="D7"/>be <chord name="G"/>found?<br/>In reason's ear they <chord name="D"/>all re<chord name="G"/>joice<br/><chord name="D"/>And <chord name="G/D"/>utter <chord name="D7"/>forth a <chord name="G/D"/>glorious <chord name="D"/>voice,<br/>Forev<chord name="D7/C"/>er <chord name="G/B"/>singing <chord name="D"/>as they <chord name="G"/>shine,<br/><chord name="D"/>"The <chord name="G"/>hand that <chord name="Am/C"/>made us <chord name="G/D"/>is <chord name="D7"/>di<chord name="G"/>vine."</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Come, You Faithful</title>
+    </titles>
+    <authors>
+      <author type="words">John of Damascus</author>
+      <author type="translation" lang="en">John M. Neale</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="170"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John of Damascus, 8th century; Tr. by John M. Neale (1818-1866) alt.</comment>
+      <comment>Music: Leisentritt's Gesangbuch, 1584</comment>
+      <comment>Tune: AVE VIRGO VIRGINUM</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 2/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Come, you <chord name="C/E"/>faithful, <chord name="Dm"/>raise <chord name="C"/>the <chord name="F"/>strain<br/><chord name="Bb"/>Of <chord name="C"/>tri<chord name="Bb/D"/>um<chord name="F"/>phant <chord name="Csus4"/>glad<chord name="C"/><chord name="F"/>ness;<br/>God has <chord name="C/E"/>brought His <chord name="Dm"/>Is<chord name="C"/>ra<chord name="F"/>el<br/><chord name="Bb"/>In<chord name="F"/>to <chord name="Gm"/>joy <chord name="F/A"/>from <chord name="Gm/Bb"/>sad<chord name="C"/><chord name="F"/>ness;<br/>Loosed <chord name="Bb"/>from <chord name="C"/>Pharo<chord name="Bb/D"/>ah's <chord name="F"/>bitter <chord name="C"/>yoke<br/><chord name="F"/>Ja<chord name="C"/>cob's <chord name="Dm"/>sons <chord name="Am"/>and <chord name="Dm/F"/>daugh<chord name="G"/><chord name="C"/>ters;<br/><chord name="Dm"/>Led them <chord name="C/E"/>with un<chord name="Dm"/>moist<chord name="Gm/Bb"/>ened <chord name="Asus4"/>foot<chord name="A"/><br/><chord name="Bb"/>Through <chord name="Cm"/>the<chord name="D7"/> <chord name="Gm"/>Red <chord name="F/A"/>Sea <chord name="Bb"/>wa<chord name="C"/><chord name="F"/>ters.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>'Tis the <chord name="C/E"/>spring of <chord name="Dm"/>souls <chord name="C"/>to<chord name="F"/>day;<br/><chord name="Bb"/>Christ <chord name="C"/>has <chord name="Bb/D"/>burst <chord name="F"/>His <chord name="Csus4"/>pris<chord name="C"/><chord name="F"/>on,<br/>And from <chord name="C/E"/>three days' <chord name="Dm"/>sleep <chord name="C"/>in <chord name="F"/>death<br/><chord name="Bb"/>As <chord name="F"/>a <chord name="Gm"/>sun <chord name="F/A"/>has <chord name="Gm/Bb"/>ris<chord name="C"/><chord name="F"/>en;<br/>All <chord name="Bb"/>the <chord name="C"/>win<chord name="Bb/D"/>ter <chord name="F"/>of our <chord name="C"/>sins,<br/><chord name="F"/>Long <chord name="C"/>and <chord name="Dm"/>dark, <chord name="Am"/>is <chord name="Dm/F"/>fly<chord name="G"/><chord name="C"/>ing<br/><chord name="Dm"/>From His <chord name="C/E"/>light, to <chord name="Dm"/>whom <chord name="Gm/Bb"/>is <chord name="Asus4"/>giv'n<chord name="A"/><br/><chord name="Bb"/>Laud <chord name="Cm"/>and<chord name="D7"/> <chord name="Gm"/>praise <chord name="F/A"/>un<chord name="Bb"/>dy<chord name="C"/><chord name="F"/>ing.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Now the <chord name="C/E"/>queen of <chord name="Dm"/>sea<chord name="C"/>sons, <chord name="F"/>bright<br/><chord name="Bb"/>With <chord name="C"/>the <chord name="Bb/D"/>day <chord name="F"/>of <chord name="Csus4"/>splen<chord name="C"/><chord name="F"/>dor,<br/>With the <chord name="C/E"/>royal <chord name="Dm"/>feast <chord name="C"/>of <chord name="F"/>feasts,<br/><chord name="Bb"/>Comes <chord name="F"/>its <chord name="Gm"/>joy <chord name="F/A"/>to <chord name="Gm/Bb"/>ren<chord name="C"/><chord name="F"/>der;<br/>Comes <chord name="Bb"/>to <chord name="C"/>glad<chord name="Bb/D"/>den <chord name="F"/>faithful <chord name="C"/>hearts<br/><chord name="F"/>Which <chord name="C"/>with <chord name="Dm"/>true <chord name="Am"/>af<chord name="Dm/F"/>fec<chord name="G"/><chord name="C"/>tion<br/><chord name="Dm"/>Welcome <chord name="C/E"/>in un<chord name="Dm"/>wea<chord name="Gm/Bb"/>ried <chord name="Asus4"/>strain<chord name="A"/><br/><chord name="Bb"/>Je<chord name="Cm"/>sus'<chord name="D7"/> <chord name="Gm"/>res<chord name="F/A"/>ur<chord name="Bb"/>rec<chord name="C"/><chord name="F"/>tion.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>For to<chord name="C/E"/>day a<chord name="Dm"/>mong <chord name="C"/>the <chord name="F"/>twelve<br/><chord name="Bb"/>Christ <chord name="C"/>ap<chord name="Bb/D"/>peared, <chord name="F"/>be<chord name="Csus4"/>stow<chord name="C"/><chord name="F"/>ing<br/>His deep <chord name="C/E"/>peace, which <chord name="Dm"/>ev<chord name="C"/>er<chord name="F"/>more<br/><chord name="Bb"/>Pass<chord name="F"/>es <chord name="Gm"/>hu<chord name="F/A"/>man <chord name="Gm/Bb"/>know<chord name="C"/><chord name="F"/>ing.<br/>Nei<chord name="Bb"/>ther <chord name="C"/>could <chord name="Bb/D"/>the <chord name="F"/>gates of <chord name="C"/>death,<br/><chord name="F"/>Nor <chord name="C"/>the <chord name="Dm"/>tomb's <chord name="Am"/>dark <chord name="Dm/F"/>por<chord name="G"/><chord name="C"/>tal,<br/><chord name="Dm"/>Nor the <chord name="C/E"/>watchers, <chord name="Dm"/>nor <chord name="Gm/Bb"/>the <chord name="Asus4"/>seal,<chord name="A"/><br/><chord name="Bb"/>Hold <chord name="Cm"/>Him<chord name="D7"/> <chord name="Gm"/>as <chord name="F/A"/>a <chord name="Bb"/>mor<chord name="C"/><chord name="F"/>tal.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="F"/>"Alle<chord name="C/E"/>luia!" <chord name="Dm"/>now <chord name="C"/>we <chord name="F"/>cry<br/><chord name="Bb"/>To <chord name="C"/>our <chord name="Bb/D"/>King <chord name="F"/>im<chord name="Csus4"/>mor<chord name="C"/><chord name="F"/>tal,<br/>Who, tri<chord name="C/E"/>umphant, <chord name="Dm"/>burst <chord name="C"/>the <chord name="F"/>bars<br/><chord name="Bb"/>Of <chord name="F"/>the <chord name="Gm"/>tomb's <chord name="F/A"/>dark <chord name="Gm/Bb"/>por<chord name="C"/><chord name="F"/>tal;<br/>"Al<chord name="Bb"/>le<chord name="C"/>lu<chord name="Bb/D"/>ia" <chord name="F"/>with the <chord name="C"/>Son,<br/><chord name="F"/>God <chord name="C"/>the <chord name="Dm"/>Fa<chord name="Am"/>ther <chord name="Dm/F"/>prais<chord name="G"/><chord name="C"/>ing;<br/><chord name="Dm"/>"Alle<chord name="C/E"/>luia!" <chord name="Dm"/>yet <chord name="Gm/Bb"/>a<chord name="Asus4"/>gain<chord name="A"/><br/><chord name="Bb"/>To <chord name="Cm"/>the<chord name="D7"/> <chord name="Gm"/>Spir<chord name="F/A"/>it <chord name="Bb"/>rais<chord name="C"/><chord name="F"/>ing.</lines>
+    </verse>
+  </lyrics>
+</song>

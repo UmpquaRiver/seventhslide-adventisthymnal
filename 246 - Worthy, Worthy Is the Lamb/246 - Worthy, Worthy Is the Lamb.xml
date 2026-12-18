@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Worthy, Worthy Is the Lamb</title>
+    </titles>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>C</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="246"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Anon.</comment>
+      <comment>Music: Arranged</comment>
+      <comment>Tune: WORTHY</comment>
+      <comment>Meter: 7.7.7.3. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>Worthy, wor<chord name="F"/>thy <chord name="G"/>is <chord name="G7"/>the <chord name="C"/>Lamb,<br/><chord name="F"/>Worthy, worthy <chord name="C/E"/>is <chord name="Dm"/>the <chord name="C"/>Lamb;<br/>Worthy, wor<chord name="F"/>thy <chord name="G"/>is <chord name="G7"/>the <chord name="C"/>Lamb<br/><chord name="F"/>That <chord name="G7"/>was <chord name="C"/>slain.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="C"/>Glory, halle<chord name="F/C"/>lu<chord name="C"/>jah!<br/><chord name="F"/>Praise <chord name="C"/>Him, <chord name="G"/>halle<chord name="C"/>lujah!<br/>Glory, halle<chord name="F/C"/>lu<chord name="C"/>jah<br/><chord name="F"/>To <chord name="G7"/>the <chord name="C"/>Lamb!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>Savior, let <chord name="F"/>Thy <chord name="G"/>king<chord name="G7"/>dom <chord name="C"/>come!<br/><chord name="F"/>Now the power of <chord name="C/E"/>sin <chord name="Dm"/>con<chord name="C"/>sume;<br/>Bring Thy blest <chord name="F"/>mil<chord name="G"/>len<chord name="G7"/>ni<chord name="C"/>um,<br/><chord name="F"/>Ho<chord name="G7"/>ly <chord name="C"/>Lamb.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>Thus may we <chord name="F"/>each <chord name="G"/>mo<chord name="G7"/>ment <chord name="C"/>feel,<br/><chord name="F"/>Love Him, serve Him,<br/><chord name="C/E"/>praise <chord name="Dm"/>Him <chord name="C"/>still,<br/>Till we all <chord name="F"/>on <chord name="G"/>Zi<chord name="G7"/>on's <chord name="C"/>hill<br/><chord name="F"/>See <chord name="G7"/>the <chord name="C"/>Lamb.</lines>
+    </verse>
+  </lyrics>
+</song>

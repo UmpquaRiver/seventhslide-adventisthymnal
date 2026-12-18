@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Hark! 'Tis the Shepherd's Voice I Hear</title>
+    </titles>
+    <authors>
+      <author type="words">Alexcenah Thomas</author>
+      <author type="music">W. A. Ogden</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="361"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Alexcenah Thomas, 19th century</comment>
+      <comment>Music: W. A. Ogden (1841-1897)</comment>
+      <comment>Meter: L.M. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Hark! 'tis the Shepherd's voice <chord name="D"/>I hear,<br/><chord name="D7"/>Out in the desert <chord name="D7/G"/>dark <chord name="G"/>and drear,<br/>Calling the sheep who've <chord name="C"/>gone a<chord name="Am"/>stray,<br/>Far <chord name="E/B"/>from<chord name="Am/C"/> the <chord name="G/D"/>Shepherd's fold <chord name="D7"/>a<chord name="G"/>way.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="G"/>Bring them in, <chord name="C"/>Bring them in,<br/><chord name="G"/>Bring them in from the <chord name="D"/>fields <chord name="A"/>of <chord name="D"/>sin;<br/><chord name="G"/>Bring them in, <chord name="C"/>Bring them in,<br/><chord name="G"/>Bring the wanderers to <chord name="D7"/>Je<chord name="G"/>sus.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Who'll go and help the Shep<chord name="D"/>herd kind,<br/><chord name="D7"/>Help Him the wandering <chord name="D7/G"/>ones <chord name="G"/>to find?<br/>Who'll bring them back in<chord name="C"/>to the <chord name="Am"/>fold,<br/>Where <chord name="E/B"/>they'll<chord name="Am/C"/> be <chord name="G/D"/>sheltered from <chord name="D7"/>the <chord name="G"/>cold?</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Out in the desert hear <chord name="D"/>their cry,<br/><chord name="D7"/>Out on the mountain <chord name="D7/G"/>wild <chord name="G"/>and high,<br/>Hark! 'tis the Master <chord name="C"/>speaks to <chord name="Am"/>thee,<br/>"Go, <chord name="E/B"/>find<chord name="Am/C"/> My <chord name="G/D"/>sheep where'er <chord name="D7"/>they <chord name="G"/>be."</lines>
+    </verse>
+  </lyrics>
+</song>

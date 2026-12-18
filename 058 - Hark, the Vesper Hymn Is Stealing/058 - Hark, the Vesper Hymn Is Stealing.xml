@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Hark, the Vesper Hymn Is Stealing</title>
+    </titles>
+    <authors>
+      <author type="words">Thomas Moore</author>
+      <author type="music">Max V. Exner</author>
+      <author type="music">Melvin West</author>
+    </authors>
+    <copyright>Words and melody public domain. Arrangement copyright © 1984 by Melvin West</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Eb</key>
+    <verseOrder>v1</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="58"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Thomas Moore (c. 1710-1792)</comment>
+      <comment>Music: Adapt. by Max V. Exner; Accomp. by Melvin West, 1984 (1930- )</comment>
+      <comment>Tune: RUSSIAN AIR</comment>
+      <comment>Meter: 8.7.8.7.8.6.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>Hark! the <chord name="Bb7"/>vesper <chord name="Eb"/>hymn is <chord name="Bb7"/>stealing<br/><chord name="Eb"/>O'er the <chord name="Bb7"/>waters <chord name="Eb"/>soft <chord name="Bb7"/>and <chord name="Eb"/>clear;<chord name="Bb7"/><br/><chord name="Eb"/>Nearer <chord name="Bb7"/>yet, and <chord name="Eb"/>nearer <chord name="Bb7"/>pealing,<br/><chord name="Eb"/>Soft it <chord name="Bb7"/>breaks up<chord name="Eb"/>on <chord name="Bb7"/>the <chord name="Eb"/>ear.<chord name="Bb7"/><br/><chord name="Eb/G"/>Ju<chord name="Bb7/Ab"/>bi<chord name="Cm7/G"/>la<chord name="Bb7/Ab"/>te,<chord name="Eb/G"/> <chord name="Bb7/Ab"/>Jubi<chord name="Cm7/G"/>la<chord name="Bb7/Ab"/>te, <chord name="Eb/G"/>Ju<chord name="Bb7/Ab"/>bi<chord name="Cm7/G"/>la<chord name="Bb7/Ab"/>te,<chord name="Eb/G"/> <chord name="Bb7/Ab"/>A<chord name="Cm7/G"/>men.<chord name="Bb7/Ab"/><br/><chord name="Eb"/>Hark! the <chord name="Bb7"/>vesper <chord name="Eb"/>hymn is <chord name="Bb7"/>stealing<br/><chord name="Eb"/>O'er the <chord name="Bb7"/>waters <chord name="Eb"/>soft <chord name="Bb7"/>and <chord name="Eb"/>clear;<chord name="Bb7"/><br/><chord name="Eb"/>Nearer <chord name="Bb7"/>yet, and <chord name="Eb"/>nearer <chord name="Bb7"/>pealing,<br/><chord name="Eb"/>Soft it <chord name="Bb7"/>breaks up<chord name="Eb"/>on <chord name="Bb7"/>the <chord name="Eb"/>ear.<chord name="Bb7"/><br/><chord name="Eb/G"/>Ju<chord name="Bb7/Ab"/>bi<chord name="Cm7/G"/>la<chord name="Bb7/Ab"/>te,<chord name="Eb/G"/> <chord name="Bb7/Ab"/>Jubi<chord name="Cm7/G"/>la<chord name="Bb7/Ab"/>te, <chord name="Eb/G"/>Ju<chord name="Bb7/Ab"/>bi<chord name="Cm7/G"/>la<chord name="Bb7/Ab"/>te,<chord name="Eb/G"/> <chord name="Bb7/Ab"/>A<chord name="Cm7/G"/>men.<chord name="Bb7/Ab"/></lines>
+    </verse>
+  </lyrics>
+</song>

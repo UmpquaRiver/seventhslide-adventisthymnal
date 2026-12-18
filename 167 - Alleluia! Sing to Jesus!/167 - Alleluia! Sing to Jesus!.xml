@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Alleluia! Sing to Jesus!</title>
+    </titles>
+    <authors>
+      <author type="words">William C. Dix</author>
+      <author type="music">Rowland Hugh Pritchard</author>
+      <author type="music">Melvin West</author>
+    </authors>
+    <copyright>Words and melody public domain. Arrangement copyright © 1984 by Melvin West</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="167"/>
+    </songbooks>
+    <comments>
+      <comment>Words: William C. Dix, 1866 (1837-1898)</comment>
+      <comment>Music: Rowland Hugh Pritchard, c. 1830 (1811-1887); Arr. by Melvin West, 1984 (1930- )</comment>
+      <comment>Tune: HYFRYDOL</comment>
+      <comment>Meter: 8.7.8.7.D.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Al<chord name="C"/>le<chord name="F/A"/>lu<chord name="Gm7"/><chord name="F"/>ia! <chord name="Bb/D"/>sing<chord name="C7/E"/> <chord name="F"/>to <chord name="C"/>Je<chord name="C7/Bb"/>sus!<br/><chord name="F/A"/>His <chord name="Gm"/>the <chord name="F"/>scepter, <chord name="Gm/Bb"/>His<chord name="Dm"/> <chord name="C"/>the <chord name="F"/>throne;<br/><chord name="Dm"/>Al<chord name="C/E"/>le<chord name="F"/>luia! <chord name="Gm7/F"/>His<chord name="C7/E"/> <chord name="F"/>the <chord name="C"/>tri<chord name="Dm"/><chord name="C"/>umph,<br/><chord name="F/A"/>His <chord name="Gm"/>the <chord name="F"/>vic<chord name="Am"/>to<chord name="Gm/Bb"/>ry<chord name="Dm"/> <chord name="C"/>a<chord name="F"/>lone;<br/><chord name="Am"/>Hark! the <chord name="Dm7"/>songs of <chord name="Gm"/>peaceful <chord name="C7"/>Sion<br/><chord name="A/C#"/>Thunder <chord name="Dm"/>like<chord name="Gm/Bb"/> <chord name="Am"/>a <chord name="Gsus4"/>might<chord name="Gm"/><chord name="Bb"/>y <chord name="Csus4"/>flood;<chord name="C"/><br/><chord name="F/A"/>Je<chord name="Am"/>sus <chord name="Gm"/>out <chord name="C7/E"/>of <chord name="F"/>every <chord name="C7"/>na<chord name="C7/Bb"/>tion<br/><chord name="F/A"/>Hath <chord name="F#dim7/A"/>re<chord name="Gm/Bb"/>deemed us <chord name="F/C"/>by <chord name="C7"/>His <chord name="F"/>blood.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Al<chord name="C"/>le<chord name="F/A"/>lu<chord name="Gm7"/><chord name="F"/>ia! <chord name="Bb/D"/>not<chord name="C7/E"/> <chord name="F"/>as <chord name="C"/>or<chord name="C7/Bb"/>phans<br/><chord name="F/A"/>Are <chord name="Gm"/>we <chord name="F"/>left in <chord name="Gm/Bb"/>sor<chord name="Dm"/><chord name="C"/>row <chord name="F"/>now;<br/><chord name="Dm"/>Al<chord name="C/E"/>le<chord name="F"/>luia! <chord name="Gm7/F"/>He<chord name="C7/E"/> <chord name="F"/>is <chord name="C"/>near<chord name="Dm"/> <chord name="C"/>us,<br/><chord name="F/A"/>Faith <chord name="Gm"/>be<chord name="F"/>lieves, <chord name="Am"/>nor <chord name="Gm/Bb"/>ques<chord name="Dm"/><chord name="C"/>tions <chord name="F"/>how:<br/><chord name="Am"/>Though the <chord name="Dm7"/>cloud from <chord name="Gm"/>sight re<chord name="C7"/>ceived Him,<br/><chord name="A/C#"/>When the <chord name="Dm"/>for<chord name="Gm/Bb"/><chord name="Am"/>ty <chord name="Gsus4"/>days<chord name="Gm"/> <chord name="Bb"/>were <chord name="Csus4"/>o'er,<chord name="C"/><br/><chord name="F/A"/>Shall <chord name="Am"/>our <chord name="Gm"/>hearts <chord name="C7/E"/>for<chord name="F"/>get His <chord name="C7"/>prom<chord name="C7/Bb"/>ise,<br/><chord name="F/A"/>"I <chord name="F#dim7/A"/>am <chord name="Gm/Bb"/>with you <chord name="F/C"/>ev<chord name="C7"/>er<chord name="F"/>more"?</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Al<chord name="C"/>le<chord name="F/A"/>lu<chord name="Gm7"/><chord name="F"/>ia! <chord name="Bb/D"/>Bread<chord name="C7/E"/> <chord name="F"/>of <chord name="C"/>heav<chord name="C7/Bb"/>en,<br/><chord name="F/A"/>Thou <chord name="Gm"/>on <chord name="F"/>earth our <chord name="Gm/Bb"/>food,<chord name="Dm"/> <chord name="C"/>our <chord name="F"/>stay!<br/><chord name="Dm"/>Al<chord name="C/E"/>le<chord name="F"/>luia! <chord name="Gm7/F"/>here<chord name="C7/E"/> <chord name="F"/>the <chord name="C"/>sin<chord name="Dm"/><chord name="C"/>ful<br/><chord name="F/A"/>Flee <chord name="Gm"/>to <chord name="F"/>Thee <chord name="Am"/>from <chord name="Gm/Bb"/>day<chord name="Dm"/> <chord name="C"/>to <chord name="F"/>day:<br/><chord name="Am"/>Inter<chord name="Dm7"/>cessor, <chord name="Gm"/>Friend of <chord name="C7"/>sinners,<br/><chord name="A/C#"/>Earth's Re<chord name="Dm"/>deem<chord name="Gm/Bb"/><chord name="Am"/>er <chord name="Gsus4"/>plead<chord name="Gm"/> <chord name="Bb"/>for <chord name="Csus4"/>me,<chord name="C"/><br/><chord name="F/A"/>Where <chord name="Am"/>the <chord name="Gm"/>songs <chord name="C7/E"/>of <chord name="F"/>all the <chord name="C7"/>sin<chord name="C7/Bb"/>less<br/><chord name="F/A"/>Sweep <chord name="F#dim7/A"/>a<chord name="Gm/Bb"/>cross the <chord name="F/C"/>crys<chord name="C7"/>tal <chord name="F"/>sea.</lines>
+    </verse>
+  </lyrics>
+</song>

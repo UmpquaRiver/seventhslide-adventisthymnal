@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>My Song Is Love Unknown</title>
+    </titles>
+    <authors>
+      <author type="words">Samuel Crossman</author>
+      <author type="music">John Ireland</author>
+    </authors>
+    <copyright>Public domain in the United States (published 1930 or earlier); may still be under copyright in other countries</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 v2 v3 v4 v5 v6</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="188"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Samuel Crossman (1624-1683)</comment>
+      <comment>Music: John Ireland (1879-1962)</comment>
+      <comment>Tune: LOVE UNKNOWN</comment>
+      <comment>Meter: 6.6.6.6.8.8.</comment>
+      <comment>Time signature: 3/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>My song <chord name="Cm/Eb"/>is <chord name="Gm/Bb"/>love <chord name="Bb7"/>un<chord name="Ab/C"/>known,<br/><chord name="Bb/D"/>My <chord name="Eb"/>Savior's <chord name="Gm"/>love <chord name="Cm/Eb"/>to <chord name="Fm/Ab"/>me,<br/><chord name="Cm/G"/>Love <chord name="Bb7/F"/>to the <chord name="Gm"/>loveless <chord name="Cm"/>shown,<br/><chord name="Bb/D"/>That <chord name="Cm/Eb"/>they <chord name="Gm"/>might <chord name="Fsus4"/>love<chord name="F7/Eb"/>ly <chord name="Bb/D"/>be.<br/><chord name="Eb"/>O <chord name="Db"/>who <chord name="Cm/Eb"/>am <chord name="Fm"/>I<chord name="Db"/> that <chord name="Ab"/>for <chord name="Eb7/Bb"/>my <chord name="Cm7"/>sake<br/><chord name="Bb/D"/>My <chord name="Eb"/>Lord <chord name="Ab/C"/>should <chord name="Eb/G"/>take <chord name="Ab"/>frail <chord name="Gm/Bb"/>flesh <chord name="Bb7"/>and <chord name="Eb"/>die?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb"/>He came <chord name="Cm/Eb"/>from <chord name="Gm/Bb"/>His <chord name="Bb7"/>blest <chord name="Ab/C"/>throne,<br/><chord name="Bb/D"/>Sal<chord name="Eb"/>vation <chord name="Gm"/>to <chord name="Cm/Eb"/>be<chord name="Fm/Ab"/>stow,<br/><chord name="Cm/G"/>But <chord name="Bb7/F"/>men made <chord name="Gm"/>strange, and <chord name="Cm"/>none<br/><chord name="Bb/D"/>The <chord name="Cm/Eb"/>longed<chord name="Gm"/>-for <chord name="Fsus4"/>Christ<chord name="F7/Eb"/> would <chord name="Bb/D"/>know.<br/><chord name="Eb"/>But <chord name="Db"/>O <chord name="Cm/Eb"/>my <chord name="Fm"/>Friend,<chord name="Db"/> my <chord name="Ab"/>Friend <chord name="Eb7/Bb"/>in<chord name="Cm7"/>deed<br/><chord name="Bb/D"/>Who <chord name="Eb"/>at <chord name="Ab/C"/>my <chord name="Eb/G"/>need <chord name="Ab"/>His <chord name="Gm/Bb"/>life <chord name="Bb7"/>did <chord name="Eb"/>spend.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb"/>Sometimes <chord name="Cm/Eb"/>they <chord name="Gm/Bb"/>strew <chord name="Bb7"/>His <chord name="Ab/C"/>way,<br/><chord name="Bb/D"/>And <chord name="Eb"/>His sweet <chord name="Gm"/>prais<chord name="Cm/Eb"/>es <chord name="Fm/Ab"/>sing,<br/><chord name="Cm/G"/>Re<chord name="Bb7/F"/>sounding <chord name="Gm"/>all the <chord name="Cm"/>day,<br/><chord name="Bb/D"/>Ho<chord name="Cm/Eb"/>san<chord name="Gm"/>nas <chord name="Fsus4"/>to<chord name="F7/Eb"/> their <chord name="Bb/D"/>King.<br/><chord name="Eb"/>Then <chord name="Db"/>"Cru<chord name="Cm/Eb"/>ci<chord name="Fm"/>fy"<chord name="Db"/> is <chord name="Ab"/>all <chord name="Eb7/Bb"/>their <chord name="Cm7"/>breath,<br/><chord name="Bb/D"/>And <chord name="Eb"/>for <chord name="Ab/C"/>His <chord name="Eb/G"/>death <chord name="Ab"/>they <chord name="Gm/Bb"/>thirst <chord name="Bb7"/>and <chord name="Eb"/>cry.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Eb"/>Why, what <chord name="Cm/Eb"/>hath <chord name="Gm/Bb"/>my <chord name="Bb7"/>Lord <chord name="Ab/C"/>done?<br/><chord name="Bb/D"/>What <chord name="Eb"/>makes this <chord name="Gm"/>rage <chord name="Cm/Eb"/>and <chord name="Fm/Ab"/>spite?<br/><chord name="Cm/G"/>He <chord name="Bb7/F"/>made the <chord name="Gm"/>lame to <chord name="Cm"/>run,<br/><chord name="Bb/D"/>He <chord name="Cm/Eb"/>gave <chord name="Gm"/>the <chord name="Fsus4"/>blind<chord name="F7/Eb"/> their <chord name="Bb/D"/>sight.<br/><chord name="Eb"/>Sweet <chord name="Db"/>in<chord name="Cm/Eb"/>ju<chord name="Fm"/>ries!<chord name="Db"/> yet <chord name="Ab"/>they <chord name="Eb7/Bb"/>at <chord name="Cm7"/>these<br/><chord name="Bb/D"/>Them<chord name="Eb"/>selves <chord name="Ab/C"/>dis<chord name="Eb/G"/>please, <chord name="Ab"/>and <chord name="Gm/Bb"/>'gainst <chord name="Bb7"/>Him <chord name="Eb"/>rise.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="Eb"/>They rise, <chord name="Cm/Eb"/>and <chord name="Gm/Bb"/>needs <chord name="Bb7"/>will <chord name="Ab/C"/>have<br/><chord name="Bb/D"/>My <chord name="Eb"/>dear Lord <chord name="Gm"/>made <chord name="Cm/Eb"/>a<chord name="Fm/Ab"/>way;<br/><chord name="Cm/G"/>A <chord name="Bb7/F"/>murder<chord name="Gm"/>er they <chord name="Cm"/>save,<br/><chord name="Bb/D"/>The <chord name="Cm/Eb"/>Prince <chord name="Gm"/>of <chord name="Fsus4"/>life<chord name="F7/Eb"/> they <chord name="Bb/D"/>slay.<br/><chord name="Eb"/>Yet <chord name="Db"/>cheer<chord name="Cm/Eb"/>ful <chord name="Fm"/>He<chord name="Db"/> to <chord name="Ab"/>suff<chord name="Eb7/Bb"/>'ring <chord name="Cm7"/>goes,<br/><chord name="Bb/D"/>That <chord name="Eb"/>He <chord name="Ab/C"/>His <chord name="Eb/G"/>foes <chord name="Ab"/>from <chord name="Gm/Bb"/>thence <chord name="Bb7"/>might <chord name="Eb"/>free.</lines>
+    </verse>
+    <verse name="v6">
+      <lines><chord name="Eb"/>Here might <chord name="Cm/Eb"/>I <chord name="Gm/Bb"/>stay <chord name="Bb7"/>and <chord name="Ab/C"/>sing,<br/><chord name="Bb/D"/>No <chord name="Eb"/>story <chord name="Gm"/>so <chord name="Cm/Eb"/>di<chord name="Fm/Ab"/>vine:<br/><chord name="Cm/G"/>Nev<chord name="Bb7/F"/>er was <chord name="Gm"/>love, dear <chord name="Cm"/>King,<br/><chord name="Bb/D"/>Nev<chord name="Cm/Eb"/>er <chord name="Gm"/>was <chord name="Fsus4"/>grief<chord name="F7/Eb"/> like <chord name="Bb/D"/>Thine!<br/><chord name="Eb"/>This <chord name="Db"/>is <chord name="Cm/Eb"/>my <chord name="Fm"/>Friend,<chord name="Db"/> in <chord name="Ab"/>whose <chord name="Eb7/Bb"/>sweet <chord name="Cm7"/>praise<br/><chord name="Bb/D"/>I <chord name="Eb"/>all <chord name="Ab/C"/>my <chord name="Eb/G"/>days <chord name="Ab"/>could <chord name="Gm/Bb"/>glad<chord name="Bb7"/>ly <chord name="Eb"/>spend.</lines>
+    </verse>
+  </lyrics>
+</song>
