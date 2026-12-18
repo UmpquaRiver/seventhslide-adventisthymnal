@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Nearer, Still Nearer</title>
+    </titles>
+    <authors>
+      <author type="words">Mrs. C. H. Morris</author>
+      <author type="music">Mrs. C. H. Morris</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Db</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="301"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Mrs. C. H. Morris (1862-1929)</comment>
+      <comment>Music: Mrs. C. H. Morris, 1898</comment>
+      <comment>Tune: MORRIS</comment>
+      <comment>Meter: 9.10.9.10.10.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>Nearer, still <chord name="Ab/C"/>nearer, <chord name="Bbm"/>close <chord name="Gb"/>to Thy <chord name="Db"/>heart,<br/><chord name="Gb"/>Draw me, my <chord name="Db"/>Savior,<br/>so <chord name="Bbm"/>pre<chord name="Eb7"/>cious Thou <chord name="Ab"/>art;<br/><chord name="Db"/>Fold me, O <chord name="Ab/C"/>fold <chord name="Db"/>me <chord name="Gb"/>close <chord name="Ab7/Eb"/>to <chord name="Db"/>Thy <chord name="Ab"/>breast,<br/><chord name="Db/F"/>Shel<chord name="Gb"/>ter me <chord name="Db"/>safe in that <chord name="Ab"/>haven <chord name="Ab7"/>of <chord name="Db"/>rest,<br/><chord name="Gb"/>Shelter me <chord name="Db/Ab"/>safe <chord name="A7"/>in that <chord name="Db/Ab"/>haven <chord name="Ab7"/>of <chord name="Db"/>rest.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>Nearer, still <chord name="Ab/C"/>nearer, <chord name="Bbm"/>noth<chord name="Gb"/>ing I <chord name="Db"/>bring,<br/><chord name="Gb"/>Nought as an <chord name="Db"/>offering to <chord name="Bbm"/>Je<chord name="Eb7"/>sus my <chord name="Ab"/>King—<br/><chord name="Db"/>Only my <chord name="Ab/C"/>sin<chord name="Db"/>ful <chord name="Gb"/>now <chord name="Ab7/Eb"/>con<chord name="Db"/>trite <chord name="Ab"/>heart;<br/><chord name="Db/F"/>Grant <chord name="Gb"/>me the <chord name="Db"/>cleansing<br/>Thy <chord name="Ab"/>blood doth <chord name="Ab7"/>im<chord name="Db"/>part,<br/><chord name="Gb"/>Grant me the <chord name="Db/Ab"/>cleans<chord name="A7"/>ing<br/>Thy <chord name="Db/Ab"/>blood doth <chord name="Ab7"/>im<chord name="Db"/>part.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>Nearer, still <chord name="Ab/C"/>nearer, <chord name="Bbm"/>Lord, <chord name="Gb"/>to be <chord name="Db"/>Thine;<br/><chord name="Gb"/>Sin, with its <chord name="Db"/>follies, I <chord name="Bbm"/>glad<chord name="Eb7"/>ly re<chord name="Ab"/>sign,<br/><chord name="Db"/>All of its <chord name="Ab/C"/>pleas<chord name="Db"/>ures, <chord name="Gb"/>pomp <chord name="Ab7/Eb"/>and <chord name="Db"/>its <chord name="Ab"/>pride;<br/><chord name="Db/F"/>Give <chord name="Gb"/>me but <chord name="Db"/>Jesus, my <chord name="Ab"/>Lord cru<chord name="Ab7"/>ci<chord name="Db"/>fied,<br/><chord name="Gb"/>Give me but <chord name="Db/Ab"/>Je<chord name="A7"/>sus, my <chord name="Db/Ab"/>Lord cru<chord name="Ab7"/>ci<chord name="Db"/>fied.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>Nearer, still <chord name="Ab/C"/>nearer, <chord name="Bbm"/>while <chord name="Gb"/>life shall <chord name="Db"/>last;<br/><chord name="Gb"/>Till safe in <chord name="Db"/>glory my <chord name="Bbm"/>an<chord name="Eb7"/>chor is <chord name="Ab"/>cast;<br/><chord name="Db"/>Through endless <chord name="Ab/C"/>a<chord name="Db"/>ges, <chord name="Gb"/>ev<chord name="Ab7/Eb"/>er <chord name="Db"/>to <chord name="Ab"/>be,<br/><chord name="Db/F"/>Near<chord name="Gb"/>er, my <chord name="Db"/>Savior, still <chord name="Ab"/>nearer <chord name="Ab7"/>to <chord name="Db"/>Thee,<br/><chord name="Gb"/>Nearer, my <chord name="Db/Ab"/>Sav<chord name="A7"/>ior, still <chord name="Db/Ab"/>nearer <chord name="Ab7"/>to <chord name="Db"/>Thee.</lines>
+    </verse>
+  </lyrics>
+</song>

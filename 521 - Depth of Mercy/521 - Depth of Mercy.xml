@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Depth of Mercy</title>
+    </titles>
+    <authors>
+      <author type="words">Charles Wesley</author>
+      <author type="music">William B. Bradbury</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="521"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Charles Wesley, 1740 (1707-1788)</comment>
+      <comment>Music: William B. Bradbury, 1857 (1816-1868)</comment>
+      <comment>Tune: ALETTA</comment>
+      <comment>Meter: 7.7.7.7.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Depth of <chord name="C"/>mercy!— can there <chord name="F"/>be<br/>Mercy <chord name="C"/>still re<chord name="C7"/>served for <chord name="F"/>me?<br/><chord name="Bb/F"/>Can my <chord name="F"/>God His <chord name="C/E"/>wrath <chord name="G7/D"/>for<chord name="C"/>bear?<br/><chord name="F"/>Me, the <chord name="C7"/>chief of sinners, <chord name="F"/>spare?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>I have <chord name="C"/>long withstood His <chord name="F"/>grace,<br/>Long pro<chord name="C"/>voked Him <chord name="C7"/>to His <chord name="F"/>face,<br/><chord name="Bb/F"/>Would not <chord name="F"/>hearken <chord name="C/E"/>to <chord name="G7/D"/>His <chord name="C"/>calls,<br/><chord name="F"/>Grieved Him <chord name="C7"/>by a thousand <chord name="F"/>falls.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Now in<chord name="C"/>cline me to re<chord name="F"/>pent;<br/>Let me <chord name="C"/>now my <chord name="C7"/>sins la<chord name="F"/>ment;<br/><chord name="Bb/F"/>Now my <chord name="F"/>foul re<chord name="C/E"/>volt <chord name="G7/D"/>de<chord name="C"/>plore,<br/><chord name="F"/>Weep, be<chord name="C7"/>lieve, and sin no <chord name="F"/>more.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>There for <chord name="C"/>me the Savior <chord name="F"/>stands,<br/>Shows His <chord name="C"/>wounds and <chord name="C7"/>spreads His <chord name="F"/>hands;<br/><chord name="Bb/F"/>God is <chord name="F"/>love! I <chord name="C/E"/>know, <chord name="G7/D"/>I <chord name="C"/>feel;<br/><chord name="F"/>Jesus <chord name="C7"/>weeps, and loves me <chord name="F"/>still.</lines>
+    </verse>
+  </lyrics>
+</song>

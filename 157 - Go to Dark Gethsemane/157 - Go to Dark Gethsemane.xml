@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Go to Dark Gethsemane</title>
+    </titles>
+    <authors>
+      <author type="words">James Montgomery</author>
+      <author type="music">Richard Redhead</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">80</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="157"/>
+    </songbooks>
+    <comments>
+      <comment>Words: James Montgomery, 1820 (1771-1854)</comment>
+      <comment>Music: Richard Redhead, 1853 (1820-1901)</comment>
+      <comment>Tune: GETHSEMANE</comment>
+      <comment>Meter: 7.7.7.7.7.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>Go to <chord name="Bb"/>dark <chord name="Eb"/>Geth<chord name="Ab"/>sema<chord name="Eb"/>ne,<br/>Ye <chord name="Cm"/>that <chord name="Bb"/>feel <chord name="Eb"/>the <chord name="Ab"/>tempt<chord name="Bb"/>er's <chord name="Eb"/>power;<br/>Your <chord name="Cm"/>Re<chord name="Bb"/>deem<chord name="Eb"/>er's <chord name="Ab"/>con<chord name="Fm/Ab"/>flict <chord name="Eb"/>see;<br/>Watch with <chord name="Bb/D"/>Him <chord name="Gm"/>one <chord name="Eb"/>bit<chord name="F7"/>ter <chord name="Bb"/>hour;<br/><chord name="Eb/G"/>Turn not <chord name="Bb7/F"/>from <chord name="Eb"/>His <chord name="Ab"/>griefs a<chord name="Eb"/>way;<br/>Learn <chord name="Bb7/F"/>of <chord name="Eb"/>Je<chord name="Fm/Ab"/>sus <chord name="Eb/Bb"/>Christ <chord name="Bb"/>to <chord name="Eb"/>pray.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb"/>See Him <chord name="Bb"/>at <chord name="Eb"/>the <chord name="Ab"/>judgment <chord name="Eb"/>hall,<br/>Beat<chord name="Cm"/>en, <chord name="Bb"/>bound, <chord name="Eb"/>re<chord name="Ab"/>viled, <chord name="Bb"/>ar<chord name="Eb"/>raigned;<br/>See <chord name="Cm"/>Him <chord name="Bb"/>meek<chord name="Eb"/>ly <chord name="Ab"/>bear<chord name="Fm/Ab"/>ing <chord name="Eb"/>all;<br/>Love to <chord name="Bb/D"/>man <chord name="Gm"/>His <chord name="Eb"/>soul<chord name="F7"/> sus<chord name="Bb"/>tained;<br/><chord name="Eb/G"/>Shun not <chord name="Bb7/F"/>suf<chord name="Eb"/>fering, <chord name="Ab"/>shame, or <chord name="Eb"/>loss;<br/>Learn <chord name="Bb7/F"/>of <chord name="Eb"/>Christ <chord name="Fm/Ab"/>to <chord name="Eb/Bb"/>bear <chord name="Bb"/>the <chord name="Eb"/>cross.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb"/>Calvary's <chord name="Bb"/>mourn<chord name="Eb"/>ful <chord name="Ab"/>mountain <chord name="Eb"/>climb;<br/>There <chord name="Cm"/>a<chord name="Bb"/>dor<chord name="Eb"/>ing <chord name="Ab"/>at <chord name="Bb"/>His <chord name="Eb"/>feet,<br/>Mark <chord name="Cm"/>that <chord name="Bb"/>mir<chord name="Eb"/>a<chord name="Ab"/>cle <chord name="Fm/Ab"/>of <chord name="Eb"/>time,<br/>God's own <chord name="Bb/D"/>sac<chord name="Gm"/>ri<chord name="Eb"/>fice<chord name="F7"/> com<chord name="Bb"/>plete;<br/><chord name="Eb/G"/>"It is <chord name="Bb7/F"/>fin<chord name="Eb"/>ished!" <chord name="Ab"/>hear Him <chord name="Eb"/>cry;<br/>Learn <chord name="Bb7/F"/>of <chord name="Eb"/>Je<chord name="Fm/Ab"/>sus <chord name="Eb/Bb"/>Christ <chord name="Bb"/>to <chord name="Eb"/>die.</lines>
+    </verse>
+  </lyrics>
+</song>

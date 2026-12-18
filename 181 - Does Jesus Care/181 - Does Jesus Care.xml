@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Does Jesus Care?</title>
+    </titles>
+    <authors>
+      <author type="words">Frank E. Graeff</author>
+      <author type="music">J. Lincoln Hall</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">80</tempo>
+    <key>C</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="181"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Frank E. Graeff (1860-1919)</comment>
+      <comment>Music: J. Lincoln Hall (1866-1930)</comment>
+      <comment>Meter: 9.8.10.8. Ref.</comment>
+      <comment>Time signature: 6/8</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>Does Jesus care when my heart is pained<br/>Too <chord name="G"/>deeply for mirth <chord name="G7"/>and <chord name="C"/>song;<br/>As the burdens press, and the <chord name="F"/>cares distress,<br/>And the <chord name="C"/>way grows <chord name="G"/>wea<chord name="G7"/>ry and <chord name="C"/>long?</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="C"/>O <chord name="G7/D"/>yes, He cares— I <chord name="C"/>know He cares!<br/>His <chord name="G/D"/>heart is <chord name="D#dim7"/>touched with my <chord name="G7"/>grief;<br/>When the <chord name="C"/>days are weary,<br/>the <chord name="F"/>long nights dreary,<br/>I <chord name="C"/>know my <chord name="G"/>Sav<chord name="G7"/>ior <chord name="C"/>cares.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>Does Jesus care when my way is dark<br/>With a <chord name="G"/>nameless dread <chord name="G7"/>and <chord name="C"/>fear?<br/>As the daylight fades into <chord name="F"/>deep night shades,<br/>Does He <chord name="C"/>care e<chord name="G"/>nough <chord name="G7"/>to be <chord name="C"/>near?</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>Does Jesus care when I've said goodbye<br/>To the <chord name="G"/>dearest on earth <chord name="G7"/>to <chord name="C"/>me,<br/>And my sad heart aches till it <chord name="F"/>nearly breaks—<br/>Is it <chord name="C"/>aught to <chord name="G"/>Him? <chord name="G7"/>does He <chord name="C"/>see?</lines>
+    </verse>
+  </lyrics>
+</song>

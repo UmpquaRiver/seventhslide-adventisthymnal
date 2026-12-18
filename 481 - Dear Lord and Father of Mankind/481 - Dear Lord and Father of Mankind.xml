@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Dear Lord and Father of Mankind</title>
+    </titles>
+    <authors>
+      <author type="words">John Greenleaf Whittier</author>
+      <author type="music">F. C. Maker</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">80</tempo>
+    <key>C</key>
+    <verseOrder>v1</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="481"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John Greenleaf Whittier, 1872 (1807-1892)</comment>
+      <comment>Music: F. C. Maker, 1887 (1844-1927)</comment>
+      <comment>Tune: REST</comment>
+      <comment>Meter: 8.6.8.8.6.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>Dear Lord and Father of man<chord name="D7"/>kind,<br/><chord name="G7/B"/>For<chord name="C"/>give our <chord name="Am"/>fever<chord name="D7/A"/>ish <chord name="G"/>ways;<br/><chord name="C"/>Reclothe us in our <chord name="E7"/>rightful <chord name="F"/>mind,<br/>In pur<chord name="A7/E"/>er <chord name="Dm"/>lives <chord name="D7/C"/>Thy <chord name="G7/B"/>service <chord name="C"/>find,<br/><chord name="C7/E"/>In <chord name="Fsus4"/>deep<chord name="F"/>er rev<chord name="Fm"/>erence <chord name="C"/>praise.</lines>
+    </verse>
+  </lyrics>
+</song>

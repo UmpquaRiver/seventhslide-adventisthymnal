@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Heavenly Father, Bless Us Now</title>
+    </titles>
+    <authors>
+      <author type="words">Alexander Clark</author>
+      <author type="music">Martin Herbst</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="293"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Alexander Clark (1834-1879)</comment>
+      <comment>Music: Attr. to Martin Herbst (1654-1681)</comment>
+      <comment>Tune: AUS DER TIEFE</comment>
+      <comment>Meter: 7.7.7.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Dm"/>Heavenly Fa<chord name="A/C#"/>ther, <chord name="Dm"/>bless <chord name="Gm/Bb"/>us <chord name="A"/>now;<br/><chord name="Dm"/>At the <chord name="Am/C"/>cross of <chord name="Esus4"/>Christ <chord name="E"/>we <chord name="A"/>bow;<br/><chord name="Dm"/>Take our <chord name="Gm"/>guilt and <chord name="C"/>grief a<chord name="F"/>way;<br/>Hear and <chord name="C"/>heal <chord name="Dm"/>us <chord name="Asus4"/>now, <chord name="A"/>we <chord name="Dm"/>pray.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Dm"/>Now, O Lord, <chord name="A/C#"/>this <chord name="Dm"/>ve<chord name="Gm/Bb"/>ry <chord name="A"/>hour,<br/><chord name="Dm"/>Send Thy <chord name="Am/C"/>grace and <chord name="Esus4"/>show <chord name="E"/>Thy <chord name="A"/>power;<br/><chord name="Dm"/>While we <chord name="Gm"/>rest up<chord name="C"/>on Thy <chord name="F"/>word,<br/>Come, and <chord name="C"/>bless <chord name="Dm"/>us <chord name="Asus4"/>now, <chord name="A"/>O <chord name="Dm"/>Lord!</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Dm"/>Mercy now, <chord name="A/C#"/>O <chord name="Dm"/>Lord, <chord name="Gm/Bb"/>we <chord name="A"/>plead<br/><chord name="Dm"/>In this <chord name="Am/C"/>hour of <chord name="Esus4"/>ut<chord name="E"/>ter <chord name="A"/>need;<br/><chord name="Dm"/>Turn us <chord name="Gm"/>not a<chord name="C"/>way un<chord name="F"/>blest;<br/>Calm our <chord name="C"/>an<chord name="Dm"/>guish <chord name="Asus4"/>in<chord name="A"/>to <chord name="Dm"/>rest.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Dm"/>O Thou lov<chord name="A/C#"/>ing, <chord name="Dm"/>bless<chord name="Gm/Bb"/>ed <chord name="A"/>One,<br/><chord name="Dm"/>Rising <chord name="Am/C"/>o'er us <chord name="Esus4"/>like <chord name="E"/>the <chord name="A"/>sun,<br/><chord name="Dm"/>Light and <chord name="Gm"/>life art <chord name="C"/>Thou with<chord name="F"/>in:<br/>Savior, <chord name="C"/>Thou, <chord name="Dm"/>from <chord name="Asus4"/>ev<chord name="A"/>ery <chord name="Dm"/>sin!</lines>
+    </verse>
+  </lyrics>
+</song>

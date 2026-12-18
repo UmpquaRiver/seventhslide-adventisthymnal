@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Working, O Christ, With Thee</title>
+    </titles>
+    <authors>
+      <author type="words">W. A. Ogden</author>
+      <author type="music">Arthur S. Sullivan</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="582"/>
+    </songbooks>
+    <comments>
+      <comment>Words: W. A. Ogden (1841-1897)</comment>
+      <comment>Music: ST. EDMUND 6.4.6.4.6.6.6.4.; Arthur S. Sullivan, 1872 (1842-1900)</comment>
+      <comment>Tune: ST. EDMUND</comment>
+      <comment>Meter: 6.4.6.4.6.6.6.4.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Working, O <chord name="C7"/>Christ, with Thee,<br/><chord name="C7/E"/>Working with <chord name="F"/>Thee,<br/>Unworthy, <chord name="Am/E"/>sinful, <chord name="D7/A"/>weak,<br/><chord name="Em/G"/>Though we <chord name="G7"/>may <chord name="C"/>be;<br/><chord name="C7"/>Our all to <chord name="F/C"/>Thee we give,<br/><chord name="C7"/>For <chord name="Dm7"/>Thee <chord name="C7/E"/>a<chord name="F"/>lone we live,<br/><chord name="F7/Eb"/>And <chord name="D7"/>by Thy <chord name="Gsus4"/>grace <chord name="Gm"/>a<chord name="D/A"/>chieve,<chord name="Gm/Bb"/><br/><chord name="F/C"/>Work<chord name="C7"/>ing with <chord name="F"/>Thee.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Along the <chord name="C7"/>city's waste,<br/><chord name="C7/E"/>Working with <chord name="F"/>Thee,<br/>Our eager <chord name="Am/E"/>footsteps <chord name="D7/A"/>haste,<br/><chord name="Em/G"/>Like Thee <chord name="G7"/>to <chord name="C"/>be;<br/><chord name="C7"/>The poor we <chord name="F/C"/>gather in,<br/><chord name="C7"/>The <chord name="Dm7"/>out<chord name="C7/E"/>casts <chord name="F"/>raise from sin,<br/><chord name="F7/Eb"/>And <chord name="D7"/>labor <chord name="Gsus4"/>souls <chord name="Gm"/>to <chord name="D/A"/>win,<chord name="Gm/Bb"/><br/><chord name="F/C"/>Work<chord name="C7"/>ing with <chord name="F"/>Thee.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Savior, we <chord name="C7"/>weary not,<br/><chord name="C7/E"/>Working with <chord name="F"/>Thee,<br/>As hard as <chord name="Am/E"/>Thine our <chord name="D7/A"/>lot<br/><chord name="Em/G"/>Can nev<chord name="G7"/>er <chord name="C"/>be;<br/><chord name="C7"/>Our joy and <chord name="F/C"/>comfort this,<br/><chord name="C7"/>"Thy <chord name="Dm7"/>grace <chord name="C7/E"/>suf<chord name="F"/>ficient is;"<br/><chord name="F7/Eb"/>This <chord name="D7"/>changes <chord name="Gsus4"/>toil <chord name="Gm"/>to <chord name="D/A"/>bliss,<chord name="Gm/Bb"/><br/><chord name="F/C"/>Work<chord name="C7"/>ing with <chord name="F"/>Thee.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>So let us <chord name="C7"/>labor on,<br/><chord name="C7/E"/>Working with <chord name="F"/>Thee,<br/>Till earth to <chord name="Am/E"/>Thee is <chord name="D7/A"/>won,<br/><chord name="Em/G"/>From sin <chord name="G7"/>set <chord name="C"/>free;<br/><chord name="C7"/>Till men, from <chord name="F/C"/>shore to shore,<br/><chord name="C7"/>Re<chord name="Dm7"/>ceive <chord name="C7/E"/>Thee, <chord name="F"/>and adore,<br/><chord name="F7/Eb"/>And <chord name="D7"/>join us <chord name="Gsus4"/>ev<chord name="Gm"/>er<chord name="D/A"/>more,<chord name="Gm/Bb"/><br/><chord name="F/C"/>Work<chord name="C7"/>ing with <chord name="F"/>Thee.</lines>
+    </verse>
+  </lyrics>
+</song>

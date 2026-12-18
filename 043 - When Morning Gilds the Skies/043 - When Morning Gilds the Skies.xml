@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>When Morning Gilds the Skies</title>
+    </titles>
+    <authors>
+      <author type="translation" lang="en">Edward Caswall</author>
+      <author type="music">Joseph Barnby</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4 v5 v6</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="43"/>
+    </songbooks>
+    <comments>
+      <comment>Words: From the German, c. 1800; Tr. by Edward Caswall, 1858 (1814-1878)</comment>
+      <comment>Music: Joseph Barnby, 1868 (1838-1896)</comment>
+      <comment>Tune: LAUDES DOMINI</comment>
+      <comment>Meter: 6.6.6.6.6.6.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>When <chord name="Cm7"/>morn<chord name="Bb/D"/>ing <chord name="Eb"/>gilds <chord name="Cm7"/>the <chord name="F7"/>skies,<chord name="Eb/G"/><br/><chord name="F7/A"/>My <chord name="Gm/Bb"/>heart <chord name="F/A"/>a<chord name="Gm7"/>waking <chord name="C7"/>cries,<chord name="Dm7"/><br/><chord name="C7/E"/>May <chord name="F"/>Je<chord name="Bb"/>sus <chord name="C7sus4"/>Christ<chord name="C7"/> be <chord name="F"/>praised!<br/><chord name="F7/Eb"/>A<chord name="Bb/D"/>like at <chord name="F7/C"/>work <chord name="Eb/Bb"/>and <chord name="F7/A"/>prayer,<chord name="Eb/G"/><chord name="Dm/F"/><br/><chord name="F7/Eb"/>To <chord name="Bb/D"/>Jesus <chord name="Am/C"/>I <chord name="C7"/>re<chord name="F"/>pair;<chord name="F7/Eb"/><chord name="Dm"/><br/><chord name="F7/C"/>May <chord name="Bb"/>Je<chord name="Bb7/Ab"/>sus <chord name="Eb/G"/>Christ <chord name="F7sus4"/>be<chord name="F7"/> <chord name="Bb"/>praised!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>When<chord name="Cm7"/>e'er <chord name="Bb/D"/>the <chord name="Eb"/>sweet <chord name="Cm7"/>church <chord name="F7"/>bell<chord name="Eb/G"/><br/><chord name="F7/A"/>Peals <chord name="Gm/Bb"/>o<chord name="F/A"/>ver <chord name="Gm7"/>hill and <chord name="C7"/>dell,<chord name="Dm7"/><br/><chord name="C7/E"/>May <chord name="F"/>Je<chord name="Bb"/>sus <chord name="C7sus4"/>Christ<chord name="C7"/> be <chord name="F"/>praised!<br/><chord name="F7/Eb"/>O <chord name="Bb/D"/>hark to <chord name="F7/C"/>what <chord name="Eb/Bb"/>it <chord name="F7/A"/>sings,<chord name="Eb/G"/><chord name="Dm/F"/><br/><chord name="F7/Eb"/>As <chord name="Bb/D"/>joyous<chord name="Am/C"/>ly <chord name="C7"/>it <chord name="F"/>rings,<chord name="F7/Eb"/><chord name="Dm"/><br/><chord name="F7/C"/>May <chord name="Bb"/>Je<chord name="Bb7/Ab"/>sus <chord name="Eb/G"/>Christ <chord name="F7sus4"/>be<chord name="F7"/> <chord name="Bb"/>praised!</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>The <chord name="Cm7"/>night <chord name="Bb/D"/>be<chord name="Eb"/>comes <chord name="Cm7"/>as <chord name="F7"/>day,<chord name="Eb/G"/><br/><chord name="F7/A"/>When <chord name="Gm/Bb"/>from <chord name="F/A"/>the <chord name="Gm7"/>heart we <chord name="C7"/>say,<chord name="Dm7"/><br/><chord name="C7/E"/>May <chord name="F"/>Je<chord name="Bb"/>sus <chord name="C7sus4"/>Christ<chord name="C7"/> be <chord name="F"/>praised!<br/><chord name="F7/Eb"/>The <chord name="Bb/D"/>powers of <chord name="F7/C"/>dark<chord name="Eb/Bb"/>ness <chord name="F7/A"/>fear,<chord name="Eb/G"/><chord name="Dm/F"/><br/><chord name="F7/Eb"/>When <chord name="Bb/D"/>this sweet <chord name="Am/C"/>chant <chord name="C7"/>they <chord name="F"/>hear,<chord name="F7/Eb"/><chord name="Dm"/><br/><chord name="F7/C"/>May <chord name="Bb"/>Je<chord name="Bb7/Ab"/>sus <chord name="Eb/G"/>Christ <chord name="F7sus4"/>be<chord name="F7"/> <chord name="Bb"/>praised!</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Bb"/>Ye <chord name="Cm7"/>na<chord name="Bb/D"/>tions <chord name="Eb"/>of <chord name="Cm7"/>man<chord name="F7"/>kind,<chord name="Eb/G"/><br/><chord name="F7/A"/>In <chord name="Gm/Bb"/>this <chord name="F/A"/>your <chord name="Gm7"/>concord <chord name="C7"/>find,<chord name="Dm7"/><br/><chord name="C7/E"/>May <chord name="F"/>Je<chord name="Bb"/>sus <chord name="C7sus4"/>Christ<chord name="C7"/> be <chord name="F"/>praised!<br/><chord name="F7/Eb"/>Let <chord name="Bb/D"/>all the <chord name="F7/C"/>earth <chord name="Eb/Bb"/>a<chord name="F7/A"/>round<chord name="Eb/G"/><chord name="Dm/F"/><br/><chord name="F7/Eb"/>Ring <chord name="Bb/D"/>joyous <chord name="Am/C"/>with <chord name="C7"/>the <chord name="F"/>sound,<chord name="F7/Eb"/><chord name="Dm"/><br/><chord name="F7/C"/>May <chord name="Bb"/>Je<chord name="Bb7/Ab"/>sus <chord name="Eb/G"/>Christ <chord name="F7sus4"/>be<chord name="F7"/> <chord name="Bb"/>praised!</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="Bb"/>In <chord name="Cm7"/>heaven's <chord name="Bb/D"/>e<chord name="Eb"/>ter<chord name="Cm7"/>nal <chord name="F7"/>bliss<chord name="Eb/G"/><br/><chord name="F7/A"/>The <chord name="Gm/Bb"/>love<chord name="F/A"/>liest <chord name="Gm7"/>strain is <chord name="C7"/>this,<chord name="Dm7"/><br/><chord name="C7/E"/>May <chord name="F"/>Je<chord name="Bb"/>sus <chord name="C7sus4"/>Christ<chord name="C7"/> be <chord name="F"/>praised!<br/><chord name="F7/Eb"/>Let <chord name="Bb/D"/>earth, and <chord name="F7/C"/>sea, <chord name="Eb/Bb"/>and <chord name="F7/A"/>sky<chord name="Eb/G"/><chord name="Dm/F"/><br/><chord name="F7/Eb"/>From <chord name="Bb/D"/>depth to <chord name="Am/C"/>height <chord name="C7"/>re<chord name="F"/>ply,<chord name="F7/Eb"/><chord name="Dm"/><br/><chord name="F7/C"/>May <chord name="Bb"/>Je<chord name="Bb7/Ab"/>sus <chord name="Eb/G"/>Christ <chord name="F7sus4"/>be<chord name="F7"/> <chord name="Bb"/>praised!</lines>
+    </verse>
+    <verse name="v6">
+      <lines><chord name="Bb"/>Be <chord name="Cm7"/>this, <chord name="Bb/D"/>while <chord name="Eb"/>life <chord name="Cm7"/>is <chord name="F7"/>mine,<chord name="Eb/G"/><br/><chord name="F7/A"/>My <chord name="Gm/Bb"/>can<chord name="F/A"/>ti<chord name="Gm7"/>cle di<chord name="C7"/>vine,<chord name="Dm7"/><br/><chord name="C7/E"/>May <chord name="F"/>Je<chord name="Bb"/>sus <chord name="C7sus4"/>Christ<chord name="C7"/> be <chord name="F"/>praised!<br/><chord name="F7/Eb"/>Be <chord name="Bb/D"/>this th'e<chord name="F7/C"/>ter<chord name="Eb/Bb"/>nal <chord name="F7/A"/>song<chord name="Eb/G"/><chord name="Dm/F"/><br/><chord name="F7/Eb"/>Through <chord name="Bb/D"/>all the <chord name="Am/C"/>a<chord name="C7"/>ges <chord name="F"/>long,<chord name="F7/Eb"/><chord name="Dm"/><br/><chord name="F7/C"/>May <chord name="Bb"/>Je<chord name="Bb7/Ab"/>sus <chord name="Eb/G"/>Christ <chord name="F7sus4"/>be<chord name="F7"/> <chord name="Bb"/>praised!</lines>
+    </verse>
+  </lyrics>
+</song>

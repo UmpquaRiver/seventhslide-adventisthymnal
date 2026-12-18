@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>And Can It Be?</title>
+    </titles>
+    <authors>
+      <author type="words">Charles Wesley</author>
+      <author type="music">Thomas Campbell</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="198"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Charles Wesley (1707-1788)</comment>
+      <comment>Music: Thomas Campbell, 1812 (1777-1844)</comment>
+      <comment>Tune: SAGINA</comment>
+      <comment>Meter: 8.8.8.8.8.8. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>And can it be that <chord name="Am/C"/>I <chord name="D7"/>should <chord name="G"/>gain<br/>An <chord name="C"/>in<chord name="D"/>t'rest<chord name="D7/C"/> <chord name="G/B"/>in <chord name="D7/F#"/>the<chord name="G"/> <chord name="D/A"/>Sav<chord name="A7"/>ior's <chord name="D"/>blood?<br/>Died He <chord name="G/D"/>for me,<chord name="D"/> <chord name="D7/C"/>who <chord name="G/B"/>caused His <chord name="D"/>pain?<br/><chord name="G/B"/>For <chord name="C"/>me, who <chord name="G/B"/>Him <chord name="C"/>to <chord name="G/D"/>death <chord name="D7"/>pur<chord name="G"/>sued?<br/>A<chord name="D"/>maz<chord name="D7/C"/>ing <chord name="G/B"/>love! how <chord name="C"/>can <chord name="A7/C#"/>it <chord name="D"/>be<br/>That <chord name="G"/>Thou, my <chord name="C"/>God, shouldst <chord name="Dsus4"/>die<chord name="D7"/> for <chord name="G"/>me?</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="G"/>Amazing <chord name="D"/>love! How <chord name="D7"/>can it <chord name="G"/>be<br/>That <chord name="C"/>Thou, my <chord name="G"/>God, <chord name="D7/C"/>shouldst <chord name="G/D"/>die <chord name="D7"/>for <chord name="G"/>me?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>He left His Father's <chord name="Am/C"/>throne <chord name="D7"/>a<chord name="G"/>bove,<br/>So <chord name="C"/>free, <chord name="D"/>so<chord name="D7/C"/> <chord name="G/B"/>in<chord name="D7/F#"/>fi<chord name="G"/><chord name="D/A"/>nite <chord name="A7"/>His <chord name="D"/>grace;<br/>Emptied <chord name="G/D"/>Himself<chord name="D"/> <chord name="D7/C"/>of <chord name="G/B"/>all but <chord name="D"/>love,<br/><chord name="G/B"/>And <chord name="C"/>bled for <chord name="G/B"/>Ad<chord name="C"/>am's <chord name="G/D"/>help<chord name="D7"/>less <chord name="G"/>race;<br/>'Tis <chord name="D"/>mer<chord name="D7/C"/>cy <chord name="G/B"/>all, im<chord name="C"/>mense <chord name="A7/C#"/>and <chord name="D"/>free;<br/>For, <chord name="G"/>O my <chord name="C"/>God, it <chord name="Dsus4"/>found<chord name="D7"/> out <chord name="G"/>me.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Long my imprisoned <chord name="Am/C"/>spir<chord name="D7"/>it <chord name="G"/>lay<br/>Fast <chord name="C"/>bound <chord name="D"/>in<chord name="D7/C"/> <chord name="G/B"/>sin <chord name="D7/F#"/>and<chord name="G"/> <chord name="D/A"/>na<chord name="A7"/>ture's <chord name="D"/>night;<br/>Thine eye <chord name="G/D"/>diffused<chord name="D"/> <chord name="D7/C"/>a <chord name="G/B"/>quick'ning <chord name="D"/>ray,<br/><chord name="G/B"/>I <chord name="C"/>woke, the <chord name="G/B"/>dun<chord name="C"/>geon <chord name="G/D"/>flamed <chord name="D7"/>with <chord name="G"/>light;<br/>My <chord name="D"/>chains <chord name="D7/C"/>fell <chord name="G/B"/>off, my <chord name="C"/>heart <chord name="A7/C#"/>was <chord name="D"/>free;<br/>I <chord name="G"/>rose, went <chord name="C"/>forth and <chord name="Dsus4"/>fol<chord name="D7"/>lowed <chord name="G"/>Thee.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>No condemnation <chord name="Am/C"/>now <chord name="D7"/>I <chord name="G"/>dread;<br/>Je<chord name="C"/>sus, <chord name="D"/>and<chord name="D7/C"/> <chord name="G/B"/>all <chord name="D7/F#"/>in<chord name="G"/> <chord name="D/A"/>Him, <chord name="A7"/>is <chord name="D"/>mine!<br/>Alive <chord name="G/D"/>in Him,<chord name="D"/> <chord name="D7/C"/>my <chord name="G/B"/>living <chord name="D"/>Head,<br/><chord name="G/B"/>And <chord name="C"/>clothed in <chord name="G/B"/>righ<chord name="C"/>teous<chord name="G/D"/>ness <chord name="D7"/>di<chord name="G"/>vine,<br/>Bold <chord name="D"/>I <chord name="D7/C"/>ap<chord name="G/B"/>proach th'e<chord name="C"/>ter<chord name="A7/C#"/>nal <chord name="D"/>throne,<br/>And <chord name="G"/>claim the <chord name="C"/>crown, through <chord name="Dsus4"/>Christ<chord name="D7"/> my <chord name="G"/>own.</lines>
+    </verse>
+  </lyrics>
+</song>

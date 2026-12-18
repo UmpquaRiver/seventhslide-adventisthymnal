@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>I Hear Thy Welcome Voice</title>
+    </titles>
+    <authors>
+      <author type="words">Lewis Hartsough</author>
+      <author type="music">Lewis Hartsough</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Db</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="282"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Lewis Hartsough, 1872 (1828-1919)</comment>
+      <comment>Music: Lewis Hartsough, 1872</comment>
+      <comment>Meter: S.M. Ref.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>I hear Thy welcome voice,<br/>That <chord name="Ab"/>calls me, <chord name="Ab7"/>Lord, to <chord name="Db"/>Thee;<br/>For cleansing in Thy precious blood,<br/>That <chord name="Ab7"/>flowed <chord name="Db/Ab"/>on Cal<chord name="Ab7"/>va<chord name="Db"/>ry.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Db"/>I am coming, <chord name="Gb"/>Lord!<br/><chord name="Db"/>Coming now to <chord name="Ab"/>Thee!<br/><chord name="Db"/>Wash me, cleanse <chord name="Ab7"/>me,<br/><chord name="Bbm"/>in <chord name="Ab"/>the <chord name="Db"/>blood<br/>That <chord name="Ab7"/>flowed <chord name="Db/Ab"/>on Cal<chord name="Ab7"/>va<chord name="Db"/>ry.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>Though coming weak and vile,<br/>Thou <chord name="Ab"/>dost my <chord name="Ab7"/>strength as<chord name="Db"/>sure;<br/>Thou dost my vileness fully cleanse,<br/>Till <chord name="Ab7"/>spot<chord name="Db/Ab"/>less all, <chord name="Ab7"/>and <chord name="Db"/>pure.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>'Tis Jesus calls me on<br/>To <chord name="Ab"/>perfect <chord name="Ab7"/>faith and <chord name="Db"/>love,<br/>To perfect hope, and peace, and trust,<br/>For <chord name="Ab7"/>earth <chord name="Db/Ab"/>and heaven <chord name="Ab7"/>a<chord name="Db"/>bove.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>All hail, atoning blood!<br/>All <chord name="Ab"/>hail, re<chord name="Ab7"/>deeming <chord name="Db"/>grace!<br/>All hail! the gift of Christ, our Lord,<br/>Our <chord name="Ab7"/>Strength <chord name="Db/Ab"/>and Righ<chord name="Ab7"/>teous<chord name="Db"/>ness.</lines>
+    </verse>
+  </lyrics>
+</song>

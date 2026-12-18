@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Lift Up Your Heads</title>
+    </titles>
+    <authors>
+      <author type="words">Georg Weissel</author>
+      <author type="translation" lang="en">Catherine Winkworth</author>
+      <author type="music">William Knapp</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="226"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Georg Weissel, 1642 (1590-1635); Tr. by Catherine Winkworth, 1855 (1827-1878): each verse abr.</comment>
+      <comment>Music: William Knapp, 1738 (1698-1768)</comment>
+      <comment>Tune: WAREHAM</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>Lift up your heads, <chord name="Gm"/>ye <chord name="Cm/Eb"/>might<chord name="Bb/F"/><chord name="F"/>y <chord name="Bb"/>gates!<br/><chord name="F"/>Be<chord name="Bb"/>hold<chord name="F/A"/> <chord name="C7/G"/>the <chord name="F"/>King<chord name="Bb/D"/> <chord name="F/A"/>of <chord name="Gm/Bb"/>glo<chord name="F/C"/><chord name="C7"/>ry <chord name="F"/>waits;<br/><chord name="Bb/D"/>The <chord name="Eb"/>King<chord name="Bb/D"/> <chord name="Cm"/>of <chord name="Bbsus4"/>kings<chord name="Bb"/> <chord name="F"/>is <chord name="Gm"/>draw<chord name="F/A"/>ing <chord name="Bb"/>near,<br/><chord name="F/A"/>The <chord name="Eb/G"/>Sav<chord name="Bb/F"/><chord name="F7/Eb"/>ior <chord name="Bb/D"/>of<chord name="F7/C"/> <chord name="Bb"/>the <chord name="Cm/Eb"/>world<chord name="Bb/F"/> <chord name="F"/>is <chord name="Bb"/>here.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>The Lord is just, <chord name="Gm"/>a <chord name="Cm/Eb"/>help<chord name="Bb/F"/><chord name="F"/>er <chord name="Bb"/>tried;<br/><chord name="F"/>Mer<chord name="Bb"/>cy<chord name="F/A"/> <chord name="C7/G"/>is <chord name="F"/>ev<chord name="Bb/D"/><chord name="F/A"/>er <chord name="Gm/Bb"/>at<chord name="F/C"/> <chord name="C7"/>His <chord name="F"/>side;<br/><chord name="Bb/D"/>His <chord name="Eb"/>king<chord name="Bb/D"/><chord name="Cm"/>ly <chord name="Bbsus4"/>crown<chord name="Bb"/> <chord name="F"/>is <chord name="Gm"/>ho<chord name="F/A"/>li<chord name="Bb"/>ness,<br/><chord name="F/A"/>His <chord name="Eb/G"/>scep<chord name="Bb/F"/><chord name="F7/Eb"/>ter, <chord name="Bb/D"/>pit<chord name="F7/C"/><chord name="Bb"/>y <chord name="Cm/Eb"/>in<chord name="Bb/F"/> <chord name="F"/>dis<chord name="Bb"/>tress.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>O blest the land, <chord name="Gm"/>the <chord name="Cm/Eb"/>cit<chord name="Bb/F"/><chord name="F"/>y <chord name="Bb"/>blest,<br/><chord name="F"/>Where <chord name="Bb"/>Christ<chord name="F/A"/> <chord name="C7/G"/>the <chord name="F"/>Rul<chord name="Bb/D"/><chord name="F/A"/>er <chord name="Gm/Bb"/>is<chord name="F/C"/> <chord name="C7"/>con<chord name="F"/>fessed!<br/><chord name="Bb/D"/>O <chord name="Eb"/>hap<chord name="Bb/D"/><chord name="Cm"/>py <chord name="Bbsus4"/>hearts<chord name="Bb"/> <chord name="F"/>and <chord name="Gm"/>hap<chord name="F/A"/>py <chord name="Bb"/>homes<br/><chord name="F/A"/>To <chord name="Eb/G"/>whom<chord name="Bb/F"/> <chord name="F7/Eb"/>this <chord name="Bb/D"/>King<chord name="F7/C"/> <chord name="Bb"/>in <chord name="Cm/Eb"/>tri<chord name="Bb/F"/><chord name="F"/>umph <chord name="Bb"/>comes!</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Bb"/>Fling wide the por<chord name="Gm"/>tals <chord name="Cm/Eb"/>of<chord name="Bb/F"/> <chord name="F"/>your <chord name="Bb"/>heart;<br/><chord name="F"/>Make <chord name="Bb"/>it<chord name="F/A"/> <chord name="C7/G"/>a <chord name="F"/>tem<chord name="Bb/D"/><chord name="F/A"/>ple, <chord name="Gm/Bb"/>set<chord name="F/C"/> <chord name="C7"/>a<chord name="F"/>part<br/><chord name="Bb/D"/>From <chord name="Eb"/>earth<chord name="Bb/D"/><chord name="Cm"/>ly <chord name="Bbsus4"/>use<chord name="Bb"/> <chord name="F"/>for <chord name="Gm"/>heaven's <chord name="F/A"/>em<chord name="Bb"/>ploy,<br/><chord name="F/A"/>A<chord name="Eb/G"/>dorned<chord name="Bb/F"/> <chord name="F7/Eb"/>with <chord name="Bb/D"/>prayer,<chord name="F7/C"/> <chord name="Bb"/>and <chord name="Cm/Eb"/>love,<chord name="Bb/F"/> <chord name="F"/>and <chord name="Bb"/>joy.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="Bb"/>Redeemer, come; <chord name="Gm"/>I <chord name="Cm/Eb"/>o<chord name="Bb/F"/><chord name="F"/>pen <chord name="Bb"/>wide<br/><chord name="F"/>My <chord name="Bb"/>heart<chord name="F/A"/> <chord name="C7/G"/>to <chord name="F"/>Thee;<chord name="Bb/D"/> <chord name="F/A"/>here, <chord name="Gm/Bb"/>Lord,<chord name="F/C"/> <chord name="C7"/>a<chord name="F"/>bide.<br/><chord name="Bb/D"/>Let <chord name="Eb"/>me<chord name="Bb/D"/> <chord name="Cm"/>Thy <chord name="Bbsus4"/>in<chord name="Bb"/><chord name="F"/>ner <chord name="Gm"/>pres<chord name="F/A"/>ence <chord name="Bb"/>feel,<br/><chord name="F/A"/>Thy <chord name="Eb/G"/>grace<chord name="Bb/F"/> <chord name="F7/Eb"/>and <chord name="Bb/D"/>love<chord name="F7/C"/> <chord name="Bb"/>in <chord name="Cm/Eb"/>me<chord name="Bb/F"/> <chord name="F"/>re<chord name="Bb"/>veal.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jesus Calls Us</title>
+    </titles>
+    <authors>
+      <author type="words">Cecil Frances Alexander</author>
+      <author type="music">William H. Jude</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>Ab</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="285"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Mrs. Cecil Frances Alexander, 1852 (1818-1895)</comment>
+      <comment>Music: William H. Jude, 1874 (1851-1922)</comment>
+      <comment>Tune: GALILEE</comment>
+      <comment>Meter: 8.7.8.7.</comment>
+      <comment>Time signature: 3/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Ab"/>Jesus <chord name="Eb7"/>calls us; o'er the <chord name="Ab"/>tumult<br/>Of our <chord name="Db"/>life's wild, restless <chord name="C"/>sea,<br/><chord name="F7"/>Day by <chord name="Bb7"/>day His <chord name="Eb7"/>sweet voice <chord name="Ab"/>soundeth,<br/><chord name="Ab7/Gb"/>Saying, <chord name="Db/F"/>"Christian, <chord name="Eb7"/>follow <chord name="Ab"/>Me."</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Ab"/>Jesus <chord name="Eb7"/>calls us from the <chord name="Ab"/>worship<br/>Of the <chord name="Db"/>vain world's golden <chord name="C"/>store,<br/><chord name="F7"/>From each <chord name="Bb7"/>idol <chord name="Eb7"/>that would <chord name="Ab"/>keep us,<br/><chord name="Ab7/Gb"/>Saying, <chord name="Db/F"/>"Christian, <chord name="Eb7"/>love Me <chord name="Ab"/>more."</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Ab"/>In our <chord name="Eb7"/>joys and in our <chord name="Ab"/>sorrows,<br/>Days of <chord name="Db"/>toil and hours of <chord name="C"/>ease,<br/><chord name="F7"/>Still He <chord name="Bb7"/>calls, in <chord name="Eb7"/>cares and <chord name="Ab"/>pleasures,<br/><chord name="Ab7/Gb"/>"Christian, <chord name="Db/F"/>love Me <chord name="Eb7"/>more than <chord name="Ab"/>these."</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Ab"/>Jesus <chord name="Eb7"/>calls us! By Thy <chord name="Ab"/>mercies,<br/>Savior, <chord name="Db"/>may we hear Thy <chord name="C"/>call,<br/><chord name="F7"/>Give our <chord name="Bb7"/>hearts to <chord name="Eb7"/>Thy o<chord name="Ab"/>bedience,<br/><chord name="Ab7/Gb"/>Serve and <chord name="Db/F"/>love Thee <chord name="Eb7"/>best of <chord name="Ab"/>all.</lines>
+    </verse>
+  </lyrics>
+</song>

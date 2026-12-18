@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Guide Me, O Thou Great Jehovah</title>
+    </titles>
+    <authors>
+      <author type="words">William Williams</author>
+      <author type="translation" lang="en">Peter Williams</author>
+      <author type="translation" lang="en">William Williams</author>
+      <author type="music">John Hughes</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">88</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="538"/>
+    </songbooks>
+    <comments>
+      <comment>Words: William Williams, 1745 (1717-1791); Stanza 1, tr. by Peter Williams (1722-1796); Stanzas 2,3, tr. by the author</comment>
+      <comment>Music: CWM RHONDDA 8.7.8.7.8.7.7.; John Hughes (1873-1932)</comment>
+      <comment>Tune: CWM RHONDDA</comment>
+      <comment>Meter: 8.7.8.7.8.7.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Guide <chord name="C"/>me, <chord name="G/B"/>O Thou great Je<chord name="G/D"/>ho<chord name="D"/>vah,<br/><chord name="G"/>Pilgrim <chord name="C"/>through <chord name="Am7"/>this <chord name="G/D"/>bar<chord name="D7"/>ren <chord name="G"/>land;<br/>I <chord name="C"/>am <chord name="G/B"/>weak, but Thou art <chord name="G/D"/>might<chord name="D"/>y;<br/><chord name="G"/>Hold <chord name="C/E"/>me <chord name="G/B"/>with <chord name="C"/>Thy <chord name="G/D"/>power<chord name="D"/>ful <chord name="G"/>hand;<br/><chord name="D7"/>Bread of heaven,<br/><chord name="G"/>Bread of heaven,<br/>Feed me <chord name="D7/A"/>till I want no more,<chord name="D7/C"/><br/><chord name="G/B"/>Feed me till <chord name="C"/>I <chord name="G/D"/>want <chord name="D"/>no <chord name="G"/>more.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>O<chord name="C"/>pen <chord name="G/B"/>now the crystal <chord name="G/D"/>foun<chord name="D"/>tain,<br/><chord name="G"/>Whence the <chord name="C"/>heal<chord name="Am7"/>ing <chord name="G/D"/>stream <chord name="D7"/>doth <chord name="G"/>flow;<br/>Let <chord name="C"/>the <chord name="G/B"/>fire and cloudy <chord name="G/D"/>pil<chord name="D"/>lar<br/><chord name="G"/>Lead <chord name="C/E"/>me <chord name="G/B"/>all <chord name="C"/>my <chord name="G/D"/>jour<chord name="D"/>ney <chord name="G"/>through;<br/><chord name="D7"/>Strong deliverer,<br/><chord name="G"/>strong deliverer.<br/>Be Thou <chord name="D7/A"/>still my strength and shield,<chord name="D7/C"/><br/><chord name="G/B"/>Be Thou still <chord name="C"/>my <chord name="G/D"/>strength <chord name="D"/>and <chord name="G"/>shield.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>When <chord name="C"/>I <chord name="G/B"/>tread the verge of <chord name="G/D"/>Jor<chord name="D"/>dan,<br/><chord name="G"/>Bid my <chord name="C"/>anx<chord name="Am7"/>ious <chord name="G/D"/>fears <chord name="D7"/>sub<chord name="G"/>side;<br/>Death <chord name="C"/>of <chord name="G/B"/>death and hell's de<chord name="G/D"/>struc<chord name="D"/>tion,<br/><chord name="G"/>Land <chord name="C/E"/>me <chord name="G/B"/>safe <chord name="C"/>on <chord name="G/D"/>Ca<chord name="D"/>naan's <chord name="G"/>side;<br/><chord name="D7"/>Songs of praises,<br/><chord name="G"/>songs of praises<br/>I will <chord name="D7/A"/>ever give to Thee,<chord name="D7/C"/><br/><chord name="G/B"/>I will ev<chord name="C"/>er <chord name="G/D"/>give <chord name="D"/>to <chord name="G"/>Thee.</lines>
+    </verse>
+  </lyrics>
+</song>

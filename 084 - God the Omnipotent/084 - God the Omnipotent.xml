@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>God the Omnipotent</title>
+    </titles>
+    <authors>
+      <author type="words">Henry F. Chorley</author>
+      <author type="words">John Ellerton</author>
+      <author type="music">Alexis Lwoff</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="84"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Henry F. Chorley, 1842 (1808-1872); John Ellerton, 1870 (1826-1893)</comment>
+      <comment>Music: Alexis Lwoff, 1833 (1799-1870)</comment>
+      <comment>Tune: RUSSIAN HYMN</comment>
+      <comment>Meter: 11.10.11.10.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>God <chord name="G"/>the Om<chord name="D"/>nipotent!<chord name="D7/F#"/> <chord name="G"/>King, who or<chord name="D"/>dain<chord name="B"/>est<br/><chord name="Em"/>Great <chord name="A"/>winds Thy <chord name="D"/>clarions,<br/><chord name="Bm"/>the <chord name="F#m/C#"/>lightnings <chord name="C#7"/>Thy <chord name="F#m"/>sword;<br/><chord name="A7"/>Show forth Thy <chord name="D"/>pity <chord name="F#7/C#"/>on <chord name="Bm"/>high<chord name="Em7"/><br/><chord name="Bm/F#"/>where <chord name="F#7"/>Thou <chord name="G"/>reign<chord name="A7/G"/>est,<br/><chord name="D/F#"/>Give <chord name="A7/G"/>to us <chord name="D"/>peace,<chord name="D#dim7"/> <chord name="Esus4"/>O <chord name="Em/G"/>most <chord name="D/A"/>merci<chord name="A7"/>ful <chord name="D"/>Lord.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>God <chord name="G"/>the all<chord name="D"/>-merciful!<chord name="D7/F#"/> <chord name="G"/>earth hath for<chord name="D"/>sak<chord name="B"/>en<br/><chord name="Em"/>Thy <chord name="A"/>precepts <chord name="D"/>holy,<br/><chord name="Bm"/>and <chord name="F#m/C#"/>slighted <chord name="C#7"/>Thy <chord name="F#m"/>word;<br/><chord name="A7"/>Bid not Thy <chord name="D"/>wrath in <chord name="F#7/C#"/>its <chord name="Bm"/>ter<chord name="Em7"/><chord name="Bm/F#"/>rors <chord name="F#7"/>a<chord name="G"/>wak<chord name="A7/G"/>en;<br/><chord name="D/F#"/>Give <chord name="A7/G"/>to us <chord name="D"/>peace,<chord name="D#dim7"/> <chord name="Esus4"/>O <chord name="Em/G"/>most <chord name="D/A"/>merci<chord name="A7"/>ful <chord name="D"/>Lord.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>God <chord name="G"/>the all<chord name="D"/>-righteous One!<chord name="D7/F#"/><br/><chord name="G"/>man hath de<chord name="D"/>fied <chord name="B"/>Thee;<br/><chord name="Em"/>Yet <chord name="A"/>to e<chord name="D"/>terni<chord name="Bm"/>ty <chord name="F#m/C#"/>standeth <chord name="C#7"/>Thy <chord name="F#m"/>word;<br/><chord name="A7"/>Falsehood and <chord name="D"/>wrong<br/>shall <chord name="F#7/C#"/>not <chord name="Bm"/>tar<chord name="Em7"/><chord name="Bm/F#"/>ry <chord name="F#7"/>be<chord name="G"/>side <chord name="A7/G"/>Thee;<br/><chord name="D/F#"/>Pros<chord name="A7/G"/>per the <chord name="D"/>right,<chord name="D#dim7"/><br/><chord name="Esus4"/>O <chord name="Em/G"/>most <chord name="D/A"/>merci<chord name="A7"/>ful <chord name="D"/>Lord.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>So <chord name="G"/>shall we <chord name="D"/>render Thee<chord name="D7/F#"/> <chord name="G"/>thankful de<chord name="D"/>vo<chord name="B"/>tion,<br/><chord name="Em"/>For <chord name="A"/>Thy de<chord name="D"/>liverance <chord name="Bm"/>from <chord name="F#m/C#"/>peril <chord name="C#7"/>and <chord name="F#m"/>sword,<br/><chord name="A7"/>Singing in <chord name="D"/>chorus <chord name="F#7/C#"/>from <chord name="Bm"/>o<chord name="Em7"/><chord name="Bm/F#"/>cean <chord name="F#7"/>to <chord name="G"/>o<chord name="A7/G"/>cean,<br/><chord name="D/F#"/>“Thine <chord name="A7/G"/>is the <chord name="D"/>power<chord name="D#dim7"/> <chord name="Esus4"/>and <chord name="Em/G"/>the <chord name="D/A"/>glory, <chord name="A7"/>O <chord name="D"/>Lord.”</lines>
+    </verse>
+  </lyrics>
+</song>

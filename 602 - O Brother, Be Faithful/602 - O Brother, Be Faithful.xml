@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Brother, Be Faithful</title>
+    </titles>
+    <authors>
+      <author type="words">Uriah Smith</author>
+      <author type="music">Isaac Woodbury</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="602"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Uriah Smith, 1853 (1832-1903)</comment>
+      <comment>Music: FAITHFUL 11.8.11.8.D.; Isaac Woodbury, 1847 (1819-1858)</comment>
+      <comment>Tune: FAITHFUL</comment>
+      <comment>Meter: 11.8.11.8.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>O brother, be faithful!<br/>soon <chord name="C"/>Jesus will <chord name="G"/>come,<br/>For <chord name="C"/>whom we have <chord name="G/B"/>waited so <chord name="D"/>long;<br/>O, <chord name="G"/>soon we shall enter<br/>our <chord name="C"/>glorious <chord name="G"/>home,<br/>And join in the <chord name="Am/C"/>con<chord name="G/D"/>quer<chord name="D7"/>or's <chord name="G"/>song.<br/>O <chord name="D"/>brother, be <chord name="D7"/>faithful!<br/>for <chord name="G"/>why should we prove<br/>Unfaithful to Him who hath <chord name="D"/>shown<br/>Such <chord name="G"/>deep, such unbounded<br/>and <chord name="C"/>infinite <chord name="G"/>love—<br/>Who died to re<chord name="Am/C"/>deem <chord name="G/D"/>us <chord name="D7"/>His <chord name="G"/>own.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>O brother, be faithful! the <chord name="C"/>city of <chord name="G"/>gold,<br/>Pre<chord name="C"/>pared for the <chord name="G/B"/>good and the <chord name="D"/>blest,<br/>Is <chord name="G"/>waiting its portals of <chord name="C"/>pearl to un<chord name="G"/>fold,<br/>And welcome thee <chord name="Am/C"/>in<chord name="G/D"/>to <chord name="D7"/>thy <chord name="G"/>rest.<br/>Then, <chord name="D"/>brother, prove <chord name="D7"/>faithful!<br/>not <chord name="G"/>long shall we stay<br/>In weariness here, and for<chord name="D"/>lorn,<br/>Time's <chord name="G"/>dark night of sorrow<br/>is <chord name="C"/>wearing a<chord name="G"/>way,<br/>We haste to the <chord name="Am/C"/>glo<chord name="G/D"/>ri<chord name="D7"/>ous <chord name="G"/>morn.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>O brother, be faithful!<br/>He <chord name="C"/>soon will de<chord name="G"/>scend,<br/>Cre<chord name="C"/>ation's om<chord name="G/B"/>nipotent <chord name="D"/>King,<br/>While <chord name="G"/>legions of angels<br/>His <chord name="C"/>chariot at<chord name="G"/>tend,<br/>And palm wreaths, of <chord name="Am/C"/>vic<chord name="G/D"/>to<chord name="D7"/>ry <chord name="G"/>bring.<br/>O <chord name="D"/>brother, be <chord name="D7"/>faithful!<br/>and <chord name="G"/>soon shalt thou hear<br/>Thy Savior pronounce the glad <chord name="D"/>word,<br/>Well <chord name="G"/>done, faithful servant,<br/>thy <chord name="C"/>title is <chord name="G"/>clear,<br/>To enter the <chord name="Am/C"/>joy <chord name="G/D"/>of <chord name="D7"/>thy <chord name="G"/>Lord.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>O brother, be faithful! e<chord name="C"/>ternity's <chord name="G"/>years<br/>Shall <chord name="C"/>tell for thy <chord name="G/B"/>faithfulness <chord name="D"/>now,<br/>When <chord name="G"/>bright smiles of gladness<br/>shall <chord name="C"/>scatter thy <chord name="G"/>tears,<br/>A coronet <chord name="Am/C"/>gleam <chord name="G/D"/>on <chord name="D7"/>thy <chord name="G"/>brow.<br/>O <chord name="D"/>brother, be <chord name="D7"/>faithful!<br/>the <chord name="G"/>promise is sure,<br/>That waits for the faithful and <chord name="D"/>tried;<br/>To <chord name="G"/>reign with the ransomed,<br/>im<chord name="C"/>mortal and <chord name="G"/>pure,<br/>And ever with <chord name="Am/C"/>Je<chord name="G/D"/>sus <chord name="D7"/>a<chord name="G"/>bide.</lines>
+    </verse>
+  </lyrics>
+</song>

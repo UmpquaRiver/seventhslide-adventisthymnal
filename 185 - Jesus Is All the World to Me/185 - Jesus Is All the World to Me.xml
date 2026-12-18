@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jesus Is All the World to Me</title>
+    </titles>
+    <authors>
+      <author type="words">Will L. Thompson</author>
+      <author type="music">Will L. Thompson</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="185"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Will L. Thompson (1847-1909)</comment>
+      <comment>Music: Will L. Thompson, 1904</comment>
+      <comment>Tune: ELIZABETH</comment>
+      <comment>Meter: Irregular</comment>
+      <comment>Time signature: 6/8</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Jesus is all the <chord name="D7"/>world to <chord name="G"/>me,<br/>My life, my <chord name="D"/>joy, my <chord name="G"/>all;<br/>He <chord name="D"/>is my strength from <chord name="G"/>day to day,<br/>With<chord name="D/A"/>out Him <chord name="A7"/>I would <chord name="D7"/>fall.<br/><chord name="G"/>When I am sad to Him I go,<br/>No other one can cheer me so;<br/><chord name="Em"/>When I am <chord name="Eb7"/>sad<br/><chord name="G/D"/>He makes me glad,<br/>He's <chord name="D7"/>my <chord name="G"/>Friend.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Jesus is all the <chord name="D7"/>world to <chord name="G"/>me,<br/>My Friend in <chord name="D"/>trials <chord name="G"/>sore;<br/>I <chord name="D"/>go to Him for <chord name="G"/>blessings, and<br/>He <chord name="D/A"/>gives them <chord name="A7"/>o'er and <chord name="D7"/>o'er.<br/><chord name="G"/>He sends the sunshine and the rain,<br/>He sends the harvest's golden grain;<br/><chord name="Em"/>Sunshine and <chord name="Eb7"/>rain, <chord name="G/D"/>harvest of grain,<br/>He's <chord name="D7"/>my <chord name="G"/>Friend.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Jesus is all the <chord name="D7"/>world to <chord name="G"/>me,<br/>And true to <chord name="D"/>Him I'll <chord name="G"/>be;<br/>O <chord name="D"/>how could I this <chord name="G"/>Friend deny,<br/>When <chord name="D/A"/>He's so <chord name="A7"/>true to <chord name="D7"/>me?<br/><chord name="G"/>Following Him I know I'm right,<br/>He watches o'er me day and night;<br/><chord name="Em"/>Following <chord name="Eb7"/>Him<br/><chord name="G/D"/>by day and night,<br/>He's <chord name="D7"/>my <chord name="G"/>Friend.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>Jesus is all the <chord name="D7"/>world to <chord name="G"/>me,<br/>I want no <chord name="D"/>better <chord name="G"/>friend;<br/>I <chord name="D"/>trust Him now,<br/>I'll <chord name="G"/>trust Him when<br/>Life's <chord name="D/A"/>fleeting <chord name="A7"/>days shall <chord name="D7"/>end.<br/><chord name="G"/>Beautiful life with such a Friend;<br/>Beautiful life that has no end;<br/><chord name="Em"/>Eternal <chord name="Eb7"/>life, <chord name="G/D"/>eternal joy,<br/>He's <chord name="D7"/>my <chord name="G"/>Friend.</lines>
+    </verse>
+  </lyrics>
+</song>

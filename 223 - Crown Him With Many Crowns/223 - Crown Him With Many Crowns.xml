@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Crown Him With Many Crowns</title>
+    </titles>
+    <authors>
+      <author type="words">Matthew Bridges</author>
+      <author type="words">Godfrey Thring</author>
+      <author type="music">George J. Elvey</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="223"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Matthew Bridges, 1851, (1800-1894), and; Rev. by Godfrey Thring, 1874 (1823-1903)</comment>
+      <comment>Music: George J. Elvey, 1868 (1816-1893)</comment>
+      <comment>Tune: DIADEMATA</comment>
+      <comment>Meter: S.M.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Crown Him with <chord name="Bm"/>many <chord name="G"/>crowns, The <chord name="D/F#"/>Lamb <chord name="G"/>up<chord name="A7/E"/>on <chord name="D"/>His <chord name="A"/>throne;<br/>Hark! <chord name="D"/>how <chord name="A/C#"/>the <chord name="Bm"/>heaven<chord name="D"/>ly <chord name="E"/>an<chord name="E7/D"/>them <chord name="A/C#"/>drowns <chord name="E7/B"/>All <chord name="A"/>mu<chord name="D"/>sic <chord name="E"/>but its <chord name="A"/>own!<br/><chord name="A7/G"/>A<chord name="D/F#"/>wake, my <chord name="A7/E"/>soul, <chord name="D/F#"/>and <chord name="G"/>sing <chord name="B7/F#"/>Of <chord name="E"/>Him who <chord name="D/F#"/>died <chord name="E/G#"/>for <chord name="A"/>thee;<br/><chord name="A7/G"/>And <chord name="D/F#"/>hail Him <chord name="G"/>as <chord name="D/F#"/>thy <chord name="Em7"/>match<chord name="A"/>less <chord name="D"/>King Through <chord name="G"/>all <chord name="D"/>e<chord name="Asus4"/>ter<chord name="A"/>ni<chord name="D"/>ty.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Crown Him the <chord name="Bm"/>Lord of <chord name="G"/>love! Be<chord name="D/F#"/>hold <chord name="G"/>His <chord name="A7/E"/>hands <chord name="D"/>and <chord name="A"/>side,<br/>Those <chord name="D"/>wounds, <chord name="A/C#"/>yet <chord name="Bm"/>vis<chord name="D"/>i<chord name="E"/>ble <chord name="E7/D"/>a<chord name="A/C#"/>bove, <chord name="E7/B"/>In <chord name="A"/>beau<chord name="D"/>ty <chord name="E"/>glori<chord name="A"/>fied;<br/><chord name="A7/G"/>No <chord name="D/F#"/>angel <chord name="A7/E"/>in <chord name="D/F#"/>the <chord name="G"/>sky <chord name="B7/F#"/>Can <chord name="E"/>fully <chord name="D/F#"/>bear <chord name="E/G#"/>that <chord name="A"/>sight,<br/><chord name="A7/G"/>But <chord name="D/F#"/>downward <chord name="G"/>bends <chord name="D/F#"/>his <chord name="Em7"/>won<chord name="A"/>dering <chord name="D"/>eye At <chord name="G"/>mys<chord name="D"/>ter<chord name="Asus4"/>ies <chord name="A"/>so <chord name="D"/>great.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Crown Him the <chord name="Bm"/>Lord of <chord name="G"/>peace! Whose <chord name="D/F#"/>hand <chord name="G"/>a <chord name="A7/E"/>scep<chord name="D"/>ter <chord name="A"/>sways<br/>From <chord name="D"/>pole <chord name="A/C#"/>to <chord name="Bm"/>pole, <chord name="D"/>that <chord name="E"/>wars <chord name="E7/D"/>may <chord name="A/C#"/>cease, <chord name="E7/B"/>And <chord name="A"/>all <chord name="D"/>be <chord name="E"/>prayer and <chord name="A"/>praise;<br/><chord name="A7/G"/>His <chord name="D/F#"/>reign shall <chord name="A7/E"/>know <chord name="D/F#"/>no <chord name="G"/>end, <chord name="B7/F#"/>And <chord name="E"/>round His <chord name="D/F#"/>pierc<chord name="E/G#"/>ed <chord name="A"/>feet<br/><chord name="A7/G"/>Fair <chord name="D/F#"/>flowers of <chord name="G"/>Par<chord name="D/F#"/>a<chord name="Em7"/>dise <chord name="A"/>ex<chord name="D"/>tend, Their <chord name="G"/>fra<chord name="D"/>grance <chord name="Asus4"/>ev<chord name="A"/>er <chord name="D"/>sweet.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Crown Him the <chord name="Bm"/>Lord of <chord name="G"/>years, The <chord name="D/F#"/>Po<chord name="G"/>ten<chord name="A7/E"/>tate <chord name="D"/>of <chord name="A"/>time,<br/>Cre<chord name="D"/>a<chord name="A/C#"/>tor <chord name="Bm"/>of <chord name="D"/>the <chord name="E"/>roll<chord name="E7/D"/>ing <chord name="A/C#"/>spheres, <chord name="E7/B"/>In<chord name="A"/>ef<chord name="D"/>fa<chord name="E"/>bly sub<chord name="A"/>lime!<br/><chord name="A7/G"/>All <chord name="D/F#"/>hail! Re<chord name="A7/E"/>deem<chord name="D/F#"/>er, <chord name="G"/>hail! <chord name="B7/F#"/>For <chord name="E"/>Thou hast <chord name="D/F#"/>died <chord name="E/G#"/>for <chord name="A"/>me;<br/><chord name="A7/G"/>Thy <chord name="D/F#"/>praise shall <chord name="G"/>nev<chord name="D/F#"/>er, <chord name="Em7"/>nev<chord name="A"/>er <chord name="D"/>fail Through<chord name="G"/>out <chord name="D"/>e<chord name="Asus4"/>ter<chord name="A"/>ni<chord name="D"/>ty.</lines>
+    </verse>
+  </lyrics>
+</song>

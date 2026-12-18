@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Shepherd of Tender Youth</title>
+    </titles>
+    <authors>
+      <author type="words">Clement of Alexandria</author>
+      <author type="translation" lang="en">Henry M. Dexter</author>
+      <author type="music">Edward Bunnett</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="555"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Clement of Alexandria, c. 200; Tr. by Henry M. Dexter, 1846 (1821-1890)</comment>
+      <comment>Music: KIRBY BEDON 6.6.4.6.6.6.4.; Edward Bunnett, 1887 (1834-1923)</comment>
+      <comment>Tune: KIRBY BEDON</comment>
+      <comment>Meter: 6.6.4.6.6.6.4.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Shepherd of <chord name="C7/G"/>ten<chord name="F/A"/>der <chord name="Gm7"/>youth,<chord name="C7/G"/><br/>Guiding in love <chord name="C7/Bb"/>and <chord name="F/A"/>truth,<br/><chord name="C/E"/>Through <chord name="F"/>de<chord name="G7/D"/>vious <chord name="C"/>ways;<br/><chord name="D7"/>Christ our triumphant <chord name="Gm"/>King,<chord name="Gm7/F"/><br/><chord name="C7/E"/>We come Thy name to <chord name="F"/>sing,<br/>Hither our chil<chord name="F7"/>dren <chord name="Bb"/>bring<chord name="Bdim7"/><br/><chord name="F/C"/>To shout <chord name="C7"/>Thy <chord name="F"/>praise.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Thou art our <chord name="C7/G"/>ho<chord name="F/A"/>ly <chord name="Gm7"/>Lord,<chord name="C7/G"/><br/>The all-subdu<chord name="C7/Bb"/>ing <chord name="F/A"/>Word,<br/><chord name="C/E"/>Heal<chord name="F"/>er <chord name="G7/D"/>of <chord name="C"/>strife;<br/><chord name="D7"/>Thou didst Thyself a<chord name="Gm"/>base,<chord name="Gm7/F"/><br/><chord name="C7/E"/>That from sin's deep dis<chord name="F"/>grace<br/>Thou mightest save <chord name="F7"/>our <chord name="Bb"/>race,<chord name="Bdim7"/><br/><chord name="F/C"/>And give <chord name="C7"/>us <chord name="F"/>life.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Thou art the <chord name="C7/G"/>great <chord name="F/A"/>High <chord name="Gm7"/>Priest;<chord name="C7/G"/><br/>Thou hast prepared <chord name="C7/Bb"/>the <chord name="F/A"/>feast<br/><chord name="C/E"/>Of <chord name="F"/>heaven<chord name="G7/D"/>ly <chord name="C"/>love;<br/><chord name="D7"/>While in our mortal <chord name="Gm"/>pain<chord name="Gm7/F"/><br/><chord name="C7/E"/>None calls on Thee in <chord name="F"/>vain;<br/>Help Thou dost not <chord name="F7"/>dis<chord name="Bb"/>dain,<chord name="Bdim7"/><br/><chord name="F/C"/>Help from <chord name="C7"/>a<chord name="F"/>bove.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Ever be <chord name="C7/G"/>Thou <chord name="F/A"/>our <chord name="Gm7"/>Guide,<chord name="C7/G"/><br/>Our Shepherd and <chord name="C7/Bb"/>our <chord name="F/A"/>pride,<br/><chord name="C/E"/>Our <chord name="F"/>staff <chord name="G7/D"/>and <chord name="C"/>song;<br/><chord name="D7"/>Jesus, Thou Christ of <chord name="Gm"/>God,<chord name="Gm7/F"/><br/><chord name="C7/E"/>By Thy perennial <chord name="F"/>word,<br/>Lead us where Thou <chord name="F7"/>hast <chord name="Bb"/>trod,<chord name="Bdim7"/><br/><chord name="F/C"/>Make our <chord name="C7"/>faith <chord name="F"/>strong.</lines>
+    </verse>
+  </lyrics>
+</song>

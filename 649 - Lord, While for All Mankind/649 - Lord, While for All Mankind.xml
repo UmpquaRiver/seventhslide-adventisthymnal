@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Lord, While for All Mankind</title>
+    </titles>
+    <authors>
+      <author type="words">John R. Wreford</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="649"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John R. Wreford, 1837 (1800-1881)</comment>
+      <comment>Music: DUNFERMLINE C.M.; Scottish Psalter, 1615</comment>
+      <comment>Tune: DUNFERMLINE</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Lord, while <chord name="C/E"/>for <chord name="F"/>all <chord name="Bb/D"/>man<chord name="Csus4"/>kind <chord name="C"/>we <chord name="F"/>pray,<br/>Of <chord name="Bb"/>ev<chord name="C"/>ery <chord name="Gsus4"/>clime <chord name="G"/>and <chord name="C"/>coast,<br/>O <chord name="F"/>hear us <chord name="Bb"/>for <chord name="F"/>our <chord name="Gm"/>na<chord name="F/A"/>tive <chord name="C"/>land,<br/><chord name="F"/>The <chord name="C"/>land <chord name="Dm"/>we <chord name="Bb"/>love <chord name="C"/>the <chord name="F"/>most.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>O guard <chord name="C/E"/>our <chord name="F"/>shores <chord name="Bb/D"/>from <chord name="Csus4"/>ev<chord name="C"/>ery <chord name="F"/>foe;<br/>With <chord name="Bb"/>peace <chord name="C"/>our <chord name="Gsus4"/>bor<chord name="G"/>ders <chord name="C"/>bless;<br/>With <chord name="F"/>prosperous <chord name="Bb"/>times <chord name="F"/>our <chord name="Gm"/>cit<chord name="F/A"/>ies <chord name="C"/>crown,<br/><chord name="F"/>Our <chord name="C"/>fields <chord name="Dm"/>with <chord name="Bb"/>plen<chord name="C"/>teous<chord name="F"/>ness.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Unite <chord name="C/E"/>us <chord name="F"/>in <chord name="Bb/D"/>the <chord name="Csus4"/>sa<chord name="C"/>cred <chord name="F"/>love<br/>Of <chord name="Bb"/>knowl<chord name="C"/>edge, <chord name="Gsus4"/>truth, <chord name="G"/>and <chord name="C"/>Thee,<br/>And <chord name="F"/>let our <chord name="Bb"/>hills <chord name="F"/>and <chord name="Gm"/>val<chord name="F/A"/>leys <chord name="C"/>shout<br/><chord name="F"/>The <chord name="C"/>songs <chord name="Dm"/>of <chord name="Bb"/>lib<chord name="C"/>er<chord name="F"/>ty.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Lord of <chord name="C/E"/>the <chord name="F"/>na<chord name="Bb/D"/>tions, <chord name="Csus4"/>thus <chord name="C"/>to <chord name="F"/>Thee<br/>Our <chord name="Bb"/>coun<chord name="C"/>try <chord name="Gsus4"/>we <chord name="G"/>com<chord name="C"/>mend;<br/>Be <chord name="F"/>Thou her <chord name="Bb"/>ref<chord name="F"/>uge <chord name="Gm"/>and <chord name="F/A"/>her <chord name="C"/>trust,<br/><chord name="F"/>Her <chord name="C"/>ev<chord name="Dm"/>er<chord name="Bb"/>last<chord name="C"/>ing <chord name="F"/>friend.</lines>
+    </verse>
+  </lyrics>
+</song>

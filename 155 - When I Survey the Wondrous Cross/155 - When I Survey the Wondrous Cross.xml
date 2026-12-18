@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>When I Survey the Wondrous Cross</title>
+    </titles>
+    <authors>
+      <author type="words">Isaac Watts</author>
+      <author type="music">Edward Miller</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="155"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Isaac Watts, 1707 (1674-1748)</comment>
+      <comment>Music: Edward Miller, 1790 (1731-1807)</comment>
+      <comment>Tune: ROCKINGHAM OLD</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>When I<chord name="G"/> <chord name="A7"/>sur<chord name="D"/>vey the won<chord name="G"/>drous <chord name="D"/>cross<br/><chord name="A/C#"/>On <chord name="Bm"/>which <chord name="F#7"/>the <chord name="G"/>Prince <chord name="D/F#"/>of <chord name="A7/C#"/>glo<chord name="D"/>ry died,<chord name="A"/><br/>My rich<chord name="E"/>est <chord name="A"/>gain <chord name="A7/G"/>I <chord name="D/F#"/>count<chord name="Bm/D"/> <chord name="E7"/>but <chord name="A"/>loss,<br/><chord name="D/F#"/>And <chord name="Em"/>pour<chord name="A7/E"/> <chord name="D"/>con<chord name="A7"/>tempt <chord name="Bm"/>on <chord name="G"/>all<chord name="D/A"/> <chord name="A7"/>my <chord name="D"/>pride.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>See, from<chord name="G"/> <chord name="A7"/>His <chord name="D"/>head, His hands, <chord name="G"/>His <chord name="D"/>feet,<br/><chord name="A/C#"/>Sor<chord name="Bm"/>row <chord name="F#7"/>and <chord name="G"/>love <chord name="D/F#"/>flow <chord name="A7/C#"/>min<chord name="D"/>gled down;<chord name="A"/><br/>Did e'er <chord name="E"/>such <chord name="A"/>love <chord name="A7/G"/>and <chord name="D/F#"/>sor<chord name="Bm/D"/><chord name="E7"/>row <chord name="A"/>meet?<br/><chord name="D/F#"/>Or <chord name="Em"/>thorns<chord name="A7/E"/> <chord name="D"/>com<chord name="A7"/>pose <chord name="Bm"/>so <chord name="G"/>rich<chord name="D/A"/> <chord name="A7"/>a <chord name="D"/>crown?</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Since I,<chord name="G"/> <chord name="A7"/>who <chord name="D"/>was undone <chord name="G"/>and <chord name="D"/>lost,<br/><chord name="A/C#"/>Have <chord name="Bm"/>par<chord name="F#7"/>don <chord name="G"/>through <chord name="D/F#"/>His <chord name="A7/C#"/>name <chord name="D"/>and word;<chord name="A"/><br/>Forbid <chord name="E"/>it, <chord name="A"/>then, <chord name="A7/G"/>that <chord name="D/F#"/>I<chord name="Bm/D"/> <chord name="E7"/>should <chord name="A"/>boast,<br/><chord name="D/F#"/>Save <chord name="Em"/>in<chord name="A7/E"/> <chord name="D"/>the <chord name="A7"/>cross <chord name="Bm"/>of <chord name="G"/>Christ<chord name="D/A"/> <chord name="A7"/>my <chord name="D"/>Lord.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Were the<chord name="G"/> <chord name="A7"/>whole <chord name="D"/>realm of na<chord name="G"/>ture <chord name="D"/>mine,<br/><chord name="A/C#"/>That <chord name="Bm"/>were <chord name="F#7"/>a <chord name="G"/>trib<chord name="D/F#"/>ute <chord name="A7/C#"/>far <chord name="D"/>too small;<chord name="A"/><br/>Love so <chord name="E"/>a<chord name="A"/>maz<chord name="A7/G"/>ing, <chord name="D/F#"/>so<chord name="Bm/D"/> <chord name="E7"/>di<chord name="A"/>vine,<br/><chord name="D/F#"/>De<chord name="Em"/>mands<chord name="A7/E"/> <chord name="D"/>my <chord name="A7"/>life, <chord name="Bm"/>my <chord name="G"/>soul,<chord name="D/A"/> <chord name="A7"/>my <chord name="D"/>all.</lines>
+    </verse>
+  </lyrics>
+</song>

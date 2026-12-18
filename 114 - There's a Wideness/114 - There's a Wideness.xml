@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>There's a Wideness</title>
+    </titles>
+    <authors>
+      <author type="words">Frederick W. Faber</author>
+      <author type="music">Lizzie S. Tourjee</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="114"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Frederick W. Faber, 1854 (1814-1863)</comment>
+      <comment>Music: Lizzie S. Tourjee, 1877 (1858-1913)</comment>
+      <comment>Tune: WELLESLEY</comment>
+      <comment>Meter: 8.7.8.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>There's a <chord name="Cm7"/>wide<chord name="F7"/>ness in God's <chord name="Bb"/>mercy,<br/><chord name="Eb"/>Like <chord name="Bb/D"/>the <chord name="F7/C"/>wide<chord name="Bb"/>ness <chord name="C7"/>of the <chord name="F"/>sea;<br/><chord name="F7"/>There's a <chord name="Bb"/>kindness <chord name="F7/A"/>in His <chord name="Bb"/>justice,<br/><chord name="Gm"/>Which <chord name="Ebm/Gb"/>is <chord name="Bb/F"/>more <chord name="Gm"/>than <chord name="F7"/>liber<chord name="Bb"/>ty.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>There is <chord name="Cm7"/>wel<chord name="F7"/>come for the <chord name="Bb"/>sinner,<br/><chord name="Eb"/>And <chord name="Bb/D"/>more <chord name="F7/C"/>gra<chord name="Bb"/>ces <chord name="C7"/>for the <chord name="F"/>good;<br/><chord name="F7"/>There is <chord name="Bb"/>mercy <chord name="F7/A"/>with the <chord name="Bb"/>Savior;<br/><chord name="Gm"/>There <chord name="Ebm/Gb"/>is <chord name="Bb/F"/>heal<chord name="Gm"/>ing <chord name="F7"/>in His <chord name="Bb"/>blood.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>For the <chord name="Cm7"/>love <chord name="F7"/>of God is <chord name="Bb"/>broader<br/><chord name="Eb"/>Than <chord name="Bb/D"/>the <chord name="F7/C"/>meas<chord name="Bb"/>ure <chord name="C7"/>of man's <chord name="F"/>mind,<br/><chord name="F7"/>And the <chord name="Bb"/>heart of <chord name="F7/A"/>the E<chord name="Bb"/>ternal<br/><chord name="Gm"/>Is <chord name="Ebm/Gb"/>most <chord name="Bb/F"/>won<chord name="Gm"/>der<chord name="F7"/>fully <chord name="Bb"/>kind.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Bb"/>If our <chord name="Cm7"/>love <chord name="F7"/>were but more <chord name="Bb"/>simple,<br/><chord name="Eb"/>We <chord name="Bb/D"/>should <chord name="F7/C"/>take <chord name="Bb"/>Him <chord name="C7"/>at His <chord name="F"/>word;<br/><chord name="F7"/>And our <chord name="Bb"/>lives would <chord name="F7/A"/>be all <chord name="Bb"/>sunshine<br/><chord name="Gm"/>In <chord name="Ebm/Gb"/>the <chord name="Bb/F"/>sweet<chord name="Gm"/>ness <chord name="F7"/>of our <chord name="Bb"/>Lord.</lines>
+    </verse>
+  </lyrics>
+</song>

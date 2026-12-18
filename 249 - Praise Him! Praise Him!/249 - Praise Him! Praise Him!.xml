@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Praise Him! Praise Him!</title>
+    </titles>
+    <authors>
+      <author type="words">Fanny J. Crosby</author>
+      <author type="music">Chester G. Allen</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="249"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Fanny J. Crosby, 1869 (1820-1915)</comment>
+      <comment>Music: Chester G. Allen (1812-1877)</comment>
+      <comment>Meter: 12.10.12.10.11.10. Ref.</comment>
+      <comment>Time signature: 6/8</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Praise Him! praise Him!<br/><chord name="C"/>Jesus, our blessed Re<chord name="G"/>deemer!<br/>Sing, O <chord name="Em"/>earth—<br/>His <chord name="A7"/>wonderful love pro<chord name="D"/>claim!<br/><chord name="G"/>Hail Him! hail Him!<br/><chord name="C"/>highest archangels in <chord name="G"/>glory;<br/>Strength <chord name="G7/B"/>and <chord name="C"/>hon<chord name="D7/C"/>or <chord name="G/D"/>give to His ho<chord name="D7"/>ly <chord name="G"/>name!<br/><chord name="D"/>Like a shepherd,<br/><chord name="D7"/>Jesus will <chord name="G/D"/>guard His chil<chord name="D"/>dren,<br/><chord name="G"/>In His <chord name="Em"/>arms He <chord name="A7"/>carries them all day <chord name="D"/>long;</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="G"/>Praise Him! praise Him!<br/><chord name="C"/>tell of His excellent <chord name="G"/>greatness;<br/>Praise <chord name="G7/B"/>Him! <chord name="C"/>praise <chord name="D7/C"/>Him <chord name="G/D"/>ever in joy<chord name="D7"/>ful <chord name="G"/>song!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Praise Him! praise Him!<br/><chord name="C"/>Jesus, our blessed Re<chord name="G"/>deemer!<br/>For our <chord name="Em"/>sins He <chord name="A7"/>suffered, and bled and <chord name="D"/>died;<br/><chord name="G"/>He— our Rock, our <chord name="C"/>hope of eternal<br/>sal<chord name="G"/>vation, Hail <chord name="G7/B"/>Him! <chord name="C"/>hail<br/><chord name="D7/C"/>Him! <chord name="G/D"/>Jesus, the cru<chord name="D7"/>ci<chord name="G"/>fied.<br/><chord name="D"/>Sound His praises!<br/><chord name="D7"/>Jesus who <chord name="G/D"/>bore our sor<chord name="D"/>rows,<br/><chord name="G"/>Love un<chord name="Em"/>bounded, <chord name="A7"/>wonderful,<br/>deep and <chord name="D"/>strong;</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Praise Him! praise Him!<br/><chord name="C"/>Jesus, our blessed Re<chord name="G"/>deemer!<br/>Heavenly <chord name="Em"/>portals, <chord name="A7"/>loud with hosannas <chord name="D"/>ring!<br/><chord name="G"/>Jesus, Savior, <chord name="C"/>reigneth forever and <chord name="G"/>ever;<br/>Crown <chord name="G7/B"/>Him! <chord name="C"/>crown <chord name="D7/C"/>Him!<br/><chord name="G/D"/>Prophet, and Priest, <chord name="D7"/>and <chord name="G"/>King!<br/><chord name="D"/>Christ is coming <chord name="D7"/>over the <chord name="G/D"/>world victo<chord name="D"/>rious,<br/><chord name="G"/>Power and <chord name="Em"/>glory <chord name="A7"/>unto the Lord be<chord name="D"/>long;</lines>
+    </verse>
+  </lyrics>
+</song>

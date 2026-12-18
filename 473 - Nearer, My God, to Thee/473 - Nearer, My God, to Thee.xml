@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Nearer, My God, to Thee</title>
+    </titles>
+    <authors>
+      <author type="words">Sarah F. Adams</author>
+      <author type="music">Lowell Mason</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c v4 c v5 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="473"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Sarah F. Adams, 1841 (1805-1848)</comment>
+      <comment>Music: Lowell Mason, 1856 (1792-1872)</comment>
+      <comment>Tune: BETHANY</comment>
+      <comment>Meter: 6.4.6.4.6.6.6.4.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Near<chord name="C7"/>er, <chord name="Dm"/>my <chord name="Bb"/>God, to Thee, <chord name="F"/>Nearer to <chord name="C"/>Thee!<br/><chord name="F"/>E'en <chord name="C7"/>though <chord name="Dm"/>it <chord name="Bb"/>be a cross <chord name="F/C"/>That <chord name="C7"/>raiseth <chord name="F"/>me!<br/>Still all my song shall be,<br/>Near<chord name="Bb"/>er, <chord name="F"/>my</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="C/E"/>God, to Thee,<br/><chord name="F"/>Near<chord name="C7"/>er, <chord name="Dm"/>my <chord name="Bb"/>God, to Thee, <chord name="F/C"/>Near<chord name="C7"/>er to <chord name="F"/>Thee.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Though <chord name="C7"/>like <chord name="Dm"/>a <chord name="Bb"/>wanderer, <chord name="F"/>Daylight all <chord name="C"/>gone,<br/><chord name="F"/>Dark<chord name="C7"/>ness <chord name="Dm"/>be <chord name="Bb"/>over me, <chord name="F/C"/>My <chord name="C7"/>rest a <chord name="F"/>stone;<br/>Yet in my dreams I'd be<br/>Near<chord name="Bb"/>er, <chord name="F"/>my</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>There <chord name="C7"/>let <chord name="Dm"/>the <chord name="Bb"/>way appear,<br/><chord name="F"/>Steps up to <chord name="C"/>heaven;<br/><chord name="F"/>All <chord name="C7"/>that <chord name="Dm"/>Thou <chord name="Bb"/>sendest me, <chord name="F/C"/>In <chord name="C7"/>mercy <chord name="F"/>given;<br/>Angels to beckon me<br/>Near<chord name="Bb"/>er, <chord name="F"/>my</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Then, <chord name="C7"/>with <chord name="Dm"/>my <chord name="Bb"/>waking thoughts<br/><chord name="F"/>Bright with Thy <chord name="C"/>praise,<br/><chord name="F"/>Out <chord name="C7"/>of <chord name="Dm"/>my <chord name="Bb"/>stony griefs <chord name="F/C"/>Beth<chord name="C7"/>el I'll <chord name="F"/>raise;<br/>So by my woes to be<br/>Near<chord name="Bb"/>er, <chord name="F"/>my</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="F"/>Or <chord name="C7"/>if, <chord name="Dm"/>on <chord name="Bb"/>joyful wing <chord name="F"/>Cleaving the <chord name="C"/>sky,<br/><chord name="F"/>Sun, <chord name="C7"/>moon, <chord name="Dm"/>and <chord name="Bb"/>stars forgot,<br/><chord name="F/C"/>Up<chord name="C7"/>ward I <chord name="F"/>fly,<br/>Still all my song shall be,<br/>Near<chord name="Bb"/>er, <chord name="F"/>my</lines>
+    </verse>
+  </lyrics>
+</song>

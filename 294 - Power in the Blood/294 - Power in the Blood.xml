@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Power in the Blood</title>
+    </titles>
+    <authors>
+      <author type="words">Lewis E. Jones</author>
+      <author type="music">Lewis E. Jones</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="294"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Lewis E. Jones, 1899 (1865-1936)</comment>
+      <comment>Music: Lewis E. Jones, 1899</comment>
+      <comment>Meter: 10.9.10.8. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>Would you be free from the <chord name="Eb"/>burden of <chord name="Bb"/>sin?<br/>There's <chord name="F"/>pow'r in the blood,<chord name="F7"/> <chord name="Bb"/>pow'r in the blood;<br/>Would you o'er evil a <chord name="Eb"/>victory <chord name="Bb"/>win?<br/>There's <chord name="F"/>wonderful <chord name="F7"/>pow'r in the <chord name="Bb"/>blood.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="Bb"/>There is pow'r, pow'r, <chord name="Eb"/>wonder-working <chord name="Bb"/>pow'r<br/><chord name="F"/>In the <chord name="F7"/>blood of the <chord name="Bb"/>Lamb;<br/>There is pow'r, pow'r, <chord name="Eb"/>wonder-working <chord name="Bb"/>pow'r<br/><chord name="F7"/>In the precious <chord name="Bb/F"/>blood <chord name="F7"/>of the <chord name="Bb"/>Lamb.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>Would you be free from your <chord name="Eb"/>passion and <chord name="Bb"/>pride?<br/>There's <chord name="F"/>pow'r in the blood,<chord name="F7"/> <chord name="Bb"/>pow'r in the blood;<br/>Come for a cleansing to <chord name="Eb"/>Calvary's <chord name="Bb"/>tide?<br/>There's <chord name="F"/>wonderful <chord name="F7"/>pow'r in the <chord name="Bb"/>blood.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>Would you do service for <chord name="Eb"/>Jesus your <chord name="Bb"/>King?<br/>There's <chord name="F"/>pow'r in the blood,<chord name="F7"/> <chord name="Bb"/>pow'r in the blood;<br/>Would you live daily His <chord name="Eb"/>praises to <chord name="Bb"/>sing?<br/>There's <chord name="F"/>wonderful <chord name="F7"/>pow'r in the <chord name="Bb"/>blood.</lines>
+    </verse>
+  </lyrics>
+</song>

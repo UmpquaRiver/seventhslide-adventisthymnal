@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Lord, I Have Made Thy Word My Choice</title>
+    </titles>
+    <authors>
+      <author type="words">Isaac Watts</author>
+      <author type="music">Samuel S. Wesley</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>C</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="273"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Isaac Watts (1674-1748)</comment>
+      <comment>Music: Samuel S. Wesley (1810-1876)</comment>
+      <comment>Tune: WETHERBY</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>Lord, I <chord name="G"/>have <chord name="Am"/>made<br/><chord name="C/E"/>Thy <chord name="F"/>word my <chord name="C"/>choice,<br/><chord name="G/B"/>My <chord name="Am"/>last<chord name="G/B"/>ing <chord name="Am/C"/>her<chord name="G/D"/><chord name="D"/>i<chord name="G"/>tage;<br/>There shall <chord name="G7/F"/>my <chord name="C/E"/>noblest <chord name="Dsus4"/>pow'rs<chord name="Dm"/> <chord name="A"/>re<chord name="Dm"/>joice,<br/>My <chord name="C/E"/>warm<chord name="Am"/>est <chord name="F"/>thoughts <chord name="G"/>en<chord name="C"/>gage.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>I'll read <chord name="G"/>the <chord name="Am"/>his<chord name="C/E"/>tories <chord name="F"/>of Thy <chord name="C"/>love,<br/><chord name="G/B"/>And <chord name="Am"/>keep <chord name="G/B"/>Thy <chord name="Am/C"/>laws<chord name="G/D"/> <chord name="D"/>in <chord name="G"/>sight;<br/>While through <chord name="G7/F"/>Thy <chord name="C/E"/>promis<chord name="Dsus4"/>es<chord name="Dm"/> <chord name="A"/>I <chord name="Dm"/>rove,<br/>With <chord name="C/E"/>ev<chord name="Am"/>er <chord name="F"/>fresh <chord name="G"/>de<chord name="C"/>light.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>In this <chord name="G"/>broad <chord name="Am"/>land <chord name="C/E"/>of <chord name="F"/>wealth un<chord name="C"/>known,<br/><chord name="G/B"/>Where <chord name="Am"/>springs <chord name="G/B"/>of <chord name="Am/C"/>life<chord name="G/D"/> <chord name="D"/>a<chord name="G"/>rise,<br/>Seeds of <chord name="G7/F"/>im<chord name="C/E"/>mortal <chord name="Dsus4"/>bliss<chord name="Dm"/> <chord name="A"/>are <chord name="Dm"/>sown,<br/>And <chord name="C/E"/>hid<chord name="Am"/>den <chord name="F"/>glo<chord name="G"/>ry <chord name="C"/>lies.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="C"/>The best <chord name="G"/>re<chord name="Am"/>lief <chord name="C/E"/>that <chord name="F"/>mourners <chord name="C"/>have,<br/><chord name="G/B"/>It <chord name="Am"/>makes <chord name="G/B"/>our <chord name="Am/C"/>sor<chord name="G/D"/><chord name="D"/>rows <chord name="G"/>blest;<br/>Our fair<chord name="G7/F"/>est <chord name="C/E"/>hope be<chord name="Dsus4"/>yond<chord name="Dm"/> <chord name="A"/>the <chord name="Dm"/>grave,<br/>And <chord name="C/E"/>our <chord name="Am"/>e<chord name="F"/>ter<chord name="G"/>nal <chord name="C"/>rest.</lines>
+    </verse>
+  </lyrics>
+</song>

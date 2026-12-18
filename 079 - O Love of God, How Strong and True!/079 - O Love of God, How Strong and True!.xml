@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Love of God, How Strong and True!</title>
+    </titles>
+    <authors>
+      <author type="words">Horatius Bonar</author>
+      <author type="music">William H. Gladstone</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>C</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="79"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Horatius Bonar, 1861 (1808-1889)</comment>
+      <comment>Music: William H. Gladstone, 1872 (1840-1891)</comment>
+      <comment>Tune: OMBERSLEY</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>O love of <chord name="F/C"/>God, how <chord name="G7/B"/>strong <chord name="G7"/>and <chord name="C"/>true!<br/>E<chord name="F/A"/>ter<chord name="C"/>nal, <chord name="F"/>and yet <chord name="Dm"/>ev<chord name="Dm/F"/>er <chord name="G"/>new;<br/><chord name="C"/>Un<chord name="F"/>com<chord name="E"/>pre<chord name="Am"/>hend<chord name="G7"/>ed <chord name="C"/>and<chord name="G7/D"/> <chord name="C/E"/>un<chord name="F"/>bought,<br/><chord name="C/E"/>Be<chord name="Em/G"/>yond <chord name="G7"/>all <chord name="Am"/>knowl<chord name="F"/>edge <chord name="C/G"/>and <chord name="G7"/>all <chord name="C"/>thought.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>O love of <chord name="F/C"/>God, how <chord name="G7/B"/>deep <chord name="G7"/>and <chord name="C"/>great,<br/>Far <chord name="F/A"/>deep<chord name="C"/>er <chord name="F"/>than man's <chord name="Dm"/>deep<chord name="Dm/F"/>est <chord name="G"/>hate;<br/><chord name="C"/>Self<chord name="F"/>-fed, <chord name="E"/>self<chord name="Am"/>-kin<chord name="G7"/>dled <chord name="C"/>like<chord name="G7/D"/> <chord name="C/E"/>the <chord name="F"/>light,<br/><chord name="C/E"/>Change<chord name="Em/G"/>less, <chord name="G7"/>e<chord name="Am"/>ter<chord name="F"/>nal, <chord name="C/G"/>in<chord name="G7"/>fi<chord name="C"/>nite.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>We read thee <chord name="F/C"/>best in <chord name="G7/B"/>Him <chord name="G7"/>who <chord name="C"/>came<br/>To <chord name="F/A"/>bear <chord name="C"/>for <chord name="F"/>us the <chord name="Dm"/>cross <chord name="Dm/F"/>of <chord name="G"/>shame;<br/><chord name="C"/>Sent <chord name="F"/>by <chord name="E"/>the <chord name="Am"/>Fa<chord name="G7"/>ther <chord name="C"/>from<chord name="G7/D"/> <chord name="C/E"/>on <chord name="F"/>high,<br/><chord name="C/E"/>Our <chord name="Em/G"/>life <chord name="G7"/>to <chord name="Am"/>live, <chord name="F"/>our <chord name="C/G"/>death <chord name="G7"/>to <chord name="C"/>die.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="C"/>We read thy <chord name="F/C"/>power to <chord name="G7/B"/>bless <chord name="G7"/>and <chord name="C"/>save,<br/>E'en <chord name="F/A"/>in <chord name="C"/>the <chord name="F"/>darkness <chord name="Dm"/>of <chord name="Dm/F"/>the <chord name="G"/>grave;<br/><chord name="C"/>Still <chord name="F"/>more <chord name="E"/>in <chord name="Am"/>res<chord name="G7"/>ur<chord name="C"/>rec<chord name="G7/D"/><chord name="C/E"/>tion <chord name="F"/>light<br/><chord name="C/E"/>We <chord name="Em/G"/>read <chord name="G7"/>the <chord name="Am"/>full<chord name="F"/>ness <chord name="C/G"/>of <chord name="G7"/>thy <chord name="C"/>might.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="C"/>O love of <chord name="F/C"/>God, our <chord name="G7/B"/>shield <chord name="G7"/>and <chord name="C"/>stay<br/>Through <chord name="F/A"/>all <chord name="C"/>the <chord name="F"/>perils <chord name="Dm"/>of <chord name="Dm/F"/>our <chord name="G"/>way!<br/><chord name="C"/>E<chord name="F"/>ter<chord name="E"/>nal <chord name="Am"/>love, <chord name="G7"/>in <chord name="C"/>thee<chord name="G7/D"/> <chord name="C/E"/>we <chord name="F"/>rest,<br/><chord name="C/E"/>For<chord name="Em/G"/>ev<chord name="G7"/>er <chord name="Am"/>safe, <chord name="F"/>for<chord name="C/G"/>ev<chord name="G7"/>er <chord name="C"/>blest.</lines>
+    </verse>
+  </lyrics>
+</song>

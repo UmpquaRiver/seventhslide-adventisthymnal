@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Lo! He Comes</title>
+    </titles>
+    <authors>
+      <author type="words">John Cennick</author>
+      <author type="words">Charles Wesley</author>
+      <author type="words">Martin Madan</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="211"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John Cennick, 1752 (1718-1755); Charles Wesley, 1758 (1707-1788); Alt. by Martin Madan, 1760 (1726-1790)</comment>
+      <comment>Music: J. F. Wade's Cantus Diversi, 1751</comment>
+      <comment>Tune: HOLYWOOD</comment>
+      <comment>Meter: 8.7.8.7.8.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Lo! <chord name="A"/>He <chord name="D"/>comes, with <chord name="A/C#"/>clouds <chord name="D"/>de<chord name="A7/E"/>scend<chord name="D"/>ing,<br/><chord name="G"/>Once <chord name="D/F#"/>for <chord name="Em7"/>fa<chord name="D"/>vored <chord name="Asus4"/>sin<chord name="A"/>ners <chord name="D"/>slain;<br/>Count<chord name="A7/E"/>less <chord name="D/F#"/>angels, <chord name="G"/>Him <chord name="D/F#"/>at<chord name="A7/E"/>tend<chord name="D"/>ing,<br/><chord name="Bm"/>Swell <chord name="F#/A#"/>the <chord name="Bm"/>tri<chord name="A/C#"/>umph <chord name="Esus4"/>of <chord name="E"/>His <chord name="A"/>train:<br/><chord name="D/F#"/>Hal<chord name="A/C#"/>le<chord name="D"/>lujah! <chord name="A7/G"/>Hal<chord name="D/F#"/>le<chord name="Em7"/>lu<chord name="D"/>jah!<br/>Jesus <chord name="G"/>comes, <chord name="D/F#"/>and <chord name="D/A"/>comes <chord name="A"/>to <chord name="D"/>reign.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Ev<chord name="A"/>ery <chord name="D"/>eye shall <chord name="A/C#"/>now <chord name="D"/>be<chord name="A7/E"/>hold <chord name="D"/>Him<br/><chord name="G"/>Robed <chord name="D/F#"/>in <chord name="Em7"/>dread<chord name="D"/>ful <chord name="Asus4"/>maj<chord name="A"/>es<chord name="D"/>ty!<br/>Those <chord name="A7/E"/>who <chord name="D/F#"/>set at <chord name="G"/>nought <chord name="D/F#"/>and <chord name="A7/E"/>sold <chord name="D"/>Him,<br/><chord name="Bm"/>Pierced, <chord name="F#/A#"/>and <chord name="Bm"/>nailed <chord name="A/C#"/>Him <chord name="Esus4"/>to <chord name="E"/>the <chord name="A"/>tree,<br/><chord name="D/F#"/>Deep<chord name="A/C#"/>ly <chord name="D"/>wailing, <chord name="A7/G"/>Deep<chord name="D/F#"/>ly <chord name="Em7"/>wail<chord name="D"/>ing,<br/>Shall the <chord name="G"/>true <chord name="D/F#"/>Mes<chord name="D/A"/>si<chord name="A"/>ah <chord name="D"/>see!</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>When <chord name="A"/>the <chord name="D"/>solemn <chord name="A/C#"/>trump <chord name="D"/>has <chord name="A7/E"/>sound<chord name="D"/>ed,<br/><chord name="G"/>Heaven <chord name="D/F#"/>and <chord name="Em7"/>earth <chord name="D"/>shall <chord name="Asus4"/>flee <chord name="A"/>a<chord name="D"/>way;<br/>All <chord name="A7/E"/>who <chord name="D/F#"/>hate Him, <chord name="G"/>must, <chord name="D/F#"/>con<chord name="A7/E"/>found<chord name="D"/>ed,<br/><chord name="Bm"/>Hear <chord name="F#/A#"/>the <chord name="Bm"/>sum<chord name="A/C#"/>mons <chord name="Esus4"/>of <chord name="E"/>that <chord name="A"/>day—<br/><chord name="D/F#"/>"Come <chord name="A/C#"/>to <chord name="D"/>judgment!<br/><chord name="A7/G"/>Come <chord name="D/F#"/>to <chord name="Em7"/>judg<chord name="D"/>ment!<br/>Come to <chord name="G"/>judg<chord name="D/F#"/>ment!<br/><chord name="D/A"/>Come <chord name="A"/>a<chord name="D"/>way!"</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Yea, <chord name="A"/>a<chord name="D"/>men! let <chord name="A/C#"/>all <chord name="D"/>a<chord name="A7/E"/>dore <chord name="D"/>Thee,<br/><chord name="G"/>High <chord name="D/F#"/>on <chord name="Em7"/>Thy <chord name="D"/>e<chord name="Asus4"/>ter<chord name="A"/>nal <chord name="D"/>throne!<br/>Sav<chord name="A7/E"/>ior, <chord name="D/F#"/>take the <chord name="G"/>power <chord name="D/F#"/>and <chord name="A7/E"/>glo<chord name="D"/>ry,<br/><chord name="Bm"/>Make <chord name="F#/A#"/>Thy <chord name="Bm"/>righ<chord name="A/C#"/>teous <chord name="Esus4"/>sen<chord name="E"/>tence <chord name="A"/>known;<br/><chord name="D/F#"/>O <chord name="A/C#"/>come <chord name="D"/>quickly, <chord name="A7/G"/>O <chord name="D/F#"/>come <chord name="Em7"/>quick<chord name="D"/>ly,<br/>Claim the <chord name="G"/>king<chord name="D/F#"/>dom <chord name="D/A"/>for <chord name="A"/>Thine <chord name="D"/>own!</lines>
+    </verse>
+  </lyrics>
+</song>

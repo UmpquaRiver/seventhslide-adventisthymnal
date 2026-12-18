@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>In the Cross of Christ I Glory</title>
+    </titles>
+    <authors>
+      <author type="words">John Bowring</author>
+      <author type="music">Ithamar Conkey</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="237"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John Bowring, 1825 (1792-1872)</comment>
+      <comment>Music: Ithamar Conkey, 1849 (1815-1867)</comment>
+      <comment>Tune: RATHBUN</comment>
+      <comment>Meter: 8.7.8.7.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>In the cross of <chord name="F7"/>Christ I <chord name="Bb"/>glory,<br/>Tower<chord name="Eb"/>ing <chord name="Bb/F"/>o'er <chord name="F"/>the <chord name="Bb"/>wrecks<chord name="Gm"/> <chord name="C7"/>of <chord name="F"/>time;<br/><chord name="Bb"/>All the light of <chord name="F7"/>sacred <chord name="Bb"/>story<br/>Gath<chord name="Eb"/>ers <chord name="Bb"/>round its <chord name="Bb/F"/>head <chord name="F7"/>sub<chord name="Bb"/>lime.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>When the woes of <chord name="F7"/>life o'er<chord name="Bb"/>take me,<br/>Hopes <chord name="Eb"/>de<chord name="Bb/F"/>ceive, <chord name="F"/>and <chord name="Bb"/>fears<chord name="Gm"/> <chord name="C7"/>an<chord name="F"/>noy,<br/><chord name="Bb"/>Never shall the <chord name="F7"/>cross for<chord name="Bb"/>sake me;<br/>Lo! <chord name="Eb"/>it <chord name="Bb"/>glows with <chord name="Bb/F"/>peace <chord name="F7"/>and <chord name="Bb"/>joy.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>When the sun of <chord name="F7"/>bliss is <chord name="Bb"/>beaming<br/>Light <chord name="Eb"/>and <chord name="Bb/F"/>love <chord name="F"/>up<chord name="Bb"/>on<chord name="Gm"/> <chord name="C7"/>my <chord name="F"/>way,<br/><chord name="Bb"/>From the cross the <chord name="F7"/>radiance <chord name="Bb"/>streaming<br/>Adds <chord name="Eb"/>new <chord name="Bb"/>luster <chord name="Bb/F"/>to <chord name="F7"/>the <chord name="Bb"/>day.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Bb"/>Bane and blessing, <chord name="F7"/>pain and <chord name="Bb"/>pleasure,<br/>By <chord name="Eb"/>the <chord name="Bb/F"/>cross <chord name="F"/>are <chord name="Bb"/>sanc<chord name="Gm"/><chord name="C7"/>ti<chord name="F"/>fied;<br/><chord name="Bb"/>Peace is there that <chord name="F7"/>knows no <chord name="Bb"/>measure,<br/>Joys <chord name="Eb"/>that <chord name="Bb"/>through all <chord name="Bb/F"/>time <chord name="F7"/>a<chord name="Bb"/>bide.</lines>
+    </verse>
+  </lyrics>
+</song>

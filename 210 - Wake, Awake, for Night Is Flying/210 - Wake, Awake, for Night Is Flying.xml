@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Wake, Awake, for Night Is Flying</title>
+    </titles>
+    <authors>
+      <author type="words">Philip Nicolai</author>
+      <author type="translation" lang="en">Catherine Winkworth</author>
+      <author type="music">Philip Nicolai</author>
+      <author type="music">J. S. Bach</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">88</tempo>
+    <key>C</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="210"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Philip Nicolai, 1599 (1556-1608); Tr. Catherine Winkworth, 1858 (1827-1878)</comment>
+      <comment>Music: Melody by Philip Nicolai, 1599; Harm. by J. S. Bach (1685-1750)</comment>
+      <comment>Tune: WACHET AUF</comment>
+      <comment>Meter: Irregular</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>Wake, awake, <chord name="G"/>for <chord name="C/E"/>night <chord name="G/B"/>is <chord name="Am7"/>fly<chord name="D"/><chord name="G"/>ing,<br/>The <chord name="C/E"/>watchmen on the <chord name="G/B"/>heights <chord name="D7/F#"/>are <chord name="G"/>cry<chord name="D"/><chord name="G"/>ing,<br/><chord name="C"/>A<chord name="F/A"/>wake, <chord name="C"/>Je<chord name="F"/>ru<chord name="Am"/>sa<chord name="Dm7"/>lem, <chord name="G7"/>a<chord name="C"/>rise!<br/>Midnight's sol<chord name="G"/>emn <chord name="C/E"/>hour <chord name="G/B"/>is <chord name="Am7"/>toll<chord name="D"/><chord name="G"/>ing,<br/>His <chord name="C/E"/>chariot wheels are <chord name="G/B"/>near<chord name="D7/F#"/>er <chord name="G"/>roll<chord name="D"/><chord name="G"/>ing,<br/><chord name="C"/>He <chord name="F/A"/>comes; <chord name="C"/>pre<chord name="F"/>pare, <chord name="Am"/>ye <chord name="Dm7"/>vir<chord name="G7"/>gins <chord name="C"/>wise.<br/><chord name="G/B"/>Rise <chord name="C"/>up, <chord name="G7/D"/>with <chord name="C/E"/>will<chord name="G"/>ing <chord name="Am"/>feet<br/><chord name="Em"/>Go <chord name="G/B"/>forth, the <chord name="C"/>Bride<chord name="Dm7/F"/>groom<chord name="G"/> <chord name="C"/>meet; <chord name="G"/>Al<chord name="C/E"/>le<chord name="Dm7"/>lu<chord name="G7/D"/><chord name="C"/>ia!<br/>Bear <chord name="D7/F#"/>through <chord name="E7/G#"/>the <chord name="Am"/>night<br/>your <chord name="C/E"/>well-<chord name="G"/>trimmed <chord name="Am"/>light,<br/><chord name="C"/>Speed forth to <chord name="F"/>join <chord name="Am"/>the <chord name="Dm7"/>mar<chord name="G7"/>riage <chord name="C"/>rite.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>Zion hears <chord name="G"/>the <chord name="C/E"/>watch<chord name="G/B"/>men <chord name="Am7"/>sing<chord name="D"/><chord name="G"/>ing,<br/>Her <chord name="C/E"/>heart with deep de<chord name="G/B"/>light <chord name="D7/F#"/>is <chord name="G"/>spring<chord name="D"/><chord name="G"/>ing,<br/><chord name="C"/>She <chord name="F/A"/>wakes, <chord name="C"/>she <chord name="F"/>ris<chord name="Am"/>es <chord name="Dm7"/>from <chord name="G7"/>her <chord name="C"/>gloom;<br/>Forth her Bride<chord name="G"/>groom <chord name="C/E"/>comes, <chord name="G/B"/>all-<chord name="Am7"/>glo<chord name="D"/><chord name="G"/>rious,<br/>In <chord name="C/E"/>grace arrayed, by <chord name="G/B"/>truth <chord name="D7/F#"/>vic<chord name="G"/>to<chord name="D"/><chord name="G"/>rious;<br/><chord name="C"/>Her <chord name="F/A"/>Star <chord name="C"/>is <chord name="F"/>risen, <chord name="Am"/>her <chord name="Dm7"/>Light <chord name="G7"/>is <chord name="C"/>come!<br/><chord name="G/B"/>All <chord name="C"/>hail, <chord name="G7/D"/>in<chord name="C/E"/>car<chord name="G"/>nate <chord name="Am"/>Lord,<br/><chord name="Em"/>Our <chord name="G/B"/>crown, and <chord name="C"/>our <chord name="Dm7/F"/>re<chord name="G"/><chord name="C"/>ward! <chord name="G"/>Al<chord name="C/E"/>le<chord name="Dm7"/>lu<chord name="G7/D"/><chord name="C"/>ia!<br/>We <chord name="D7/F#"/>haste <chord name="E7/G#"/>a<chord name="Am"/>long, in <chord name="C/E"/>pomp <chord name="G"/>of <chord name="Am"/>song,<br/><chord name="C"/>And gladsome <chord name="F"/>join <chord name="Am"/>the <chord name="Dm7"/>mar<chord name="G7"/>riage <chord name="C"/>throng.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>Lamb of God, <chord name="G"/>the <chord name="C/E"/>heavens <chord name="G/B"/>a<chord name="Am7"/>dore<chord name="D"/> <chord name="G"/>Thee,<br/>And <chord name="C/E"/>men and angels <chord name="G/B"/>sing <chord name="D7/F#"/>be<chord name="G"/>fore<chord name="D"/> <chord name="G"/>Thee,<br/><chord name="C"/>With <chord name="F/A"/>harp <chord name="C"/>and <chord name="F"/>cym<chord name="Am"/>bal's <chord name="Dm7"/>clear<chord name="G7"/>est <chord name="C"/>tone.<br/>By the pearl<chord name="G"/>y <chord name="C/E"/>gates <chord name="G/B"/>in <chord name="Am7"/>won<chord name="D"/><chord name="G"/>der<br/>We <chord name="C/E"/>stand, and swell the <chord name="G/B"/>voice <chord name="D7/F#"/>of <chord name="G"/>thun<chord name="D"/><chord name="G"/>der,<br/><chord name="C"/>That <chord name="F/A"/>ech<chord name="C"/>oes <chord name="F"/>round <chord name="Am"/>Thy <chord name="Dm7"/>daz<chord name="G7"/>zling <chord name="C"/>throne.<br/><chord name="G/B"/>No <chord name="C"/>vi<chord name="G7/D"/>sion <chord name="C/E"/>ev<chord name="G"/>er <chord name="Am"/>brought,<br/><chord name="Em"/>No <chord name="G/B"/>ear hath <chord name="C"/>ev<chord name="Dm7/F"/>er<chord name="G"/> <chord name="C"/>caught,<br/><chord name="G"/>Such <chord name="C/E"/>bliss <chord name="Dm7"/>and<chord name="G7/D"/> <chord name="C"/>joy;<br/>We <chord name="D7/F#"/>raise <chord name="E7/G#"/>the <chord name="Am"/>song, we <chord name="C/E"/>swell <chord name="G"/>the <chord name="Am"/>throng,<br/><chord name="C"/>To praise Thee <chord name="F"/>a<chord name="Am"/>ges <chord name="Dm7"/>all <chord name="G7"/>a<chord name="C"/>long.</lines>
+    </verse>
+  </lyrics>
+</song>

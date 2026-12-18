@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Praise God, From Whom All Blessings Flow</title>
+    </titles>
+    <authors>
+      <author type="words">Thomas Ken</author>
+      <author type="music">Louis Bourgeois</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="695"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Thomas Ken, 1695 (1637-1710)</comment>
+      <comment>Music: OLD HUNDREDTH L.M.; Louis Bourgeois, 1551 (c.1510-1561)</comment>
+      <comment>Tune: OLD HUNDREDTH</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Praise God <chord name="D"/>from <chord name="Em"/>whom <chord name="Bm"/>all <chord name="Em"/>bless<chord name="D"/>ings <chord name="G"/>flow;<br/>Praise <chord name="Em"/>Him <chord name="G/B"/>all <chord name="D"/>crea<chord name="Em"/>tures <chord name="C"/>here <chord name="G"/>be<chord name="D"/>low;<br/><chord name="G"/>Praise <chord name="D/F#"/>Him <chord name="G"/>a<chord name="D"/>bove, <chord name="G/B"/>ye <chord name="C"/>heaven<chord name="D7/A"/>ly <chord name="G"/>host;<br/><chord name="Bm"/>Praise <chord name="Em"/>Father, <chord name="Am/C"/>Son, and <chord name="G/B"/>Ho<chord name="Dsus4"/>ly<chord name="D"/> <chord name="G"/>Ghost.</lines>
+    </verse>
+  </lyrics>
+</song>

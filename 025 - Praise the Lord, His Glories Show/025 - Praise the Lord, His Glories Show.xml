@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Praise the Lord, His Glories Show</title>
+    </titles>
+    <authors>
+      <author type="words">Henry Francis Lyte</author>
+      <author type="music">Robert Williams</author>
+      <author type="music">John Roberts</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="25"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Henry Francis Lyte, 1834 (1793-1847)</comment>
+      <comment>Music: Robert Williams, 1817 (c. 1781-1821); Arr. by John Roberts, 1837 (1822-1877)</comment>
+      <comment>Tune: LLANFAIR</comment>
+      <comment>Meter: 7.4.7.4.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Praise the <chord name="Dm"/>Lord,<br/>His <chord name="F/A"/>glo<chord name="Gm/Bb"/>ries <chord name="C"/>show, <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!<br/>Saints with<chord name="Dm"/>in His <chord name="F/A"/>courts <chord name="Gm/Bb"/>be<chord name="C"/>low, <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!<br/><chord name="Dm"/>Angels <chord name="Cm"/>'round <chord name="F7/C"/>His <chord name="Bb"/>throne <chord name="Gm"/>a<chord name="C"/>bove, <chord name="F"/>Al<chord name="G7/D"/>le<chord name="C"/>luia!<chord name="C7/Bb"/><br/><chord name="F/A"/>All that see <chord name="Dm"/>and <chord name="F/A"/>share <chord name="Gm/Bb"/>His <chord name="C"/>love. <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Earth to <chord name="Dm"/>heaven<br/>and <chord name="F/A"/>heaven <chord name="Gm/Bb"/>to <chord name="C"/>earth, <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!<br/>Tell His <chord name="Dm"/>wonders, <chord name="F/A"/>sing <chord name="Gm/Bb"/>His <chord name="C"/>worth, <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!<br/><chord name="Dm"/>Age to <chord name="Cm"/>age <chord name="F7/C"/>and <chord name="Bb"/>shore <chord name="Gm"/>to <chord name="C"/>shore, <chord name="F"/>Al<chord name="G7/D"/>le<chord name="C"/>luia!<chord name="C7/Bb"/><br/><chord name="F/A"/>Praise Him, praise <chord name="Dm"/>Him <chord name="F/A"/>ev<chord name="Gm/Bb"/>er<chord name="C"/>more! <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Praise the <chord name="Dm"/>Lord,<br/>His <chord name="F/A"/>mer<chord name="Gm/Bb"/>cies <chord name="C"/>trace, <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!<br/>Praise His <chord name="Dm"/>provi<chord name="F/A"/>dence <chord name="Gm/Bb"/>and <chord name="C"/>grace, <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!<br/><chord name="Dm"/>All that <chord name="Cm"/>He <chord name="F7/C"/>for <chord name="Bb"/>man <chord name="Gm"/>hath <chord name="C"/>done, <chord name="F"/>Al<chord name="G7/D"/>le<chord name="C"/>luia!<chord name="C7/Bb"/><br/><chord name="F/A"/>All He sends <chord name="Dm"/>us <chord name="F/A"/>through <chord name="Gm/Bb"/>His <chord name="C"/>Son. <chord name="Am"/>Al<chord name="F"/><chord name="Bb/D"/>lelu<chord name="C"/><chord name="F"/>ia!</lines>
+    </verse>
+  </lyrics>
+</song>

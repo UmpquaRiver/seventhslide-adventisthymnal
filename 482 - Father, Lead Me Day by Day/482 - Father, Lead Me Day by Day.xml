@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Father, Lead Me Day by Day</title>
+    </titles>
+    <authors>
+      <author type="words">John P. Hopps</author>
+      <author type="music">George C. Strattner</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="482"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John P. Hopps, 1876 (1834-1912)</comment>
+      <comment>Music: George C. Strattner, 1691 (1650-1704)</comment>
+      <comment>Tune: POSEN</comment>
+      <comment>Meter: 7.7.7.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Father, <chord name="Bm"/>lead <chord name="D/A"/>me <chord name="G"/>day <chord name="A7"/>by <chord name="D"/>day,<br/>Ev<chord name="A7/E"/>er <chord name="D"/>in <chord name="A/C#"/>Thine <chord name="Bm7"/>own <chord name="E7"/>sweet <chord name="A"/>way;<br/><chord name="D/F#"/>Teach me <chord name="G"/>to <chord name="B7"/>be <chord name="Em"/>pure <chord name="D/F#"/>and <chord name="Em/G"/>true;<chord name="A7/G"/><br/><chord name="D/F#"/>Show me <chord name="G"/>what I <chord name="D/A"/>ought <chord name="A"/>to <chord name="D"/>do.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>When in <chord name="Bm"/>dan<chord name="D/A"/>ger, <chord name="G"/>make <chord name="A7"/>me <chord name="D"/>brave;<br/>Make <chord name="A7/E"/>me <chord name="D"/>know <chord name="A/C#"/>that <chord name="Bm7"/>Thou <chord name="E7"/>canst <chord name="A"/>save;<br/><chord name="D/F#"/>Keep me <chord name="G"/>safe <chord name="B7"/>by <chord name="Em"/>Thy <chord name="D/F#"/>dear <chord name="Em/G"/>side;<chord name="A7/G"/><br/><chord name="D/F#"/>Let me <chord name="G"/>in Thy <chord name="D/A"/>love <chord name="A"/>a<chord name="D"/>bide.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>When I'm <chord name="Bm"/>tempt<chord name="D/A"/>ed <chord name="G"/>to <chord name="A7"/>do <chord name="D"/>wrong,<br/>Make <chord name="A7/E"/>me <chord name="D"/>stead<chord name="A/C#"/>fast, <chord name="Bm7"/>wise, <chord name="E7"/>and <chord name="A"/>strong;<br/><chord name="D/F#"/>And when <chord name="G"/>all <chord name="B7"/>a<chord name="Em"/>lone <chord name="D/F#"/>I <chord name="Em/G"/>stand,<chord name="A7/G"/><br/><chord name="D/F#"/>Shield me <chord name="G"/>with Thy <chord name="D/A"/>might<chord name="A"/>y <chord name="D"/>hand.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>May I <chord name="Bm"/>do <chord name="D/A"/>the <chord name="G"/>good <chord name="A7"/>I <chord name="D"/>know,<br/>Be <chord name="A7/E"/>Thy <chord name="D"/>lov<chord name="A/C#"/>ing <chord name="Bm7"/>child <chord name="E7"/>be<chord name="A"/>low,<br/><chord name="D/F#"/>Then at <chord name="G"/>last <chord name="B7"/>go <chord name="Em"/>home <chord name="D/F#"/>to <chord name="Em/G"/>Thee,<chord name="A7/G"/><br/><chord name="D/F#"/>Ever<chord name="G"/>more Thy <chord name="D/A"/>child <chord name="A"/>to <chord name="D"/>be.</lines>
+    </verse>
+  </lyrics>
+</song>

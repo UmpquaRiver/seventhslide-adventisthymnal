@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>The Lord Is in His Holy Temple</title>
+    </titles>
+    <authors>
+      <author type="music">George F. Root</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>Db</key>
+    <verseOrder>v1</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="692"/>
+    </songbooks>
+    <comments>
+      <comment>Music: QUAM DILECTA; George F. Root (1820-1895)</comment>
+      <comment>Tune: QUAM DILECTA</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>The Lord is in His holy temple,<br/>The <chord name="Db7"/>Lord is in His holy temple,<br/>Let <chord name="Ebm"/>all the earth keep <chord name="F"/>silence,<br/><chord name="Gb"/>Let <chord name="Db/F"/>all the <chord name="Bbm"/>earth <chord name="Gb"/>keep <chord name="Ab7"/>silence be<chord name="Absus4"/>fore<chord name="Ab7"/> <chord name="Db"/>Him,<br/>Keep <chord name="Bbm"/>silence, keep <chord name="Db/Ab"/>silence be<chord name="Gb"/>fore<chord name="Ab7"/> <chord name="Db"/>Him.<br/><chord name="Gb/Db"/>A<chord name="Db"/>men.</lines>
+    </verse>
+  </lyrics>
+</song>

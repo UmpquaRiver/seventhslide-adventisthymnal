@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>God Is My Strong Salvation</title>
+    </titles>
+    <authors>
+      <author type="words">James Montgomery</author>
+      <author type="music">J. Steurlein</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="339"/>
+    </songbooks>
+    <comments>
+      <comment>Words: James Montgomery (1771-1854)</comment>
+      <comment>Music: J. Steurlein, 1575 (1547-1613)</comment>
+      <comment>Tune: WIE LIEBLICH IST DER MAIEN</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>God is<chord name="Eb"/> my <chord name="Bb"/>strong sal<chord name="Eb"/>vation,<br/><chord name="Cm"/>What <chord name="F"/>foe <chord name="Eb/G"/>have <chord name="Fsus4"/>I <chord name="F"/>to <chord name="Bb"/>fear?<br/>In dark<chord name="Eb"/>ness <chord name="Bb"/>and temp<chord name="Eb"/>tation,<br/><chord name="Cm"/>My <chord name="F"/>Light, <chord name="Eb/G"/>my <chord name="Fsus4"/>Help, <chord name="F"/>is <chord name="Bb"/>near:<br/>Though hosts<chord name="Cm/Eb"/> en<chord name="Dm"/>camp <chord name="Gm"/>a<chord name="F"/>round me,<br/><chord name="F7/Eb"/>Firm <chord name="Bb/D"/>in the <chord name="Cm"/>fight I <chord name="F"/>stand;<br/><chord name="Bb/D"/>What <chord name="Eb"/>ter<chord name="F"/>ror <chord name="Gm"/>can <chord name="Dm"/>con<chord name="Eb"/>found <chord name="Cm"/>me,<br/><chord name="Eb"/>With <chord name="F"/>God <chord name="Bb/D"/>at <chord name="Eb"/>my <chord name="F"/>right <chord name="Bb"/>hand?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>Place on<chord name="Eb"/> the <chord name="Bb"/>Lord re<chord name="Eb"/>liance;<br/><chord name="Cm"/>My <chord name="F"/>soul <chord name="Eb/G"/>with <chord name="Fsus4"/>cour<chord name="F"/>age <chord name="Bb"/>wait;<br/>His truth<chord name="Eb"/> be <chord name="Bb"/>thine af<chord name="Eb"/>fiance,<br/><chord name="Cm"/>When <chord name="F"/>faint <chord name="Eb/G"/>and <chord name="Fsus4"/>des<chord name="F"/>o<chord name="Bb"/>late.<br/>His might<chord name="Cm/Eb"/> thy <chord name="Dm"/>heart <chord name="Gm"/>shall <chord name="F"/>strengthen,<br/><chord name="F7/Eb"/>His <chord name="Bb/D"/>love thy <chord name="Cm"/>joy in<chord name="F"/>crease;<br/><chord name="Bb/D"/>Mer<chord name="Eb"/>cy<chord name="F"/> thy <chord name="Gm"/>days <chord name="Dm"/>shall <chord name="Eb"/>length<chord name="Cm"/>en;<br/><chord name="Eb"/>The <chord name="F"/>Lord <chord name="Bb/D"/>will <chord name="Eb"/>give <chord name="F"/>thee <chord name="Bb"/>peace.</lines>
+    </verse>
+  </lyrics>
+</song>

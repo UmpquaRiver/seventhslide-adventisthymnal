@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Let Me Walk With Thee</title>
+    </titles>
+    <authors>
+      <author type="words">Mrs. L. D. Avery Stuttle</author>
+      <author type="music">Edwin Barnes</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="554"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Mrs. L. D. Avery Stuttle (1855-1933)</comment>
+      <comment>Music: MORTON 8.8.8.8.8.8.; Edwin Barnes, 1886 (1864-1930)</comment>
+      <comment>Tune: MORTON</comment>
+      <comment>Meter: 8.8.8.8.8.8.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D7"/>O <chord name="G"/>let me walk with <chord name="Am/C"/>Thee, <chord name="D7"/>my <chord name="G"/>God,<br/>As <chord name="Em"/>Enoch <chord name="C"/>walked in days of <chord name="G"/>old;<br/>Place Thou <chord name="G7"/>my <chord name="C/G"/>trembling <chord name="Cm/G"/>hand in <chord name="G"/>Thine,<br/>And <chord name="C"/>sweet com<chord name="G"/>munion <chord name="D"/>with me <chord name="G"/>hold;<br/>E'en <chord name="G7"/>though the <chord name="C/G"/>path I <chord name="Cm/G"/>may not <chord name="G"/>see,<br/><chord name="C"/>Yet, <chord name="G"/>Jesus, <chord name="D"/>let <chord name="D7"/>me <chord name="G/D"/>walk <chord name="D"/>with <chord name="G"/>Thee.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D7"/>I <chord name="G"/>cannot, dare not, <chord name="Am/C"/>walk <chord name="D7"/>a<chord name="G"/>lone;<br/>The <chord name="Em"/>tempest <chord name="C"/>rages in the <chord name="G"/>sky,<br/>A thou<chord name="G7"/>sand <chord name="C/G"/>snares be<chord name="Cm/G"/>set my <chord name="G"/>feet,<br/>A <chord name="C"/>thousand <chord name="G"/>foes are <chord name="D"/>lurking <chord name="G"/>nigh.<br/>Still <chord name="G7"/>Thou the <chord name="C/G"/>raging <chord name="Cm/G"/>of the <chord name="G"/>sea,<br/><chord name="C"/>O <chord name="G"/>Master! <chord name="D"/>let <chord name="D7"/>me <chord name="G/D"/>walk <chord name="D"/>with <chord name="G"/>Thee.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D7"/>If <chord name="G"/>I may rest my <chord name="Am/C"/>hand <chord name="D7"/>in <chord name="G"/>Thine,<br/>I'll <chord name="Em"/>count the <chord name="C"/>joys of earth but <chord name="G"/>loss,<br/>And firm<chord name="G7"/>ly, <chord name="C/G"/>bravely <chord name="Cm/G"/>journey <chord name="G"/>on;<br/>I'll <chord name="C"/>bear the <chord name="G"/>banner <chord name="D"/>of the <chord name="G"/>cross<br/>Till <chord name="G7"/>Zion's <chord name="C/G"/>glorious <chord name="Cm/G"/>gates I <chord name="G"/>see;<br/><chord name="C"/>Yet, <chord name="G"/>Savior, <chord name="D"/>let <chord name="D7"/>me <chord name="G/D"/>walk <chord name="D"/>with <chord name="G"/>Thee.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Love Divine</title>
+    </titles>
+    <authors>
+      <author type="words">Charles Wesley</author>
+      <author type="music">John Zundel</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Ab</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="191"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Charles Wesley, 1747 (1707-1788)</comment>
+      <comment>Music: John Zundel, 1870 (1815-1882)</comment>
+      <comment>Tune: BEECHER</comment>
+      <comment>Meter: 8.7.8.7.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Ab"/>Love divine, all loves <chord name="Eb7"/>excel<chord name="Ab"/>ling,<br/><chord name="Db"/>Joy of heaven, to <chord name="Ab/Eb"/>earth <chord name="Eb7"/>come <chord name="Ab"/>down;<br/>Fix in us Thy hum<chord name="Eb7"/>ble <chord name="Edim7"/>dwell<chord name="Fm"/>ing,<br/><chord name="Db"/>All <chord name="Bbm"/>Thy <chord name="Ab/Eb"/>faithful <chord name="Eb7"/>mercies <chord name="Ab"/>crown!<br/><chord name="Fm"/>Jesus, Thou <chord name="C7"/>art <chord name="Fm/C"/>all <chord name="C7"/>compassion,<br/><chord name="Ab"/>Pure, unbounded <chord name="Eb/Bb"/>love <chord name="Bb7"/>Thou <chord name="Eb"/>art;<chord name="Eb7"/><br/><chord name="Ab"/>Visit us with Thy <chord name="Eb7"/>sal<chord name="Edim7"/>va<chord name="Fm"/>tion,<br/><chord name="Db"/>En<chord name="Bbm"/>ter <chord name="Ab/Eb"/>every <chord name="Eb7"/>trembling <chord name="Ab"/>heart.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Ab"/>Breathe, O breathe Thy lov<chord name="Eb7"/>ing Spir<chord name="Ab"/>it<br/><chord name="Db"/>Into every <chord name="Ab/Eb"/>trou<chord name="Eb7"/>bled <chord name="Ab"/>breast!<br/>Let us all in Thee <chord name="Eb7"/>in<chord name="Edim7"/>her<chord name="Fm"/>it,<br/><chord name="Db"/>Let <chord name="Bbm"/>us <chord name="Ab/Eb"/>find the <chord name="Eb7"/>promised <chord name="Ab"/>rest;<br/><chord name="Fm"/>Take away <chord name="C7"/>our <chord name="Fm/C"/>bent <chord name="C7"/>to sinning;<br/><chord name="Ab"/>Alpha and O<chord name="Eb/Bb"/>me<chord name="Bb7"/>ga <chord name="Eb"/>be;<chord name="Eb7"/><br/><chord name="Ab"/>End of faith, as its <chord name="Eb7"/>be<chord name="Edim7"/>gin<chord name="Fm"/>ning,<br/><chord name="Db"/>Set <chord name="Bbm"/>our <chord name="Ab/Eb"/>hearts at <chord name="Eb7"/>liber<chord name="Ab"/>ty.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Ab"/>Come, Almighty to <chord name="Eb7"/>deliv<chord name="Ab"/>er,<br/><chord name="Db"/>Let us all Thy <chord name="Ab/Eb"/>grace <chord name="Eb7"/>re<chord name="Ab"/>ceive;<br/>Suddenly return, <chord name="Eb7"/>and <chord name="Edim7"/>nev<chord name="Fm"/>er,<br/><chord name="Db"/>Nev<chord name="Bbm"/>er<chord name="Ab/Eb"/>more Thy <chord name="Eb7"/>temples <chord name="Ab"/>leave.<br/><chord name="Fm"/>Thee we would <chord name="C7"/>be <chord name="Fm/C"/>al<chord name="C7"/>ways blessing,<br/><chord name="Ab"/>Serve Thee as Thy <chord name="Eb/Bb"/>hosts <chord name="Bb7"/>a<chord name="Eb"/>bove,<chord name="Eb7"/><br/><chord name="Ab"/>Pray, and praise Thee with<chord name="Eb7"/>out <chord name="Edim7"/>ceas<chord name="Fm"/>ing,<br/><chord name="Db"/>Glo<chord name="Bbm"/>ry <chord name="Ab/Eb"/>in Thy <chord name="Eb7"/>perfect <chord name="Ab"/>love.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Ab"/>Finish, then, Thy new <chord name="Eb7"/>crea<chord name="Ab"/>tion;<br/><chord name="Db"/>Pure and spotless <chord name="Ab/Eb"/>let <chord name="Eb7"/>us <chord name="Ab"/>be;<br/>Let us see Thy great <chord name="Eb7"/>sal<chord name="Edim7"/>va<chord name="Fm"/>tion<br/><chord name="Db"/>Per<chord name="Bbm"/>fect<chord name="Ab/Eb"/>ly re<chord name="Eb7"/>stored in <chord name="Ab"/>Thee:<br/><chord name="Fm"/>Changed from glo<chord name="C7"/>ry <chord name="Fm/C"/>in<chord name="C7"/>to glory,<br/><chord name="Ab"/>Till in heaven we <chord name="Eb/Bb"/>take <chord name="Bb7"/>our <chord name="Eb"/>place,<chord name="Eb7"/><br/><chord name="Ab"/>Till we cast our crowns <chord name="Eb7"/>be<chord name="Edim7"/>fore <chord name="Fm"/>Thee,<br/><chord name="Db"/>Lost <chord name="Bbm"/>in <chord name="Ab/Eb"/>wonder, <chord name="Eb7"/>love, and <chord name="Ab"/>praise.</lines>
+    </verse>
+  </lyrics>
+</song>

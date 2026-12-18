@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>A Shelter in the Time of Storm</title>
+    </titles>
+    <authors>
+      <author type="words">Vernon J. Charlesworth</author>
+      <author type="music">F. E. Belden</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="528"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Vernon J. Charlesworth, 1880 (1839-1915) refrain added</comment>
+      <comment>Music: L.M.Ref.; F. E. Belden, 1899 (1858-1945)</comment>
+      <comment>Meter: L.M. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>The Lord's our <chord name="Bb/F"/>Rock, <chord name="F"/>in <chord name="Gm/Bb"/>Him we hide,<br/><chord name="G7/B"/>A <chord name="C"/>shelter in the <chord name="C7"/>time of <chord name="F"/>storm;<br/>Secure what<chord name="Bb/F"/>ev<chord name="F"/>er <chord name="Gm/Bb"/>may betide,<br/><chord name="G7/B"/>A <chord name="C"/>shelter <chord name="F/C"/>in the time <chord name="C7"/>of <chord name="F"/>storm.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="F"/>Mighty <chord name="Bb"/>Rock in a <chord name="F"/>weary land,<br/>Cooling shade on the <chord name="C"/>burning <chord name="F"/>sand,<br/>Faithful <chord name="Bb"/>guide for the <chord name="F"/>pilgrim band—<br/>A shelter in the <chord name="C7"/>time of <chord name="F"/>storm.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>A shade by <chord name="Bb/F"/>day, <chord name="F"/>de<chord name="Gm/Bb"/>fense by night,<br/><chord name="G7/B"/>A <chord name="C"/>shelter in the <chord name="C7"/>time of <chord name="F"/>storm;<br/>No fears a<chord name="Bb/F"/>larm, <chord name="F"/>no <chord name="Gm/Bb"/>foes affright,<br/><chord name="G7/B"/>A <chord name="C"/>shelter <chord name="F/C"/>in the time <chord name="C7"/>of <chord name="F"/>storm.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>The raging <chord name="Bb/F"/>floods <chord name="F"/>may <chord name="Gm/Bb"/>round us beat,<br/><chord name="G7/B"/>A <chord name="C"/>shelter in the <chord name="C7"/>time of <chord name="F"/>storm;<br/>We find in <chord name="Bb/F"/>God <chord name="F"/>a <chord name="Gm/Bb"/>safe retreat,<br/><chord name="G7/B"/>A <chord name="C"/>shelter <chord name="F/C"/>in the time <chord name="C7"/>of <chord name="F"/>storm.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>O Rock di<chord name="Bb/F"/>vine, <chord name="F"/>O <chord name="Gm/Bb"/>Refuge dear,<br/><chord name="G7/B"/>A <chord name="C"/>shelter in the <chord name="C7"/>time of <chord name="F"/>storm;<br/>Be Thou our <chord name="Bb/F"/>help<chord name="F"/>er, <chord name="Gm/Bb"/>ever near,<br/><chord name="G7/B"/>A <chord name="C"/>shelter <chord name="F/C"/>in the time <chord name="C7"/>of <chord name="F"/>storm.</lines>
+    </verse>
+  </lyrics>
+</song>

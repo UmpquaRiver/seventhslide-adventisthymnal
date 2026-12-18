@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jesus Invites His Saints</title>
+    </titles>
+    <authors>
+      <author type="words">Isaac Watts</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="409"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Isaac Watts, 1719 (1674-1748)</comment>
+      <comment>Music: Mason and Webb's Cantica Laudis, Boston, 1850</comment>
+      <comment>Tune: SCHUMANN</comment>
+      <comment>Meter: S.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Jesus in<chord name="C"/>vites <chord name="D7/A"/>His <chord name="G"/>saints<br/><chord name="G7/F"/>To <chord name="C/E"/>meet <chord name="G/D"/>a<chord name="Am/C"/>round <chord name="C#dim7"/>His <chord name="G/D"/>board,<chord name="D"/><br/><chord name="D7"/>And <chord name="G"/>sup in <chord name="C"/>mem<chord name="D7/A"/>ory <chord name="Em"/>of <chord name="D"/>the <chord name="G"/>death<br/><chord name="G7/B"/>And <chord name="Am/C"/>sufferings <chord name="G/D"/>of <chord name="D7"/>their <chord name="G"/>Lord.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>We take the <chord name="C"/>bread <chord name="D7/A"/>and <chord name="G"/>wine<br/><chord name="G7/F"/>As <chord name="C/E"/>em<chord name="G/D"/>blems <chord name="Am/C"/>of <chord name="C#dim7"/>Thy <chord name="G/D"/>death;<chord name="D"/><br/><chord name="D7"/>Lord, <chord name="G"/>raise our <chord name="C"/>souls <chord name="D7/A"/>a<chord name="Em"/>bove <chord name="D"/>the <chord name="G"/>sign,<br/><chord name="G7/B"/>To <chord name="Am/C"/>feast on <chord name="G/D"/>Thee <chord name="D7"/>by <chord name="G"/>faith.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Faith eats the <chord name="C"/>bread <chord name="D7/A"/>of <chord name="G"/>life,<br/><chord name="G7/F"/>And <chord name="C/E"/>drinks <chord name="G/D"/>the <chord name="Am/C"/>liv<chord name="C#dim7"/>ing <chord name="G/D"/>wine;<chord name="D"/><br/><chord name="D7"/>It <chord name="G"/>looks be<chord name="C"/>yond <chord name="D7/A"/>this <chord name="Em"/>scene <chord name="D"/>of <chord name="G"/>strife—<br/><chord name="G7/B"/>U<chord name="Am/C"/>nites us <chord name="G/D"/>to <chord name="D7"/>the <chord name="G"/>Vine.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>Soon shall the <chord name="C"/>night <chord name="D7/A"/>be <chord name="G"/>gone,<br/><chord name="G7/F"/>Our <chord name="C/E"/>Lord <chord name="G/D"/>will <chord name="Am/C"/>come <chord name="C#dim7"/>a<chord name="G/D"/>gain;<chord name="D"/><br/><chord name="D7"/>The <chord name="G"/>marriage <chord name="C"/>sup<chord name="D7/A"/>per <chord name="Em"/>of <chord name="D"/>the <chord name="G"/>Lamb<br/><chord name="G7/B"/>Will <chord name="Am/C"/>usher <chord name="G/D"/>in <chord name="D7"/>His <chord name="G"/>reign.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Make Me a Captive, Lord</title>
+    </titles>
+    <authors>
+      <author type="words">George Matheson</author>
+      <author type="music">George W. Martin</author>
+      <author type="music">Arthur S. Sullivan</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Db</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="568"/>
+    </songbooks>
+    <comments>
+      <comment>Words: George Matheson, 1890 (1842-1906)</comment>
+      <comment>Music: LEOMINSTER S.M.D.; George W. Martin, 1862 (1828-1881); Arr. by Arthur S. Sullivan, 1874 (1842-1900)</comment>
+      <comment>Tune: LEOMINSTER</comment>
+      <comment>Meter: S.M.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>Make me a captive, <chord name="Gb"/>Lord,<br/>And then I <chord name="Eb7/G"/>shall be <chord name="Ab"/>free;<br/>Force <chord name="Db"/>me to <chord name="Ab/C"/>render <chord name="Bbm"/>up <chord name="Db7/Ab"/>my <chord name="Gb"/>sword,<br/><chord name="Eb7/G"/>And <chord name="Db/Ab"/>I shall con<chord name="Ab7"/>queror <chord name="Db"/>be.<br/>I <chord name="Gb"/>sink in life's a<chord name="Db"/>larms<br/>When <chord name="Bbm"/>by myself I <chord name="Fm"/>stand;<br/><chord name="Ab7/Eb"/>Im<chord name="Db"/>prison <chord name="F7"/>me with<chord name="Adim7/Gb"/>in <chord name="Gb"/>Thine <chord name="Bb7"/>arms,<br/><chord name="Ebm"/>And <chord name="Db/Ab"/>strong shall be <chord name="Ab7"/>my <chord name="Db"/>hand.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>My heart is weak and <chord name="Gb"/>poor<br/>Till it a <chord name="Eb7/G"/>master <chord name="Ab"/>find;<br/>It <chord name="Db"/>has no <chord name="Ab/C"/>spring of <chord name="Bbm"/>ac<chord name="Db7/Ab"/>tion <chord name="Gb"/>sure—<br/><chord name="Eb7/G"/>It <chord name="Db/Ab"/>varies with <chord name="Ab7"/>the <chord name="Db"/>wind.<br/>It <chord name="Gb"/>cannot freely <chord name="Db"/>move<br/>Till <chord name="Bbm"/>Thou hast wrought its <chord name="Fm"/>chain;<br/><chord name="Ab7/Eb"/>En<chord name="Db"/>slave it <chord name="F7"/>with Thy <chord name="Adim7/Gb"/>match<chord name="Gb"/>less <chord name="Bb7"/>love,<br/><chord name="Ebm"/>And <chord name="Db/Ab"/>deathless it <chord name="Ab7"/>shall <chord name="Db"/>reign.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>My will is not my <chord name="Gb"/>own<br/>Till Thou hast <chord name="Eb7/G"/>made it <chord name="Ab"/>Thine;<br/>If <chord name="Db"/>it would <chord name="Ab/C"/>reach a <chord name="Bbm"/>mon<chord name="Db7/Ab"/>arch's <chord name="Gb"/>throne<br/><chord name="Eb7/G"/>It <chord name="Db/Ab"/>must its crown <chord name="Ab7"/>re<chord name="Db"/>sign;<br/>It <chord name="Gb"/>only stands un<chord name="Db"/>bent,<br/>A<chord name="Bbm"/>mid the clashing <chord name="Fm"/>strife,<br/><chord name="Ab7/Eb"/>When <chord name="Db"/>on Thy <chord name="F7"/>bosom <chord name="Adim7/Gb"/>it <chord name="Gb"/>has <chord name="Bb7"/>leant<br/><chord name="Ebm"/>And <chord name="Db/Ab"/>found in Thee <chord name="Ab7"/>its <chord name="Db"/>life.</lines>
+    </verse>
+  </lyrics>
+</song>

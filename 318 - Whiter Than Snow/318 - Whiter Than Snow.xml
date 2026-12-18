@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Whiter Than Snow</title>
+    </titles>
+    <authors>
+      <author type="words">James Nicholson</author>
+      <author type="music">William G. Fischer</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="318"/>
+    </songbooks>
+    <comments>
+      <comment>Words: James Nicholson, 1872 (1828-1876)</comment>
+      <comment>Music: William G. Fischer (1835-1912)</comment>
+      <comment>Meter: 11.11.11.11. Ref.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Lord Jesus, <chord name="D"/>I <chord name="G"/>long to be <chord name="D7"/>perfectly <chord name="G"/>whole;<br/>I want Thee <chord name="D"/>for<chord name="G"/>ever to <chord name="D7"/>live in my <chord name="G"/>soul;<br/>Break down every <chord name="C"/>idol, cast out every <chord name="G"/>foe;</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="G"/>Now wash me, and <chord name="G/D"/>I shall be<br/><chord name="D"/>whiter <chord name="D7"/>than <chord name="G"/>snow.<br/><chord name="D7"/>Whiter than snow,<br/><chord name="Em"/>yes, whiter <chord name="C"/>than <chord name="G"/>snow;<br/>Now <chord name="C"/>wash me, and <chord name="G/D"/>I shall be<br/><chord name="D"/>whiter <chord name="D7"/>than <chord name="G"/>snow.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Lord Jesus, <chord name="D"/>look <chord name="G"/>down<br/>from Thy <chord name="D7"/>throne in the <chord name="G"/>skies,<br/>And help me <chord name="D"/>to <chord name="G"/>make a com<chord name="D7"/>plete sacri<chord name="G"/>fice;<br/>I give up my<chord name="C"/>self, and whatever I <chord name="G"/>know;</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Lord Jesus, <chord name="D"/>for <chord name="G"/>this I most <chord name="D7"/>humbly en<chord name="G"/>treat;<br/>I wait, bless<chord name="D"/>ed <chord name="G"/>Lord,<br/>at Thy <chord name="D7"/>crucified <chord name="G"/>feet,<br/>By faith, for my <chord name="C"/>cleansing;<br/>I see Thy blood <chord name="G"/>flow;</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>Lord Jesus, <chord name="D"/>Thou <chord name="G"/>seest I <chord name="D7"/>patiently <chord name="G"/>wait;<br/>Come now, and <chord name="D"/>with<chord name="G"/>in me<br/>a <chord name="D7"/>new heart cre<chord name="G"/>ate;<br/>To those who have <chord name="C"/>sought Thee,<br/>Thou never said'st <chord name="G"/>No;</lines>
+    </verse>
+  </lyrics>
+</song>

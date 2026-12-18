@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Stand Up! Stand Up for Jesus!</title>
+    </titles>
+    <authors>
+      <author type="words">George Duffield</author>
+      <author type="music">George J. Webb</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">104</tempo>
+    <key>Ab</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="618"/>
+    </songbooks>
+    <comments>
+      <comment>Words: George Duffield, 1858 (1818-1888)</comment>
+      <comment>Music: WEBB 7.6.7.6.D.; George J. Webb, 1837 (1803-1887)</comment>
+      <comment>Tune: WEBB</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Ab"/>Stand up! stand up for <chord name="Db"/>Jesus!<br/>Ye <chord name="Ab/C"/>soldiers of the <chord name="Eb"/>cross;<br/>Lift <chord name="Ab"/>high His royal <chord name="Db"/>banner,<br/>It <chord name="Ab/C"/>must not <chord name="Ab/Eb"/>suf<chord name="Eb7"/>fer <chord name="Ab"/>loss;<br/><chord name="Eb"/>From victory unto <chord name="Ab"/>victory,<br/>His <chord name="Db/F"/>army shall <chord name="Bbm"/>He <chord name="Ab/Eb"/>lead,<chord name="Eb"/><br/>Till <chord name="Ab"/>every foe is <chord name="Db"/>vanquished,<br/>And <chord name="Ab/C"/>Christ is <chord name="Ab/Eb"/>Lord <chord name="Eb7"/>in<chord name="Ab"/>deed.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Ab"/>Stand up! stand up for <chord name="Db"/>Jesus!<br/>The <chord name="Ab/C"/>trumpet call o<chord name="Eb"/>bey;<br/>Forth <chord name="Ab"/>to the mighty <chord name="Db"/>conflict,<br/>In <chord name="Ab/C"/>this His <chord name="Ab/Eb"/>glo<chord name="Eb7"/>rious <chord name="Ab"/>day.<br/><chord name="Eb"/>Ye that are His now <chord name="Ab"/>serve Him<br/>A<chord name="Db/F"/>gainst unnum<chord name="Bbm"/>bered <chord name="Ab/Eb"/>foes;<chord name="Eb"/><br/>Let <chord name="Ab"/>courage rise with <chord name="Db"/>danger,<br/>And <chord name="Ab/C"/>strength to <chord name="Ab/Eb"/>strength <chord name="Eb7"/>op<chord name="Ab"/>pose.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Ab"/>Stand up! stand up for <chord name="Db"/>Jesus!<br/>Stand <chord name="Ab/C"/>in His strength a<chord name="Eb"/>lone;<br/>The <chord name="Ab"/>arm of flesh will <chord name="Db"/>fail you;<br/>Ye <chord name="Ab/C"/>dare not <chord name="Ab/Eb"/>trust <chord name="Eb7"/>your <chord name="Ab"/>own.<br/><chord name="Eb"/>Put on the gospel <chord name="Ab"/>armor,<br/>And, <chord name="Db/F"/>watching un<chord name="Bbm"/>to <chord name="Ab/Eb"/>prayer,<chord name="Eb"/><br/>Where <chord name="Ab"/>duty calls, or <chord name="Db"/>danger,<br/>Be <chord name="Ab/C"/>never <chord name="Ab/Eb"/>want<chord name="Eb7"/>ing <chord name="Ab"/>there.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Ab"/>Stand up! stand up for <chord name="Db"/>Jesus!<br/>The <chord name="Ab/C"/>strife will not be <chord name="Eb"/>long;<br/>This <chord name="Ab"/>day the noise of <chord name="Db"/>battle,<br/>The <chord name="Ab/C"/>next the <chord name="Ab/Eb"/>vic<chord name="Eb7"/>tor's <chord name="Ab"/>song.<br/><chord name="Eb"/>To him that over<chord name="Ab"/>cometh,<br/>A <chord name="Db/F"/>crown of life <chord name="Bbm"/>shall <chord name="Ab/Eb"/>be;<chord name="Eb"/><br/>He <chord name="Ab"/>with the King of <chord name="Db"/>glory<br/>Shall <chord name="Ab/C"/>reign e<chord name="Ab/Eb"/>ter<chord name="Eb7"/>nal<chord name="Ab"/>ly.</lines>
+    </verse>
+  </lyrics>
+</song>

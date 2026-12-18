@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Near the Cross</title>
+    </titles>
+    <authors>
+      <author type="words">Fanny J. Crosby</author>
+      <author type="music">William H. Doane</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="312"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Fanny J. Crosby, 1869 (1820-1915)</comment>
+      <comment>Music: William H. Doane, 1869 (1832-1915)</comment>
+      <comment>Meter: 7.6.7.6. Ref.</comment>
+      <comment>Time signature: 6/8</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Jesus, keep <chord name="C7"/>me <chord name="Dm"/>near the <chord name="Bb"/>cross;<br/><chord name="F"/>There a precious <chord name="F/C"/>foun<chord name="C"/>tain<br/><chord name="F"/>Free to all, <chord name="C7"/>a <chord name="Dm"/>healing <chord name="Bb"/>stream,<br/><chord name="F/C"/>Flows from Calvary's <chord name="C7"/>moun<chord name="F"/>tain.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="F"/>In the cross, <chord name="Bb"/>in the cross,<br/><chord name="F"/>Be my glory <chord name="F/C"/>ev<chord name="C"/>er,<br/><chord name="F"/>Till my rap<chord name="A7"/>tured <chord name="Bb"/>soul shall find<br/><chord name="F/C"/>Rest beyond the <chord name="C7"/>riv<chord name="F"/>er.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Near the cross, <chord name="C7"/>a <chord name="Dm"/>trembling <chord name="Bb"/>soul,<br/><chord name="F"/>Love and mercy <chord name="F/C"/>found <chord name="C"/>me;<br/><chord name="F"/>There the bright <chord name="C7"/>and <chord name="Dm"/>Morning <chord name="Bb"/>Star<br/><chord name="F/C"/>Sheds its beams a<chord name="C7"/>round <chord name="F"/>me.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Near the cross! <chord name="C7"/>O <chord name="Dm"/>Lamb of <chord name="Bb"/>God,<br/><chord name="F"/>Bring its scenes be<chord name="F/C"/>fore <chord name="C"/>me;<br/><chord name="F"/>Help me walk <chord name="C7"/>from <chord name="Dm"/>day to <chord name="Bb"/>day,<br/><chord name="F/C"/>With its shadows <chord name="C7"/>o'er <chord name="F"/>me.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Near the cross <chord name="C7"/>I'll <chord name="Dm"/>watch and <chord name="Bb"/>wait,<br/><chord name="F"/>Hoping, trusting <chord name="F/C"/>ev<chord name="C"/>er,<br/><chord name="F"/>Till I reach <chord name="C7"/>the <chord name="Dm"/>golden <chord name="Bb"/>strand,<br/><chord name="F/C"/>Just beyond the <chord name="C7"/>riv<chord name="F"/>er.</lines>
+    </verse>
+  </lyrics>
+</song>

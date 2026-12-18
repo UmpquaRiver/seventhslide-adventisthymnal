@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Master, Let Me Walk With Thee</title>
+    </titles>
+    <authors>
+      <author type="words">Washington Gladden</author>
+      <author type="music">H. Percy Smith</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Db</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="574"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Washington Gladden, 1879 (1836-1918)</comment>
+      <comment>Music: MARYTON L.M.; H. Percy Smith, 1874 (1825-1898)</comment>
+      <comment>Tune: MARYTON</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>O Master, <chord name="Gb/Db"/>let <chord name="Db"/>me <chord name="Ebm/Gb"/>walk <chord name="Eb/G"/>with <chord name="Ab"/>Thee<br/>In <chord name="Bbm7"/>low<chord name="Ab7/C"/>ly <chord name="Db"/>paths <chord name="Bbm7"/>of <chord name="Eb7"/>service <chord name="Ab"/>free;<br/><chord name="Ab7/Gb"/>Tell me Thy <chord name="Db/F"/>secret; <chord name="Gb"/>help <chord name="Db/F"/>me <chord name="Ebm7"/>bear<chord name="Ab7/Eb"/><br/><chord name="Db"/>The <chord name="Ab7"/>strain <chord name="Bbm"/>of <chord name="Ab7/C"/>toil, <chord name="Db"/>the <chord name="Ebm/Gb"/>fret <chord name="Ab"/>of <chord name="Db"/>care.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>Help me the <chord name="Gb/Db"/>slow <chord name="Db"/>of <chord name="Ebm/Gb"/>heart <chord name="Eb/G"/>to <chord name="Ab"/>move<br/>By <chord name="Bbm7"/>some <chord name="Ab7/C"/>clear, <chord name="Db"/>win<chord name="Bbm7"/>ning <chord name="Eb7"/>word of <chord name="Ab"/>love;<br/><chord name="Ab7/Gb"/>Teach me the <chord name="Db/F"/>wayward <chord name="Gb"/>feet <chord name="Db/F"/>to <chord name="Ebm7"/>stay,<chord name="Ab7/Eb"/><br/><chord name="Db"/>And <chord name="Ab7"/>guide <chord name="Bbm"/>them <chord name="Ab7/C"/>in <chord name="Db"/>the <chord name="Ebm/Gb"/>home<chord name="Ab"/>ward <chord name="Db"/>way.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>Teach me Thy <chord name="Gb/Db"/>pa<chord name="Db"/>tience; <chord name="Ebm/Gb"/>still <chord name="Eb/G"/>with <chord name="Ab"/>Thee<br/>In <chord name="Bbm7"/>clos<chord name="Ab7/C"/>er, <chord name="Db"/>dear<chord name="Bbm7"/>er <chord name="Eb7"/>compa<chord name="Ab"/>ny,<br/><chord name="Ab7/Gb"/>In work that <chord name="Db/F"/>keeps faith <chord name="Gb"/>sweet <chord name="Db/F"/>and <chord name="Ebm7"/>strong,<chord name="Ab7/Eb"/><br/><chord name="Db"/>In <chord name="Ab7"/>trust <chord name="Bbm"/>that <chord name="Ab7/C"/>tri<chord name="Db"/>umphs <chord name="Ebm/Gb"/>o<chord name="Ab"/>ver <chord name="Db"/>wrong;</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>In hope that <chord name="Gb/Db"/>sends <chord name="Db"/>a <chord name="Ebm/Gb"/>shin<chord name="Eb/G"/>ing <chord name="Ab"/>ray<br/>Far <chord name="Bbm7"/>down <chord name="Ab7/C"/>the <chord name="Db"/>fu<chord name="Bbm7"/>ture's <chord name="Eb7"/>broadening <chord name="Ab"/>way;<br/><chord name="Ab7/Gb"/>In peace that <chord name="Db/F"/>only <chord name="Gb"/>Thou <chord name="Db/F"/>canst <chord name="Ebm7"/>give,<chord name="Ab7/Eb"/><br/><chord name="Db"/>With <chord name="Ab7"/>Thee, <chord name="Bbm"/>O <chord name="Ab7/C"/>Mas<chord name="Db"/>ter, <chord name="Ebm/Gb"/>let <chord name="Ab"/>me <chord name="Db"/>live.</lines>
+    </verse>
+  </lyrics>
+</song>

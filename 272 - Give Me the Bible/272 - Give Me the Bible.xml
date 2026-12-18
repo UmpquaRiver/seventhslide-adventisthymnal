@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Give Me the Bible</title>
+    </titles>
+    <authors>
+      <author type="words">Priscilla J. Owens</author>
+      <author type="music">E. S. Lorenz</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="272"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Priscilla J. Owens (1822-1899)</comment>
+      <comment>Music: E. S. Lorenz (1854-1942)</comment>
+      <comment>Meter: 11.10.11.10. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Give me the Bible, <chord name="D7"/>star of gladness <chord name="G"/>gleaming,<br/><chord name="C"/>To cheer the wanderer <chord name="G"/>lone and tempest <chord name="D"/>tossed,<br/><chord name="G"/>No storm can hide that <chord name="D7"/>peaceful radiance <chord name="G"/>beaming,<br/><chord name="C"/>Since Jesus came to <chord name="G/D"/>seek and <chord name="D7"/>save the <chord name="G"/>lost.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="G"/>Give me the Bible— <chord name="C/G"/>holy <chord name="G"/>message <chord name="C"/>shining,<br/><chord name="G"/>Thy light shall guide me in the <chord name="D/F#"/>nar<chord name="A7/E"/>row <chord name="D"/>way.<br/><chord name="G"/>Precept and promise, <chord name="D7"/>law and love com<chord name="G"/>bining,<br/><chord name="C"/>'Till night shall vanish <chord name="G/D"/>in e<chord name="D7"/>ternal <chord name="G"/>day.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Give me the Bible <chord name="D7"/>when my heart is <chord name="G"/>broken,<br/><chord name="C"/>When sin and grief have <chord name="G"/>filled my soul with <chord name="D"/>fear;<br/><chord name="G"/>Give me the precious <chord name="D7"/>words by Jesus <chord name="G"/>spoken,<br/><chord name="C"/>Hold up faith's lamp to <chord name="G/D"/>show my <chord name="D7"/>Savior <chord name="G"/>near.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Give me the Bible, <chord name="D7"/>all my steps en<chord name="G"/>lighten,<br/><chord name="C"/>Teach me the danger <chord name="G"/>of these realms be<chord name="D"/>low;<br/><chord name="G"/>That lamp of safety, <chord name="D7"/>o'er the gloom shall <chord name="G"/>brighten,<br/><chord name="C"/>That light alone the <chord name="G/D"/>path of <chord name="D7"/>peace can <chord name="G"/>show.</lines>
+    </verse>
+  </lyrics>
+</song>

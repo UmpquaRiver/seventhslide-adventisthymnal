@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>In Christ There Is No East nor West</title>
+    </titles>
+    <authors>
+      <author type="words">John Oxenham</author>
+      <author type="music">Alexander R. Reinagle</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="587"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John Oxenham, 1908 (1852-1941)</comment>
+      <comment>Music: ST. PETER C.M.; Alexander R. Reinagle, 1836 (1799-1877)</comment>
+      <comment>Tune: ST. PETER</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>In Christ there <chord name="Ab"/>is <chord name="Eb/G"/>no <chord name="Bb/D"/>east <chord name="Bb7"/>nor <chord name="Eb"/>west,<br/>In <chord name="Fm/Ab"/>Him <chord name="Eb/G"/>no <chord name="Bb7/F"/>south <chord name="Eb"/>or <chord name="Bb"/>north;<br/><chord name="Eb"/>But <chord name="Ab/C"/>one <chord name="Eb/Bb"/>great <chord name="Ab"/>fel<chord name="Eb/G"/>low<chord name="Fsus4"/>ship <chord name="Bb7"/>of <chord name="Cm"/>love<br/>Through<chord name="Eb/G"/>out <chord name="Fm/Ab"/>the <chord name="Eb/Bb"/>whole <chord name="Bb"/>wide <chord name="Eb"/>earth.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb"/>In Him shall <chord name="Ab"/>true <chord name="Eb/G"/>hearts <chord name="Bb/D"/>ev<chord name="Bb7"/>ery<chord name="Eb"/>where<br/>Their <chord name="Fm/Ab"/>high <chord name="Eb/G"/>com<chord name="Bb7/F"/>mu<chord name="Eb"/>nion <chord name="Bb"/>find;<br/><chord name="Eb"/>His <chord name="Ab/C"/>ser<chord name="Eb/Bb"/>vice <chord name="Ab"/>is <chord name="Eb/G"/>the <chord name="Fsus4"/>gold<chord name="Bb7"/>en <chord name="Cm"/>cord<br/>Close <chord name="Eb/G"/>bind<chord name="Fm/Ab"/>ing <chord name="Eb/Bb"/>all <chord name="Bb"/>man<chord name="Eb"/>kind.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb"/>Join hands, then, <chord name="Ab"/>broth<chord name="Eb/G"/>ers <chord name="Bb/D"/>of <chord name="Bb7"/>the <chord name="Eb"/>faith,<br/>What<chord name="Fm/Ab"/>e'er <chord name="Eb/G"/>your <chord name="Bb7/F"/>race <chord name="Eb"/>may <chord name="Bb"/>be.<br/><chord name="Eb"/>Who <chord name="Ab/C"/>serves <chord name="Eb/Bb"/>my <chord name="Ab"/>Fa<chord name="Eb/G"/>ther <chord name="Fsus4"/>as <chord name="Bb7"/>a <chord name="Cm"/>son<br/>Is <chord name="Eb/G"/>sure<chord name="Fm/Ab"/>ly <chord name="Eb/Bb"/>kin <chord name="Bb"/>to <chord name="Eb"/>me.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Eb"/>In Christ now <chord name="Ab"/>meet <chord name="Eb/G"/>both <chord name="Bb/D"/>east <chord name="Bb7"/>and <chord name="Eb"/>west,<br/>In <chord name="Fm/Ab"/>Him <chord name="Eb/G"/>meet <chord name="Bb7/F"/>south <chord name="Eb"/>and <chord name="Bb"/>north;<br/><chord name="Eb"/>All <chord name="Ab/C"/>Christ<chord name="Eb/Bb"/>ly <chord name="Ab"/>souls <chord name="Eb/G"/>are <chord name="Fsus4"/>one <chord name="Bb7"/>in <chord name="Cm"/>Him<br/>Through<chord name="Eb/G"/>out <chord name="Fm/Ab"/>the <chord name="Eb/Bb"/>whole <chord name="Bb"/>wide <chord name="Eb"/>earth.</lines>
+    </verse>
+  </lyrics>
+</song>

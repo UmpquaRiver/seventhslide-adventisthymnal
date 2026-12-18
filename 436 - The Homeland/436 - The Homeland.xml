@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>The Homeland</title>
+    </titles>
+    <authors>
+      <author type="words">Hugh R. Haweis</author>
+      <author type="music">George C. Stebbins</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">88</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="436"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Hugh R. Haweis, 1855 (1838-1901)</comment>
+      <comment>Music: George C. Stebbins, 1903 (1846-1945)</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>The homeland! <chord name="Ab/Eb"/>O the <chord name="Ab"/>home<chord name="Fm/Ab"/>land!<br/>The <chord name="Eb/Bb"/>land <chord name="Bb7"/>of the free<chord name="Eb"/>born!<br/>There's no night <chord name="Ab/Eb"/>in the <chord name="F7/C"/>homeland,<br/><chord name="Bb"/>But <chord name="Bb/F"/>aye <chord name="F7"/>the fadeless <chord name="Bb"/>morn;<br/>I'm <chord name="Ab/Bb"/>sigh<chord name="Eb/Bb"/>ing <chord name="Bb7"/>for the <chord name="Eb"/>homeland,<br/><chord name="Eb7"/>My heart is <chord name="Ab/Eb"/>aching here;<br/>There <chord name="Bb7/Ab"/>is no <chord name="Eb/G"/>pain <chord name="Bb7/F"/>in the <chord name="Eb7"/>home<chord name="Ab"/>land<br/>To <chord name="Eb/Bb"/>which <chord name="F7/C"/>I'm <chord name="Bb"/>draw<chord name="Bb7/Ab"/>ing <chord name="Eb/G"/>near;<br/><chord name="Bb7/F"/>There <chord name="Eb"/>is <chord name="G7"/>no <chord name="Ab"/>pain <chord name="C7/G"/>in the <chord name="Fsus4"/>home<chord name="Fm"/><chord name="Ab"/>land<br/><chord name="Abm"/>To <chord name="Eb/Bb"/>which I'm <chord name="Bb"/>draw<chord name="Bb7"/>ing <chord name="Eb"/>near.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Eb"/>My Lord is <chord name="Ab/Eb"/>in the <chord name="Ab"/>home<chord name="Fm/Ab"/>land,<br/>With <chord name="Eb/Bb"/>an<chord name="Bb7"/>gels bright and <chord name="Eb"/>fair;<br/>There's no sin <chord name="Ab/Eb"/>in the <chord name="F7/C"/>homeland,<br/><chord name="Bb"/>And <chord name="Bb/F"/>no <chord name="F7"/>temptation <chord name="Bb"/>there;<br/>The <chord name="Ab/Bb"/>mu<chord name="Eb/Bb"/>sic <chord name="Bb7"/>of the <chord name="Eb"/>homeland<br/><chord name="Eb7"/>Is ringing <chord name="Ab/Eb"/>in my ears;<br/>And <chord name="Bb7/Ab"/>when I <chord name="Eb/G"/>think <chord name="Bb7/F"/>of the <chord name="Eb7"/>home<chord name="Ab"/>land<br/>My <chord name="Eb/Bb"/>eyes <chord name="F7/C"/>are <chord name="Bb"/>filled <chord name="Bb7/Ab"/>with <chord name="Eb/G"/>tears;<br/><chord name="Bb7/F"/>And <chord name="Eb"/>when <chord name="G7"/>I <chord name="Ab"/>think <chord name="C7/G"/>of the <chord name="Fsus4"/>home<chord name="Fm"/><chord name="Ab"/>land<br/><chord name="Abm"/>My <chord name="Eb/Bb"/>eyes are <chord name="Bb"/>filled<chord name="Bb7"/> with <chord name="Eb"/>tears.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Eb"/>The dwellers <chord name="Ab/Eb"/>in the <chord name="Ab"/>home<chord name="Fm/Ab"/>land<br/>Are <chord name="Eb/Bb"/>beck<chord name="Bb7"/>oning me to <chord name="Eb"/>come,<br/>Where neither <chord name="Ab/Eb"/>death nor <chord name="F7/C"/>sorrow<br/><chord name="Bb"/>In<chord name="Bb/F"/>vades <chord name="F7"/>their holy <chord name="Bb"/>home;<br/>O <chord name="Ab/Bb"/>dear, <chord name="Eb/Bb"/>dear <chord name="Bb7"/>native <chord name="Eb"/>country!<br/><chord name="Eb7"/>O rest and <chord name="Ab/Eb"/>peace above!<br/>Christ <chord name="Bb7/Ab"/>bring us <chord name="Eb/G"/>all <chord name="Bb7/F"/>to the <chord name="Eb7"/>home<chord name="Ab"/>land<br/>Of <chord name="Eb/Bb"/>Thy <chord name="F7/C"/>re<chord name="Bb"/>deem<chord name="Bb7/Ab"/>ing <chord name="Eb/G"/>love;<br/><chord name="Bb7/F"/>Christ <chord name="Eb"/>bring <chord name="G7"/>us <chord name="Ab"/>all <chord name="C7/G"/>to the <chord name="Fsus4"/>home<chord name="Fm"/><chord name="Ab"/>land<br/><chord name="Abm"/>Of <chord name="Eb/Bb"/>Thy re<chord name="Bb"/>deem<chord name="Bb7"/>ing <chord name="Eb"/>love.</lines>
+    </verse>
+  </lyrics>
+</song>

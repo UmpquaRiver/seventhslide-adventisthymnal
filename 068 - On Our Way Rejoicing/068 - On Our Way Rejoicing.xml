@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>On Our Way Rejoicing</title>
+    </titles>
+    <authors>
+      <author type="words">J. S. B. Monsell</author>
+      <author type="music">Frances R. Havergal</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">104</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="68"/>
+    </songbooks>
+    <comments>
+      <comment>Words: J. S. B. Monsell, 1863 (1811-1875) alt.</comment>
+      <comment>Music: Frances R. Havergal, 1871 (1836-1879)</comment>
+      <comment>Tune: HERMAS</comment>
+      <comment>Meter: 6.5.6.5.D. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>On our way <chord name="D"/>re<chord name="Em"/>joicing<br/><chord name="Am"/>Gladly let <chord name="A7/C#"/>us <chord name="D"/>go;<br/>Con<chord name="D7/C"/>quer'd <chord name="Bm"/>hath <chord name="D7/A"/>our <chord name="G"/>Leader,<br/><chord name="D/F#"/>Vanquish'd <chord name="D/A"/>is <chord name="A7"/>the <chord name="D"/>foe.<br/>Christ without, our <chord name="D7"/>safe<chord name="G/D"/>ty;<br/><chord name="Em"/>Christ with<chord name="Am7"/>in, our <chord name="B"/>joy;<br/><chord name="Em"/>Who, if we be <chord name="D"/>faith<chord name="G/B"/>ful,<br/><chord name="C"/>Can <chord name="Am"/>our <chord name="G/D"/>hope <chord name="D7"/>de<chord name="G"/>stroy?</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="G"/>On our way <chord name="D7"/>re<chord name="Em"/>joicing<br/><chord name="Am"/>As we for<chord name="A7/C#"/>ward <chord name="D"/>move,<br/><chord name="Em"/>Hearken <chord name="G/D"/>to <chord name="C"/>our <chord name="G/B"/>praises,<br/><chord name="C"/>O <chord name="Am"/>blest <chord name="G/D"/>God <chord name="D7"/>of <chord name="G"/>love!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Unto God <chord name="D"/>the <chord name="Em"/>Father<br/><chord name="Am"/>Joyful songs <chord name="A7/C#"/>we <chord name="D"/>sing,<br/>Un<chord name="D7/C"/>to <chord name="Bm"/>God <chord name="D7/A"/>the <chord name="G"/>Savior<br/><chord name="D/F#"/>Thankful <chord name="D/A"/>hearts <chord name="A7"/>we <chord name="D"/>bring,<br/>Unto God the <chord name="D7"/>Spir<chord name="G/D"/>it<br/><chord name="Em"/>Bow we <chord name="Am7"/>and a<chord name="B"/>dore,<br/><chord name="Em"/>On our way re<chord name="D"/>joic<chord name="G/B"/>ing<br/><chord name="C"/>Now <chord name="Am"/>and <chord name="G/D"/>ev<chord name="D7"/>er<chord name="G"/>more.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Like a River Glorious</title>
+    </titles>
+    <authors>
+      <author type="words">Frances R. Havergal</author>
+      <author type="music">James Mountain</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="74"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Frances R. Havergal (1836-1879) alt.</comment>
+      <comment>Music: James Mountain (1844-1933)</comment>
+      <comment>Tune: WYE VALLEY</comment>
+      <comment>Meter: 6.5.6.5.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Like a <chord name="C/E"/>river <chord name="F"/>glo<chord name="F/A"/>rious<br/><chord name="Bb"/>Is God's <chord name="C"/>perfect <chord name="F"/>peace,<br/>Over <chord name="C/E"/>all vic<chord name="F"/>to<chord name="F/A"/>rious<br/><chord name="C/G"/>In its <chord name="G7"/>bright in<chord name="C"/>crease;<br/><chord name="F"/>Perfect, <chord name="C7/G"/>yet <chord name="F/A"/>it <chord name="Bb"/>flow<chord name="F/A"/>eth<br/><chord name="Gm7"/>Full<chord name="C7/E"/>er <chord name="F"/>every <chord name="C"/>day,<br/><chord name="F"/>Perfect, <chord name="C#dim7"/>yet it <chord name="Dm"/>grow<chord name="G7/D"/>eth<br/><chord name="F/C"/>Deeper <chord name="C7"/>all the <chord name="F"/>way.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="F"/>Trusting <chord name="C7/G"/>in <chord name="F/A"/>Je<chord name="Bb"/>ho<chord name="F/A"/>vah,<br/><chord name="Gm7"/>Hearts <chord name="C7/E"/>are <chord name="F"/>fully <chord name="C"/>blest—<br/><chord name="F"/>Finding, <chord name="C#dim7"/>as <chord name="A7/C#"/>He <chord name="Dm"/>prom<chord name="G/B"/>ised,<br/><chord name="F/C"/>Perfect <chord name="C7"/>peace and <chord name="F"/>rest.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Hidden <chord name="C/E"/>in the <chord name="F"/>hol<chord name="F/A"/>low<br/><chord name="Bb"/>Of His <chord name="C"/>blessed <chord name="F"/>hand,<br/>Never <chord name="C/E"/>foe can <chord name="F"/>fol<chord name="F/A"/>low,<br/><chord name="C/G"/>Never <chord name="G7"/>traitor <chord name="C"/>stand;<br/><chord name="F"/>Not a <chord name="C7/G"/>surge <chord name="F/A"/>of <chord name="Bb"/>wor<chord name="F/A"/>ry,<br/><chord name="Gm7"/>Not <chord name="C7/E"/>a <chord name="F"/>shade of <chord name="C"/>care,<br/><chord name="F"/>Not a <chord name="C#dim7"/>blast of <chord name="Dm"/>hur<chord name="G7/D"/>ry<br/><chord name="F/C"/>Touch the <chord name="C7"/>spirit <chord name="F"/>there.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Every <chord name="C/E"/>joy or <chord name="F"/>test<chord name="F/A"/>ing<br/><chord name="Bb"/>Comes from <chord name="C"/>God a<chord name="F"/>bove,<br/>Given <chord name="C/E"/>to His <chord name="F"/>chil<chord name="F/A"/>dren<br/><chord name="C/G"/>As an <chord name="G7"/>act of <chord name="C"/>love;<br/><chord name="F"/>We may <chord name="C7/G"/>trust <chord name="F/A"/>Him <chord name="Bb"/>ful<chord name="F/A"/>ly<br/><chord name="Gm7"/>All <chord name="C7/E"/>for <chord name="F"/>us to <chord name="C"/>do—<br/><chord name="F"/>Those who <chord name="C#dim7"/>trust Him <chord name="Dm"/>whol<chord name="G7/D"/>ly<br/><chord name="F/C"/>Find Him <chord name="C7"/>wholly <chord name="F"/>true.</lines>
+    </verse>
+  </lyrics>
+</song>

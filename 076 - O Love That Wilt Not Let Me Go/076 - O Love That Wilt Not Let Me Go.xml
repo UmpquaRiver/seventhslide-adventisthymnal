@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Love That Wilt Not Let Me Go</title>
+    </titles>
+    <authors>
+      <author type="words">George Matheson</author>
+      <author type="music">Albert L. Peace</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">80</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="76"/>
+    </songbooks>
+    <comments>
+      <comment>Words: George Matheson, 1882 (1842-1906)</comment>
+      <comment>Music: Albert L. Peace, 1885 (1844-1912)</comment>
+      <comment>Tune: ST. MARGARET</comment>
+      <comment>Meter: 8.8.8.8.6.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>O Love that wilt not <chord name="A7/E"/>let me <chord name="G/D"/>go,<chord name="D"/><br/>I <chord name="D7/C"/>rest my weary <chord name="D/A"/>soul in <chord name="D/F#"/>Thee;<chord name="D7/F#"/><br/>I <chord name="G"/>give Thee <chord name="B/F#"/>back the <chord name="B"/>life I <chord name="Esus4"/>owe,<chord name="Em"/><br/>That <chord name="A7"/>in Thine ocean depths its <chord name="G/D"/>flow<br/>May <chord name="D"/>rich<chord name="G/D"/>er, full<chord name="D7"/>er <chord name="G"/>be.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>O Light that followest <chord name="A7/E"/>all my <chord name="G/D"/>way,<chord name="D"/><br/>I <chord name="D7/C"/>yield my flickering <chord name="D/A"/>torch to <chord name="D/F#"/>Thee;<chord name="D7/F#"/><br/>My <chord name="G"/>heart re<chord name="B/F#"/>stores its <chord name="B"/>borrowed <chord name="Esus4"/>ray,<chord name="Em"/><br/>That <chord name="A7"/>in Thy sunshine's blaze its <chord name="G/D"/>day<br/>May <chord name="D"/>bright<chord name="G/D"/>er, fair<chord name="D7"/>er <chord name="G"/>be.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>O Joy that seekest <chord name="A7/E"/>me through <chord name="G/D"/>pain,<chord name="D"/><br/>I <chord name="D7/C"/>cannot close my <chord name="D/A"/>heart to <chord name="D/F#"/>Thee;<chord name="D7/F#"/><br/>I <chord name="G"/>trace the <chord name="B/F#"/>rainbow <chord name="B"/>through the <chord name="Esus4"/>rain,<chord name="Em"/><br/>And <chord name="A7"/>feel the promise is not <chord name="G/D"/>vain<br/>That <chord name="D"/>morn <chord name="G/D"/>shall tear<chord name="D7"/>less <chord name="G"/>be.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>O Cross that liftest <chord name="A7/E"/>up my <chord name="G/D"/>head,<chord name="D"/><br/>I <chord name="D7/C"/>dare not ask to <chord name="D/A"/>fly from <chord name="D/F#"/>Thee;<chord name="D7/F#"/><br/>I <chord name="G"/>lay in <chord name="B/F#"/>dust life's <chord name="B"/>glory <chord name="Esus4"/>dead,<chord name="Em"/><br/>And <chord name="A7"/>from the ground there blossoms <chord name="G/D"/>red<br/>Life <chord name="D"/>that <chord name="G/D"/>shall end<chord name="D7"/>less <chord name="G"/>be.</lines>
+    </verse>
+  </lyrics>
+</song>

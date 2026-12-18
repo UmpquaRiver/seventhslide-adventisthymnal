@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jesus, Priceless Treasure</title>
+    </titles>
+    <authors>
+      <author type="words">Johann Franck</author>
+      <author type="translation" lang="en">Catherine Winkworth</author>
+      <author type="music">Johann Crüger</author>
+      <author type="music">Johann S. Bach</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">76</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="239"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Johann Franck (1618-1677); Tr. by Catherine Winkworth (1827-1878)</comment>
+      <comment>Music: Mel. by Johann Crüger (1598-1662); Arr. by Johann S. Bach (1685-1750)</comment>
+      <comment>Tune: JESU, MEINE FREUDE</comment>
+      <comment>Meter: 6.6.5.D.7.8.6.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Cm"/>Je<chord name="Gm/Bb"/>sus, <chord name="F7/A"/>priceless trea<chord name="G7"/><chord name="Cm"/>sure,<br/>Source <chord name="F"/>of <chord name="Bb/D"/>pur<chord name="Eb"/>est <chord name="Cm"/>plea<chord name="G"/>sure,<br/><chord name="F7/A"/>Tru<chord name="Cm/G"/>est <chord name="Gsus4"/>Friend<chord name="G7"/> to <chord name="Cm"/>me:<br/>Ah! <chord name="Gm/Bb"/>how <chord name="F7/A"/>long I've pant<chord name="G7"/><chord name="Cm"/>ed,<br/>And <chord name="F"/>my <chord name="Bb/D"/>heart <chord name="Eb"/>has <chord name="Cm"/>faint<chord name="G"/>ed,<br/><chord name="F7/A"/>Thirst<chord name="Cm/G"/>ing, <chord name="Gsus4"/>Lord,<chord name="G7"/> for <chord name="Cm"/>Thee.<br/>Thine <chord name="Eb"/>I <chord name="Bb7/D"/>am, <chord name="Eb"/>O <chord name="Ab"/>spot<chord name="Bb7"/>less <chord name="Eb"/>Lamb,<br/>I <chord name="F7/D"/>will <chord name="Bb/D"/>suf<chord name="Eb"/>fer <chord name="Cm"/>naught <chord name="Gm"/>to <chord name="Cm"/>hide<chord name="D7"/> <chord name="G"/>Thee,<br/><chord name="Cm"/>Nought <chord name="Gm/Bb"/>I <chord name="Fm/Ab"/>ask beside<chord name="G7"/> <chord name="C"/>Thee.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Cm"/>In <chord name="Gm/Bb"/>Thine <chord name="F7/A"/>arm I rest<chord name="G7"/> <chord name="Cm"/>me;<br/>Foes <chord name="F"/>who <chord name="Bb/D"/>would <chord name="Eb"/>mo<chord name="Cm"/>lest <chord name="G"/>me<br/><chord name="F7/A"/>Can<chord name="Cm/G"/>not <chord name="Gsus4"/>reach<chord name="G7"/> me <chord name="Cm"/>here;<br/>Though <chord name="Gm/Bb"/>the <chord name="F7/A"/>earth be shak<chord name="G7"/><chord name="Cm"/>ing,<br/>Ev<chord name="F"/>ery <chord name="Bb/D"/>heart <chord name="Eb"/>be <chord name="Cm"/>quak<chord name="G"/>ing,<br/><chord name="F7/A"/>Je<chord name="Cm/G"/>sus <chord name="Gsus4"/>calms<chord name="G7"/> my <chord name="Cm"/>fear;<br/>Sin <chord name="Eb"/>and <chord name="Bb7/D"/>hell <chord name="Eb"/>in <chord name="Ab"/>con<chord name="Bb7"/>flict <chord name="Eb"/>fell<br/>With <chord name="F7/D"/>their <chord name="Bb/D"/>bit<chord name="Eb"/>ter <chord name="Cm"/>storms <chord name="Gm"/>as<chord name="Cm"/>sail<chord name="D7"/> <chord name="G"/>me:<br/><chord name="Cm"/>Je<chord name="Gm/Bb"/>sus <chord name="Fm/Ab"/>will not fail<chord name="G7"/> <chord name="C"/>me.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Cm"/>Hence <chord name="Gm/Bb"/>all <chord name="F7/A"/>fears and sad<chord name="G7"/><chord name="Cm"/>ness!<br/>For <chord name="F"/>the <chord name="Bb/D"/>Lord <chord name="Eb"/>of <chord name="Cm"/>glad<chord name="G"/>ness,<br/><chord name="F7/A"/>Je<chord name="Cm/G"/>sus <chord name="Gsus4"/>en<chord name="G7"/>ters <chord name="Cm"/>in;<br/>Those <chord name="Gm/Bb"/>who <chord name="F7/A"/>love the Fa<chord name="G7"/><chord name="Cm"/>ther,<br/>Tho' <chord name="F"/>the <chord name="Bb/D"/>storms <chord name="Eb"/>may <chord name="Cm"/>gath<chord name="G"/>er,<br/><chord name="F7/A"/>Still <chord name="Cm/G"/>have <chord name="Gsus4"/>peace<chord name="G7"/> with<chord name="Cm"/>in;<br/>Yea, <chord name="Eb"/>what<chord name="Bb7/D"/>e'er <chord name="Eb"/>I <chord name="Ab"/>here<chord name="Bb7"/> must <chord name="Eb"/>bear,<br/>Still <chord name="F7/D"/>in <chord name="Bb/D"/>Thee <chord name="Eb"/>lies <chord name="Cm"/>pur<chord name="Gm"/>est <chord name="Cm"/>plea<chord name="D7"/><chord name="G"/>sure,<br/><chord name="Cm"/>Je<chord name="Gm/Bb"/>sus, <chord name="Fm/Ab"/>priceless trea<chord name="G7"/><chord name="C"/>sure!</lines>
+    </verse>
+  </lyrics>
+</song>

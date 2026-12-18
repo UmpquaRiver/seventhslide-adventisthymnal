@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>What a Wonderful Savior</title>
+    </titles>
+    <authors>
+      <author type="words">Elisha A. Hoffman</author>
+      <author type="music">Elisha A. Hoffman</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>D</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="335"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Elisha A. Hoffman, 1891 (1839-1929)</comment>
+      <comment>Music: Elisha A. Hoffman</comment>
+      <comment>Meter: 8.7.8.7. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Christ has for sin a<chord name="A7/G"/>tone<chord name="G"/>ment <chord name="D"/>made,<br/><chord name="Em/G"/>What a <chord name="D/A"/>won<chord name="A7"/>der<chord name="D/A"/>ful <chord name="A"/>Savior!<br/>We <chord name="D"/>are redeemed! the <chord name="A7/G"/>price <chord name="G"/>is <chord name="D"/>paid!<br/><chord name="Em/G"/>What a <chord name="D/A"/>won<chord name="A7"/>derful Sav<chord name="D"/>ior!</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="D"/>What a wonderful Savior<br/>is <chord name="A"/>Jesus, my <chord name="D"/>Jesus!<br/>What a won<chord name="G"/>derful <chord name="D"/>Savior<br/>is <chord name="D/A"/>Je<chord name="A7"/>sus, my <chord name="D"/>Lord!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>I praise Him for the <chord name="A7/G"/>cleans<chord name="G"/>ing <chord name="D"/>blood,<br/><chord name="Em/G"/>What a <chord name="D/A"/>won<chord name="A7"/>der<chord name="D/A"/>ful <chord name="A"/>Savior!<br/>That <chord name="D"/>reconciled my <chord name="A7/G"/>soul <chord name="G"/>to <chord name="D"/>God;<br/><chord name="Em/G"/>What a <chord name="D/A"/>won<chord name="A7"/>derful Sav<chord name="D"/>ior!</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>He walks beside me <chord name="A7/G"/>all <chord name="G"/>the <chord name="D"/>way,<br/><chord name="Em/G"/>What a <chord name="D/A"/>won<chord name="A7"/>der<chord name="D/A"/>ful <chord name="A"/>Savior!<br/>And <chord name="D"/>keeps me faithful <chord name="A7/G"/>day <chord name="G"/>by <chord name="D"/>day;<br/><chord name="Em/G"/>What a <chord name="D/A"/>won<chord name="A7"/>derful Sav<chord name="D"/>ior!</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>He gives me over<chord name="A7/G"/>com<chord name="G"/>ing <chord name="D"/>power,<br/><chord name="Em/G"/>What a <chord name="D/A"/>won<chord name="A7"/>der<chord name="D/A"/>ful <chord name="A"/>Savior!<br/>And <chord name="D"/>triumph in each <chord name="A7/G"/>try<chord name="G"/>ing <chord name="D"/>hour;<br/><chord name="Em/G"/>What a <chord name="D/A"/>won<chord name="A7"/>derful Sav<chord name="D"/>ior!</lines>
+    </verse>
+  </lyrics>
+</song>

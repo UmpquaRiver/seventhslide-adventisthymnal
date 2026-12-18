@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>May the Grace of Christ Our Savior</title>
+    </titles>
+    <authors>
+      <author type="words">John Newton</author>
+      <author type="music">Henry J. Gauntlett</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="659"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John Newton (1725-1807)</comment>
+      <comment>Music: STUTTGART 8.7.8.7.; Psalmodia Sacra, Gotha, 1715; Adapt. by Henry J. Gauntlett (1805-1876)</comment>
+      <comment>Tune: STUTTGART</comment>
+      <comment>Meter: 8.7.8.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>May <chord name="C/E"/>the <chord name="Dm"/>grace <chord name="F/C"/>of <chord name="Bb"/>Christ <chord name="C"/>our <chord name="F"/>Savior<br/>And the <chord name="Bb"/>Fa<chord name="Gm7"/>ther's <chord name="Csus4"/>bound<chord name="C"/>less <chord name="F"/>love,<br/>With the <chord name="C"/>Ho<chord name="A/C#"/>ly <chord name="Dm"/>Spir<chord name="G/B"/>it's <chord name="Csus4"/>fa<chord name="C7/Bb"/>vor,<br/><chord name="F/A"/>Rest <chord name="Bb"/>up<chord name="F"/>on them <chord name="Csus4"/>from <chord name="C"/>a<chord name="F"/>bove.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Thus <chord name="C/E"/>may <chord name="Dm"/>they <chord name="F/C"/>a<chord name="Bb"/>bide <chord name="C"/>in <chord name="F"/>union<br/>With each <chord name="Bb"/>oth<chord name="Gm7"/>er <chord name="Csus4"/>and <chord name="C"/>the <chord name="F"/>Lord,<br/>And pos<chord name="C"/>sess, <chord name="A/C#"/>in <chord name="Dm"/>sweet <chord name="G/B"/>com<chord name="Csus4"/>mu<chord name="C7/Bb"/>nion,<br/><chord name="F/A"/>Joys <chord name="Bb"/>which <chord name="F"/>earth can<chord name="Csus4"/>not <chord name="C"/>af<chord name="F"/>ford.</lines>
+    </verse>
+  </lyrics>
+</song>

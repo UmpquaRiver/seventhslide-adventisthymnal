@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Thou in Whose Presence</title>
+    </titles>
+    <authors>
+      <author type="words">Joseph Swain</author>
+      <author type="music">Freeman Lewis</author>
+      <author type="music">Hubert P. Main</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>C</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="36"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Joseph Swain (1761-1796)</comment>
+      <comment>Music: Attrib. to Freeman Lewis, 1813 (1780-1859); Arr. by Hubert P. Main, 1869 (1839-1926)</comment>
+      <comment>Tune: BELOVED</comment>
+      <comment>Meter: 11.8.11.8.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>O Thou in whose presence<br/><chord name="Dm/F"/>my <chord name="C/G"/>soul <chord name="G7"/>takes de<chord name="C"/>light,<br/>On <chord name="Am"/>whom in <chord name="G7/B"/>af<chord name="C"/>flic<chord name="D7"/>tion I <chord name="G"/>call,<br/><chord name="C"/>My comfort by day<br/>and my <chord name="F"/>song <chord name="C"/>in the <chord name="G"/>night,<br/><chord name="C"/>My hope, my <chord name="Am"/>sal<chord name="C/G"/>va<chord name="G7"/>tion, my <chord name="C"/>all!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>His voice, as the sound of<br/><chord name="Dm/F"/>the <chord name="C/G"/>dul<chord name="G7"/>cimer <chord name="C"/>sweet,<br/>Is <chord name="Am"/>heard through <chord name="G7/B"/>the <chord name="C"/>shad<chord name="D7"/>ows of <chord name="G"/>death;<br/><chord name="C"/>The cedars of Lebanon <chord name="F"/>bow <chord name="C"/>at His <chord name="G"/>feet,<br/><chord name="C"/>The air is <chord name="Am"/>per<chord name="C/G"/>fumed <chord name="G7"/>with His <chord name="C"/>breath.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>His lips, as a fountain<br/><chord name="Dm/F"/>of <chord name="C/G"/>righ<chord name="G7"/>teousness <chord name="C"/>flow,<br/>To <chord name="Am"/>water <chord name="G7/B"/>the <chord name="C"/>gar<chord name="D7"/>dens of <chord name="G"/>grace;<br/><chord name="C"/>From which their salvation<br/>the <chord name="F"/>Gen<chord name="C"/>tiles shall <chord name="G"/>know,<br/><chord name="C"/>And bask in <chord name="Am"/>the <chord name="C/G"/>smiles <chord name="G7"/>of His <chord name="C"/>face.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="C"/>He looks, and ten thousands<br/><chord name="Dm/F"/>of <chord name="C/G"/>an<chord name="G7"/>gels re<chord name="C"/>joice,<br/>And <chord name="Am"/>myri<chord name="G7/B"/>ads <chord name="C"/>wait <chord name="D7"/>for His <chord name="G"/>word;<br/><chord name="C"/>He speaks, and eternity,<br/><chord name="F"/>filled <chord name="C"/>with His <chord name="G"/>voice,<br/><chord name="C"/>Re-echoes <chord name="Am"/>the <chord name="C/G"/>praise <chord name="G7"/>of the <chord name="C"/>Lord.</lines>
+    </verse>
+  </lyrics>
+</song>

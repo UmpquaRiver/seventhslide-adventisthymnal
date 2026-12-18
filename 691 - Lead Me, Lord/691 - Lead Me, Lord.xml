@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Lead Me, Lord</title>
+    </titles>
+    <authors>
+      <author type="music">Samuel S. Wesley</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">76</tempo>
+    <key>Eb</key>
+    <verseOrder>v1</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="691"/>
+    </songbooks>
+    <comments>
+      <comment>Music: Samuel S. Wesley (1810-1876)</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>Lead <chord name="Bdim7"/>me, <chord name="Cm"/>Lord,<chord name="Eb7/Db"/> <chord name="Ab/C"/>lead <chord name="Eb/Bb"/>me <chord name="Fm/Ab"/>in <chord name="F7/C"/>Thy <chord name="Eb/Bb"/>righteous<chord name="Bb7"/>ness;<chord name="Bb7/Ab"/><br/><chord name="Gm"/>Make Thy <chord name="Bb7"/>way <chord name="Cm"/>plain <chord name="Ab"/>be<chord name="Eb/Bb"/>fore <chord name="Bb7"/>my <chord name="Eb"/>face.<br/>For <chord name="Bb7/F"/>it <chord name="Eb"/>is <chord name="Ab"/>Thou, <chord name="Eb/G"/>Lord, Thou, <chord name="Ab/C"/>Lord, <chord name="Eb/Bb"/>on<chord name="Bb"/>ly<br/><chord name="Bb7/Ab"/>That <chord name="Gm"/>mak<chord name="Gm7/F"/><chord name="Cm/Eb"/>est <chord name="G/D"/>me <chord name="Cm"/>dwell<chord name="Cm7/Bb"/> <chord name="Ab"/>in <chord name="Eb/Bb"/>safe<chord name="Bb7"/><chord name="Eb"/>ty.</lines>
+    </verse>
+  </lyrics>
+</song>

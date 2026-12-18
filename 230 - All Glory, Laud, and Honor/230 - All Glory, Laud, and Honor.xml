@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>All Glory, Laud, and Honor</title>
+    </titles>
+    <authors>
+      <author type="words">Theodulph of Orleans</author>
+      <author type="translation" lang="en">John M. Neale</author>
+      <author type="music">Melchior Teschner</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="230"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Theodulph of Orleans (750-821); Tr. by John M. Neale (1818-1866)</comment>
+      <comment>Music: Melchior Teschner, 1613 (1584-1635)</comment>
+      <comment>Tune: ST. THEODULPH</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>All <chord name="F/A"/>glo<chord name="Bb"/>ry, <chord name="Eb"/>laud, <chord name="F7/C"/>and <chord name="Bbsus4"/>hon<chord name="Bb"/>or<br/>To <chord name="F"/>Thee, <chord name="Gm"/>Re<chord name="Eb"/>deem<chord name="F"/>er, <chord name="Bb"/>King,<br/>To <chord name="F/A"/>whom <chord name="Bb"/>the <chord name="Eb"/>lips <chord name="F7/C"/>of <chord name="Bbsus4"/>chil<chord name="Bb"/>dren<br/>Made <chord name="F"/>sweet <chord name="Gm"/>ho<chord name="Eb"/>san<chord name="F"/>nas <chord name="Bb"/>ring.<br/>Thou art <chord name="Gm"/>the <chord name="C/E"/>King <chord name="C7"/>of <chord name="F"/>Is<chord name="C7"/>ra<chord name="F"/>el,<br/><chord name="Dm"/>Thou, <chord name="Gm"/>Da<chord name="F/A"/>vid's <chord name="Bb"/>roy<chord name="C7"/>al <chord name="F"/>Son,<br/>Who <chord name="Bb"/>in the <chord name="Eb"/>Lord's <chord name="Bb"/>name <chord name="F/A"/>com<chord name="F7"/><chord name="Bb"/>est,<br/>The <chord name="Eb"/>King <chord name="Bb"/>and <chord name="Fsus4"/>Bless<chord name="F7"/>ed <chord name="Bb"/>One.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>The <chord name="F/A"/>com<chord name="Bb"/>pa<chord name="Eb"/>ny <chord name="F7/C"/>of <chord name="Bbsus4"/>an<chord name="Bb"/>gels<br/>Are <chord name="F"/>prais<chord name="Gm"/>ing <chord name="Eb"/>Thee <chord name="F"/>on <chord name="Bb"/>high,<br/>And <chord name="F/A"/>mor<chord name="Bb"/>tal <chord name="Eb"/>men <chord name="F7/C"/>and <chord name="Bbsus4"/>all<chord name="Bb"/> things<br/>Cre<chord name="F"/>at<chord name="Gm"/>ed <chord name="Eb"/>make <chord name="F"/>re<chord name="Bb"/>ply.<br/>The peo<chord name="Gm"/>ple <chord name="C/E"/>of <chord name="C7"/>the <chord name="F"/>He<chord name="C7"/><chord name="F"/>brews<br/><chord name="Dm"/>With <chord name="Gm"/>palms <chord name="F/A"/>be<chord name="Bb"/>fore <chord name="C7"/>Thee <chord name="F"/>went;<br/>Our <chord name="Bb"/>praise and <chord name="Eb"/>prayer <chord name="Bb"/>and <chord name="F/A"/>an<chord name="F7"/><chord name="Bb"/>thems<br/>Be<chord name="Eb"/>fore <chord name="Bb"/>Thee <chord name="Fsus4"/>we <chord name="F7"/>pre<chord name="Bb"/>sent.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>To <chord name="F/A"/>Thee, <chord name="Bb"/>be<chord name="Eb"/>fore <chord name="F7/C"/>Thy <chord name="Bbsus4"/>pas<chord name="Bb"/>sion,<br/>They <chord name="F"/>sang <chord name="Gm"/>their <chord name="Eb"/>hymns <chord name="F"/>of <chord name="Bb"/>praise;<br/>To <chord name="F/A"/>Thee, <chord name="Bb"/>now <chord name="Eb"/>high <chord name="F7/C"/>ex<chord name="Bbsus4"/>alt<chord name="Bb"/>ed,<br/>Our <chord name="F"/>mel<chord name="Gm"/>o<chord name="Eb"/>dy <chord name="F"/>we <chord name="Bb"/>raise.<br/>Thou didst <chord name="Gm"/>ac<chord name="C/E"/>cept <chord name="C7"/>their <chord name="F"/>prais<chord name="C7"/><chord name="F"/>es;<br/><chord name="Dm"/>Ac<chord name="Gm"/>cept <chord name="F/A"/>the <chord name="Bb"/>praise <chord name="C7"/>we <chord name="F"/>bring,<br/>Who <chord name="Bb"/>in all <chord name="Eb"/>good <chord name="Bb"/>de<chord name="F/A"/>light<chord name="F7"/><chord name="Bb"/>est,<br/>Thou <chord name="Eb"/>good <chord name="Bb"/>and <chord name="Fsus4"/>gra<chord name="F7"/>cious <chord name="Bb"/>King.</lines>
+    </verse>
+  </lyrics>
+</song>

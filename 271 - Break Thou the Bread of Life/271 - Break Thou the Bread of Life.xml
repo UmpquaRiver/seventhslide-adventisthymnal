@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Break Thou the Bread of Life</title>
+    </titles>
+    <authors>
+      <author type="words">Mary A. Lathbury</author>
+      <author type="words">Alexander Groves</author>
+      <author type="music">William F. Sherwin</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="271"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Mary A. Lathbury (1842-1913); Alexander Groves, stanza 3, (1842-1909)</comment>
+      <comment>Music: William F. Sherwin, 1877 (1826-1888)</comment>
+      <comment>Tune: BREAD OF LIFE</comment>
+      <comment>Meter: 6.4.6.4.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Break Thou the bread <chord name="G"/>of <chord name="D/F#"/>life,<br/>Dear Lord, <chord name="E7/D"/>to <chord name="A"/>me,<br/><chord name="D"/>As Thou didst break <chord name="A7/E"/>the <chord name="D/F#"/>loaves<br/><chord name="Dm/F"/>Be<chord name="A/E"/>side <chord name="E7"/>the <chord name="A"/>sea;<br/><chord name="A7/G"/>Be<chord name="D/F#"/>yond <chord name="A7/E"/>the <chord name="G/D"/>sa<chord name="D"/>cred page <chord name="A/C#"/>I <chord name="Esus4"/>seek <chord name="E"/>Thee, <chord name="A"/>Lord;<chord name="A7/G"/><br/><chord name="D/F#"/>My <chord name="A7/E"/>spir<chord name="D"/>it <chord name="Em/G"/>pants for Thee, <chord name="Em7"/>O <chord name="Asus4"/>liv<chord name="A7"/>ing <chord name="D"/>Word.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Bless Thou the truth, <chord name="G"/>dear <chord name="D/F#"/>Lord,<br/>To me, <chord name="E7/D"/>to <chord name="A"/>me,<br/><chord name="D"/>As Thou didst bless <chord name="A7/E"/>the <chord name="D/F#"/>bread <chord name="Dm/F"/>By <chord name="A/E"/>Gal<chord name="E7"/>i<chord name="A"/>lee;<br/><chord name="A7/G"/>Then <chord name="D/F#"/>shall <chord name="A7/E"/>all <chord name="G/D"/>bond<chord name="D"/>age cease,<br/><chord name="A/C#"/>All <chord name="Esus4"/>fet<chord name="E"/>ters <chord name="A"/>fall;<chord name="A7/G"/><br/><chord name="D/F#"/>And <chord name="A7/E"/>I <chord name="D"/>shall <chord name="Em/G"/>find my peace, <chord name="Em7"/>My <chord name="Asus4"/>all <chord name="A7"/>in <chord name="D"/>all.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Thou art the bread <chord name="G"/>of <chord name="D/F#"/>life,<br/>O Lord, <chord name="E7/D"/>to <chord name="A"/>me;<br/><chord name="D"/>Thy holy Word <chord name="A7/E"/>the <chord name="D/F#"/>truth <chord name="Dm/F"/>That <chord name="A/E"/>sav<chord name="E7"/>eth <chord name="A"/>me;<br/><chord name="A7/G"/>Give <chord name="D/F#"/>me <chord name="A7/E"/>to <chord name="G/D"/>eat <chord name="D"/>and live <chord name="A/C#"/>With <chord name="Esus4"/>Thee <chord name="E"/>a<chord name="A"/>bove;<chord name="A7/G"/><br/><chord name="D/F#"/>Teach <chord name="A7/E"/>me <chord name="D"/>to <chord name="Em/G"/>love Thy truth,<br/><chord name="Em7"/>For <chord name="Asus4"/>Thou <chord name="A7"/>art <chord name="D"/>love.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Spirit and life <chord name="G"/>are <chord name="D/F#"/>they,<br/>Words Thou <chord name="E7/D"/>dost <chord name="A"/>speak;<br/><chord name="D"/>I hasten to <chord name="A7/E"/>o<chord name="D/F#"/>bey, <chord name="Dm/F"/>But <chord name="A/E"/>I <chord name="E7"/>am <chord name="A"/>weak;<br/><chord name="A7/G"/>Thou <chord name="D/F#"/>art <chord name="A7/E"/>my <chord name="G/D"/>on<chord name="D"/>ly help, <chord name="A/C#"/>Thou <chord name="Esus4"/>art <chord name="E"/>my <chord name="A"/>life;<chord name="A7/G"/><br/><chord name="D/F#"/>Heed<chord name="A7/E"/>ing <chord name="D"/>Thy <chord name="Em/G"/>holy Word <chord name="Em7"/>I <chord name="Asus4"/>win <chord name="A7"/>the <chord name="D"/>strife.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Before Jehovah's Awful Throne</title>
+    </titles>
+    <authors>
+      <author type="words">Isaac Watts</author>
+      <author type="music">John Hatton</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="82"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Isaac Watts, 1719 (1674-1748) alt.</comment>
+      <comment>Music: John Hatton (c. 1710-1793)</comment>
+      <comment>Tune: DUKE STREET</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Before <chord name="A7/E"/>Je<chord name="D/F#"/>ho<chord name="G"/>vah's<chord name="A7/E"/> <chord name="D"/>aw<chord name="A/E"/>ful<chord name="E7"/> <chord name="A"/>throne,<br/><chord name="D"/>Ye nations, <chord name="G"/>bow <chord name="D/F#"/>with <chord name="Em"/>sa<chord name="D"/>cred <chord name="A"/>joy;<br/><chord name="D"/>Know that <chord name="A7/C#"/>the <chord name="D"/>Lord is <chord name="G"/>God<chord name="D/F#"/> <chord name="A7/E"/>a<chord name="D"/><chord name="A"/>lone;<br/><chord name="D/F#"/>He <chord name="G"/>can <chord name="A7/E"/>cre<chord name="D"/>ate, <chord name="Em/G"/>and <chord name="D/A"/>He <chord name="A7"/>de<chord name="D"/>stroy.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>His sov<chord name="A7/E"/>ereign <chord name="D/F#"/>power, <chord name="G"/>with<chord name="A7/E"/><chord name="D"/>out <chord name="A/E"/>our<chord name="E7"/> <chord name="A"/>aid,<br/><chord name="D"/>Made us of <chord name="G"/>clay, <chord name="D/F#"/>and <chord name="Em"/>formed <chord name="D"/>us <chord name="A"/>men;<br/><chord name="D"/>And when <chord name="A7/C#"/>like <chord name="D"/>wandering<br/><chord name="G"/>sheep<chord name="D/F#"/> <chord name="A7/E"/>we<chord name="D"/> <chord name="A"/>strayed,<br/><chord name="D/F#"/>He <chord name="G"/>brought <chord name="A7/E"/>us <chord name="D"/>to <chord name="Em/G"/>His <chord name="D/A"/>fold <chord name="A7"/>a<chord name="D"/>gain.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>We'll crowd <chord name="A7/E"/>His <chord name="D/F#"/>gates <chord name="G"/>with<chord name="A7/E"/> <chord name="D"/>thank<chord name="A/E"/>ful<chord name="E7"/> <chord name="A"/>songs,<br/><chord name="D"/>High as the <chord name="G"/>heavens <chord name="D/F#"/>our <chord name="Em"/>voic<chord name="D"/>es <chord name="A"/>raise;<br/><chord name="D"/>And earth, <chord name="A7/C#"/>with <chord name="D"/>her ten <chord name="G"/>thou<chord name="D/F#"/><chord name="A7/E"/>sand<chord name="D"/> <chord name="A"/>tongues,<br/><chord name="D/F#"/>Shall <chord name="G"/>fill <chord name="A7/E"/>His <chord name="D"/>courts <chord name="Em/G"/>with <chord name="D/A"/>sound<chord name="A7"/>ing <chord name="D"/>praise.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Wide as <chord name="A7/E"/>the <chord name="D/F#"/>world <chord name="G"/>is<chord name="A7/E"/> <chord name="D"/>His <chord name="A/E"/>com<chord name="E7"/><chord name="A"/>mand,<br/><chord name="D"/>Vast as E<chord name="G"/>ter<chord name="D/F#"/>ni<chord name="Em"/>ty <chord name="D"/>His <chord name="A"/>love;<br/><chord name="D"/>Firm as <chord name="A7/C#"/>a <chord name="D"/>rock His <chord name="G"/>truth<chord name="D/F#"/> <chord name="A7/E"/>shall<chord name="D"/> <chord name="A"/>stand,<br/><chord name="D/F#"/>When <chord name="G"/>roll<chord name="A7/E"/>ing <chord name="D"/>years <chord name="Em/G"/>shall <chord name="D/A"/>cease <chord name="A7"/>to <chord name="D"/>move.</lines>
+    </verse>
+  </lyrics>
+</song>

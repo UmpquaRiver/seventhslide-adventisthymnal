@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Day of Judgment, Day of Wonders!</title>
+    </titles>
+    <authors>
+      <author type="words">John Newton</author>
+      <author type="music">Joachim Neander</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="418"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John Newton (1725-1807)</comment>
+      <comment>Music: Joachim Neander, 1680 (1650-1680)</comment>
+      <comment>Tune: UNSER HERRSCHER</comment>
+      <comment>Meter: 8.7.8.7.8.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>Day of judgment, day <chord name="Eb/G"/>of <chord name="Fsus4"/>won<chord name="F"/>ders!<br/><chord name="Gm"/>Hark the <chord name="Bb/D"/>trumpet's <chord name="Eb"/>aw<chord name="F"/>ful <chord name="Bb"/>sound,<br/>Louder than a thou<chord name="Eb/G"/>sand <chord name="Fsus4"/>thun<chord name="F"/>ders,<br/><chord name="Gm"/>Shakes the <chord name="Bb/D"/>vast cre<chord name="Eb"/>a<chord name="F"/>tion <chord name="Bb"/>round!<br/>How the <chord name="Fsus4"/>sum<chord name="F"/>mons,<br/><chord name="Gm"/>How the <chord name="Dsus4"/>sum<chord name="D"/>mons<br/><chord name="Eb"/>Will<chord name="Cm"/> the <chord name="Bb/D"/>sin<chord name="Gm"/>ner's <chord name="Cm/Eb"/>heart <chord name="F"/>con<chord name="Bb"/>found!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>See the Lord in glo<chord name="Eb/G"/>ry <chord name="Fsus4"/>near<chord name="F"/>ing,<br/><chord name="Gm"/>Clothed in <chord name="Bb/D"/>majes<chord name="Eb"/>ty <chord name="F"/>di<chord name="Bb"/>vine.<br/>You who long for His <chord name="Eb/G"/>ap<chord name="Fsus4"/>pear<chord name="F"/>ing,<br/><chord name="Gm"/>Then shall <chord name="Bb/D"/>say, "This <chord name="Eb"/>God <chord name="F"/>is <chord name="Bb"/>mine!"<br/>Gracious <chord name="Fsus4"/>Sav<chord name="F"/>ior, <chord name="Gm"/>Gracious <chord name="Dsus4"/>Sav<chord name="D"/>ior, <chord name="Eb"/>Own<chord name="Cm"/> me <chord name="Bb/D"/>in <chord name="Gm"/>that <chord name="Cm/Eb"/>day <chord name="F"/>as <chord name="Bb"/>Thine.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>At His call the dead <chord name="Eb/G"/>a<chord name="Fsus4"/>wak<chord name="F"/>en,<br/><chord name="Gm"/>Rise to <chord name="Bb/D"/>life from <chord name="Eb"/>earth <chord name="F"/>and <chord name="Bb"/>sea!<br/>All the powers of na<chord name="Eb/G"/>ture <chord name="Fsus4"/>shak<chord name="F"/>en<br/><chord name="Gm"/>By His <chord name="Bb/D"/>looks pre<chord name="Eb"/>pare <chord name="F"/>to <chord name="Bb"/>flee.<br/>Careless <chord name="Fsus4"/>sin<chord name="F"/>ner,<br/><chord name="Gm"/>Careless <chord name="Dsus4"/>sin<chord name="D"/>ner,<br/><chord name="Eb"/>What<chord name="Cm"/> will <chord name="Bb/D"/>then <chord name="Gm"/>be<chord name="Cm/Eb"/>come <chord name="F"/>of <chord name="Bb"/>thee?</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Bb"/>But to those who have <chord name="Eb/G"/>con<chord name="Fsus4"/>fessed<chord name="F"/><br/><chord name="Gm"/>Loved and <chord name="Bb/D"/>served the <chord name="Eb"/>Lord <chord name="F"/>be<chord name="Bb"/>low,<br/>He will say, "Come near, <chord name="Eb/G"/>ye <chord name="Fsus4"/>bless<chord name="F"/>ed,<br/><chord name="Gm"/>See the <chord name="Bb/D"/>kingdom <chord name="Eb"/>I <chord name="F"/>be<chord name="Bb"/>stow;<br/>You for<chord name="Fsus4"/>ev<chord name="F"/>er,<br/><chord name="Gm"/>You for<chord name="Dsus4"/>ev<chord name="D"/>er<br/><chord name="Eb"/>Shall<chord name="Cm"/> My <chord name="Bb/D"/>love <chord name="Gm"/>and <chord name="Cm/Eb"/>glo<chord name="F"/>ry <chord name="Bb"/>know."</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Live Out Thy Life Within Me</title>
+    </titles>
+    <authors>
+      <author type="words">Frances Ridley Havergal</author>
+      <author type="music">Samuel Wesley</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="316"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Frances Ridley Havergal (1836-1879)</comment>
+      <comment>Music: Samuel Wesley, 1864 (1810-1876)</comment>
+      <comment>Tune: AURELIA</comment>
+      <comment>Meter: 7.6.7.6.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Live out Thy life within <chord name="A7/G"/>me,<br/><chord name="D/F#"/>O <chord name="G"/>Jesus, <chord name="D/A"/>King <chord name="A7"/>of <chord name="D"/>kings!<br/><chord name="A7/E"/>Be <chord name="D/F#"/>Thou Thy<chord name="F#7"/>self the <chord name="Gdim7"/>an<chord name="G"/>swer<br/><chord name="F#m/A"/>To <chord name="Bm"/>all <chord name="A/C#"/>my <chord name="D"/>ques<chord name="E7/B"/>tion<chord name="A"/>ings;<br/>Live <chord name="D"/>out <chord name="A7/E"/>Thy <chord name="D/F#"/>life <chord name="G"/>within <chord name="D/F#"/>me,<br/><chord name="Bm"/>In all things have <chord name="B/D#"/>Thy <chord name="Em"/>way!<br/><chord name="A/C#"/>I, <chord name="D"/>the transparent <chord name="G"/>medium<br/>Thy <chord name="Em7"/>glory <chord name="Asus4"/>to <chord name="A7"/>dis<chord name="D"/>play.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>The temple has been yield<chord name="A7/G"/>ed,<br/><chord name="D/F#"/>And <chord name="G"/>puri<chord name="D/A"/>fied <chord name="A7"/>of <chord name="D"/>sin;<br/><chord name="A7/E"/>Let <chord name="D/F#"/>Thy She<chord name="F#7"/>kinah <chord name="Gdim7"/>glo<chord name="G"/>ry<br/><chord name="F#m/A"/>Now <chord name="Bm"/>shine <chord name="A/C#"/>forth <chord name="D"/>from <chord name="E7/B"/>with<chord name="A"/>in,<br/>And <chord name="D"/>all <chord name="A7/E"/>the <chord name="D/F#"/>earth <chord name="G"/>keep si<chord name="D/F#"/>lence,<br/><chord name="Bm"/>The body hence<chord name="B/D#"/>forth <chord name="Em"/>be<br/><chord name="A/C#"/>Thy <chord name="D"/>silent, gentle <chord name="G"/>servant,<br/>Moved <chord name="Em7"/>only <chord name="Asus4"/>as <chord name="A7"/>by <chord name="D"/>Thee.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Its members every mo<chord name="A7/G"/>ment<br/><chord name="D/F#"/>Held <chord name="G"/>subject <chord name="D/A"/>to <chord name="A7"/>Thy <chord name="D"/>call,<br/><chord name="A7/E"/>Read<chord name="D/F#"/>y to <chord name="F#7"/>have Thee <chord name="Gdim7"/>use <chord name="G"/>them,<br/><chord name="F#m/A"/>Or <chord name="Bm"/>not <chord name="A/C#"/>be <chord name="D"/>used <chord name="E7/B"/>at <chord name="A"/>all;<br/>Held <chord name="D"/>with<chord name="A7/E"/>out <chord name="D/F#"/>rest<chord name="G"/>less long<chord name="D/F#"/>ing,<br/><chord name="Bm"/>Or strain, or stress, <chord name="B/D#"/>or <chord name="Em"/>fret,<br/><chord name="A/C#"/>Or <chord name="D"/>chafings at Thy <chord name="G"/>dealings,<br/>Or <chord name="Em7"/>thoughts of <chord name="Asus4"/>vain <chord name="A7"/>re<chord name="D"/>gret.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>But restful, calm, and pli<chord name="A7/G"/>ant,<br/><chord name="D/F#"/>From <chord name="G"/>bend and <chord name="D/A"/>bi<chord name="A7"/>as <chord name="D"/>free,<br/><chord name="A7/E"/>A<chord name="D/F#"/>waiting <chord name="F#7"/>Thy de<chord name="Gdim7"/>ci<chord name="G"/>sion,<br/><chord name="F#m/A"/>When <chord name="Bm"/>Thou <chord name="A/C#"/>hast <chord name="D"/>need <chord name="E7/B"/>of <chord name="A"/>me.<br/>Live <chord name="D"/>out <chord name="A7/E"/>Thy <chord name="D/F#"/>life <chord name="G"/>within <chord name="D/F#"/>me,<br/><chord name="Bm"/>O Jesus, King <chord name="B/D#"/>of <chord name="Em"/>kings!<br/><chord name="A/C#"/>Be <chord name="D"/>Thou the glorious <chord name="G"/>answer<br/>To <chord name="Em7"/>all my <chord name="Asus4"/>ques<chord name="A7"/>tion<chord name="D"/>ings.</lines>
+    </verse>
+  </lyrics>
+</song>

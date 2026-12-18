@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>For the Beauty of the Earth</title>
+    </titles>
+    <authors>
+      <author type="words">Folliott S. Pierpoint</author>
+      <author type="music">Conrad Kocher</author>
+      <author type="music">William Monk</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="565"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Folliott S. Pierpoint, 1864 (1835-1917)</comment>
+      <comment>Music: DIX 7.7.7.7.7.7.; Conrad Kocher, 1838 (1786-1872); Arr. by William Monk, 1861 (1823-1889)</comment>
+      <comment>Tune: DIX</comment>
+      <comment>Meter: 7.7.7.7.7.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>For <chord name="D7/A"/>the <chord name="D/F#"/>beau<chord name="G"/>ty <chord name="C/E"/>of <chord name="D7/F#"/>the <chord name="G"/>earth,<br/><chord name="C"/>For <chord name="D7/C"/>the <chord name="G/B"/>glo<chord name="C"/>ry <chord name="G/D"/>of <chord name="D"/>the <chord name="G"/>skies,<br/>For <chord name="D7/A"/>the <chord name="D/F#"/>love <chord name="G"/>which <chord name="C/E"/>from <chord name="D7/F#"/>our <chord name="G"/>birth<br/><chord name="C"/>O<chord name="D7/C"/>ver <chord name="G/B"/>and <chord name="C"/>a<chord name="G/D"/>round <chord name="D"/>us <chord name="G"/>lies,<br/>Lord <chord name="D/F#"/>of <chord name="G"/>all, to <chord name="D/F#"/>Thee we <chord name="G"/>raise<br/><chord name="C"/>This <chord name="D7/C"/>our <chord name="G/B"/>grate<chord name="C/E"/>ful <chord name="G/D"/>song <chord name="D"/>of <chord name="G"/>praise.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>For <chord name="D7/A"/>the <chord name="D/F#"/>joy <chord name="G"/>of <chord name="C/E"/>hu<chord name="D7/F#"/>man <chord name="G"/>love,<br/><chord name="C"/>Broth<chord name="D7/C"/>er, <chord name="G/B"/>sis<chord name="C"/>ter, <chord name="G/D"/>par<chord name="D"/>ent, <chord name="G"/>child,<br/>Friends <chord name="D7/A"/>on <chord name="D/F#"/>earth <chord name="G"/>and <chord name="C/E"/>Friend <chord name="D7/F#"/>a<chord name="G"/>bove,<br/><chord name="C"/>Pleas<chord name="D7/C"/>ures <chord name="G/B"/>pure <chord name="C"/>and <chord name="G/D"/>un<chord name="D"/>de<chord name="G"/>filed,<br/>Lord <chord name="D/F#"/>of <chord name="G"/>all, to <chord name="D/F#"/>Thee we <chord name="G"/>raise<br/><chord name="C"/>This <chord name="D7/C"/>our <chord name="G/B"/>grate<chord name="C/E"/>ful <chord name="G/D"/>song <chord name="D"/>of <chord name="G"/>praise.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>For <chord name="D7/A"/>the <chord name="D/F#"/>gift <chord name="G"/>of <chord name="C/E"/>Thy <chord name="D7/F#"/>dear <chord name="G"/>Son,<br/><chord name="C"/>For <chord name="D7/C"/>the <chord name="G/B"/>hope <chord name="C"/>of <chord name="G/D"/>heaven <chord name="D"/>at <chord name="G"/>last,<br/>For <chord name="D7/A"/>the <chord name="D/F#"/>Spir<chord name="G"/>it's <chord name="C/E"/>vic<chord name="D7/F#"/>tory <chord name="G"/>won,<br/><chord name="C"/>For <chord name="D7/C"/>the <chord name="G/B"/>crown <chord name="C"/>when <chord name="G/D"/>life <chord name="D"/>is <chord name="G"/>past,<br/>Lord <chord name="D/F#"/>of <chord name="G"/>all, to <chord name="D/F#"/>Thee we <chord name="G"/>raise<br/><chord name="C"/>Songs <chord name="D7/C"/>of <chord name="G/B"/>grat<chord name="C/E"/>i<chord name="G/D"/>tude <chord name="D"/>and <chord name="G"/>praise.</lines>
+    </verse>
+  </lyrics>
+</song>

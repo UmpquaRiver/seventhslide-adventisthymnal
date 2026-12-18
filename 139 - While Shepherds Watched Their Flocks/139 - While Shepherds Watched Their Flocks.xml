@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>While Shepherds Watched Their Flocks</title>
+    </titles>
+    <authors>
+      <author type="words">Nahum Tate</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4 v5 v6</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="139"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Nahum Tate, 1700 (1652-1715)</comment>
+      <comment>Music: Este's Psalter, 1592</comment>
+      <comment>Tune: WINCHESTER OLD</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>While shepherds <chord name="C"/>watched<br/><chord name="Dm"/>their <chord name="Bb"/>flocks by <chord name="F"/>night,<br/><chord name="C"/>All <chord name="F"/>seated <chord name="Gsus4"/>on <chord name="G"/>the <chord name="C"/>ground,<br/><chord name="F"/>The <chord name="Bb"/>angel of <chord name="F"/>the <chord name="C"/>Lord <chord name="Dm"/>came <chord name="A"/>down,<br/><chord name="F"/>And <chord name="C"/>glo<chord name="Dm"/>ry <chord name="Bb"/>shone <chord name="C"/>a<chord name="F"/>round.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>"Fear not!" said <chord name="C"/>he— <chord name="Dm"/>for <chord name="Bb"/>mighty <chord name="F"/>dread<br/><chord name="C"/>Had <chord name="F"/>seized their <chord name="Gsus4"/>trou<chord name="G"/>bled <chord name="C"/>mind—<br/><chord name="F"/>"Glad <chord name="Bb"/>tidings of <chord name="F"/>great <chord name="C"/>joy <chord name="Dm"/>I <chord name="A"/>bring,<br/><chord name="F"/>To <chord name="C"/>you <chord name="Dm"/>and <chord name="Bb"/>all <chord name="C"/>man<chord name="F"/>kind.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>"To you, in <chord name="C"/>Da<chord name="Dm"/>vid's <chord name="Bb"/>town this <chord name="F"/>day,<br/><chord name="C"/>Is <chord name="F"/>born of <chord name="Gsus4"/>Da<chord name="G"/>vid's <chord name="C"/>line,<br/><chord name="F"/>The <chord name="Bb"/>Savior who <chord name="F"/>is <chord name="C"/>Christ <chord name="Dm"/>the <chord name="A"/>Lord;<br/><chord name="F"/>And <chord name="C"/>this <chord name="Dm"/>shall <chord name="Bb"/>be <chord name="C"/>the <chord name="F"/>sign:</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>"The heavenly <chord name="C"/>Babe <chord name="Dm"/>you <chord name="Bb"/>there shall <chord name="F"/>find<br/><chord name="C"/>To <chord name="F"/>human <chord name="Gsus4"/>view <chord name="G"/>dis<chord name="C"/>played,<br/><chord name="F"/>All <chord name="Bb"/>meanly wrapped <chord name="F"/>in <chord name="C"/>swath<chord name="Dm"/>ing <chord name="A"/>bands,<br/><chord name="F"/>And <chord name="C"/>in <chord name="Dm"/>a <chord name="Bb"/>man<chord name="C"/>ger <chord name="F"/>laid."</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="F"/>Thus spake the <chord name="C"/>ser<chord name="Dm"/>aph; <chord name="Bb"/>and forth<chord name="F"/>with<br/><chord name="C"/>Ap<chord name="F"/>peared a <chord name="Gsus4"/>shin<chord name="G"/>ing <chord name="C"/>throng<br/><chord name="F"/>Of <chord name="Bb"/>angels prais<chord name="F"/>ing <chord name="C"/>God <chord name="Dm"/>on <chord name="A"/>high,<br/><chord name="F"/>Who <chord name="C"/>thus <chord name="Dm"/>ad<chord name="Bb"/>dressed <chord name="C"/>their <chord name="F"/>song:</lines>
+    </verse>
+    <verse name="v6">
+      <lines><chord name="F"/>"All glory <chord name="C"/>be <chord name="Dm"/>to <chord name="Bb"/>God on <chord name="F"/>high,<br/><chord name="C"/>And <chord name="F"/>to the <chord name="Gsus4"/>earth <chord name="G"/>be <chord name="C"/>peace;<br/><chord name="F"/>Good <chord name="Bb"/>will henceforth <chord name="F"/>from <chord name="C"/>heaven <chord name="Dm"/>to <chord name="A"/>men,<br/><chord name="F"/>Be<chord name="C"/>gin <chord name="Dm"/>and <chord name="Bb"/>nev<chord name="C"/>er <chord name="F"/>cease!"</lines>
+    </verse>
+  </lyrics>
+</song>

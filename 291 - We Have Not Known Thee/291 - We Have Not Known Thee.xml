@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>We Have Not Known Thee</title>
+    </titles>
+    <authors>
+      <author type="words">Thomas B. Pollock</author>
+      <author type="music">Joseph Barnby</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Db</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="291"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Thomas B. Pollock, 1889 (1836-1896)</comment>
+      <comment>Music: Joseph Barnby, 1871 (1838-1896)</comment>
+      <comment>Tune: ST. CHRYSOSTOM</comment>
+      <comment>Meter: 8.8.8.8.8.8.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>We have not <chord name="Gbmaj7"/>known <chord name="Gb"/>Thee <chord name="Db/Ab"/>as <chord name="Ab"/>we <chord name="Db"/>ought,<br/><chord name="Fm"/>Nor learned <chord name="Fm7"/>Thy <chord name="Bbm7"/>wisdom, <chord name="Fm/C"/>grace, <chord name="C7"/>and <chord name="Fm"/>power;<br/><chord name="Ab7/Eb"/>The <chord name="Ebm7"/>things <chord name="Ab7"/>of <chord name="Db"/>earth have filled <chord name="Db7/F"/>our <chord name="Gb"/>thought,<br/>And <chord name="Bb"/>trifles <chord name="Ebsus4"/>of <chord name="Ebm"/>the passing <chord name="Ab7"/>hour.<br/><chord name="Bbm"/>Lord, give us <chord name="Abm"/>light Thy <chord name="Db7"/>truth to <chord name="Gb"/>see,<br/>And <chord name="Db/F"/>make <chord name="Ab7/Eb"/>us <chord name="Db"/>wise in <chord name="Gb"/>knowing <chord name="Db"/>Thee.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>We have not <chord name="Gbmaj7"/>feared <chord name="Gb"/>Thee <chord name="Db/Ab"/>as <chord name="Ab"/>we <chord name="Db"/>ought,<br/><chord name="Fm"/>Nor bowed <chord name="Fm7"/>be<chord name="Bbm7"/>neath Thine <chord name="Fm/C"/>aw<chord name="C7"/>ful <chord name="Fm"/>eye,<br/><chord name="Ab7/Eb"/>Nor <chord name="Ebm7"/>guard<chord name="Ab7"/>ed <chord name="Db"/>deed, and word, <chord name="Db7/F"/>and <chord name="Gb"/>thought,<br/>Re<chord name="Bb"/>member<chord name="Ebsus4"/>ing <chord name="Ebm"/>that God was <chord name="Ab7"/>nigh.<br/><chord name="Bbm"/>Lord, give us <chord name="Abm"/>faith to <chord name="Db7"/>know Thee <chord name="Gb"/>near,<br/>And <chord name="Db/F"/>grant <chord name="Ab7/Eb"/>the <chord name="Db"/>grace of <chord name="Gb"/>holy <chord name="Db"/>fear.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>We have not <chord name="Gbmaj7"/>loved <chord name="Gb"/>Thee <chord name="Db/Ab"/>as <chord name="Ab"/>we <chord name="Db"/>ought,<br/><chord name="Fm"/>Nor cared <chord name="Fm7"/>that <chord name="Bbm7"/>we are <chord name="Fm/C"/>loved <chord name="C7"/>by <chord name="Fm"/>Thee;<br/><chord name="Ab7/Eb"/>Thy <chord name="Ebm7"/>pres<chord name="Ab7"/>ence <chord name="Db"/>we have cold<chord name="Db7/F"/>ly <chord name="Gb"/>sought,<br/>And <chord name="Bb"/>feebly <chord name="Ebsus4"/>longed <chord name="Ebm"/>Thy face to <chord name="Ab7"/>see.<br/><chord name="Bbm"/>Lord, give a <chord name="Abm"/>pure and <chord name="Db7"/>loving <chord name="Gb"/>heart<br/>To <chord name="Db/F"/>feel <chord name="Ab7/Eb"/>and <chord name="Db"/>own the <chord name="Gb"/>love Thou <chord name="Db"/>art.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>We have not <chord name="Gbmaj7"/>served <chord name="Gb"/>Thee <chord name="Db/Ab"/>as <chord name="Ab"/>we <chord name="Db"/>ought;<br/><chord name="Fm"/>Alas! <chord name="Fm7"/>the <chord name="Bbm7"/>duties <chord name="Fm/C"/>left <chord name="C7"/>un<chord name="Fm"/>done,<br/><chord name="Ab7/Eb"/>The <chord name="Ebm7"/>work <chord name="Ab7"/>with <chord name="Db"/>little fer<chord name="Db7/F"/>vor <chord name="Gb"/>wrought,<br/>The <chord name="Bb"/>battles <chord name="Ebsus4"/>lost, <chord name="Ebm"/>or scarcely <chord name="Ab7"/>won!<br/><chord name="Bbm"/>Lord, give the <chord name="Abm"/>zeal, and <chord name="Db7"/>give the <chord name="Gb"/>might,<br/>For <chord name="Db/F"/>Thee <chord name="Ab7/Eb"/>to <chord name="Db"/>toil, for <chord name="Gb"/>Thee to <chord name="Db"/>fight.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="Db"/>When shall we <chord name="Gbmaj7"/>know <chord name="Gb"/>Thee <chord name="Db/Ab"/>as <chord name="Ab"/>we <chord name="Db"/>ought,<br/><chord name="Fm"/>And fear, <chord name="Fm7"/>and <chord name="Bbm7"/>love, and <chord name="Fm/C"/>serve <chord name="C7"/>a<chord name="Fm"/>right!<br/><chord name="Ab7/Eb"/>When <chord name="Ebm7"/>shall <chord name="Ab7"/>we, <chord name="Db"/>out of tri<chord name="Db7/F"/>al <chord name="Gb"/>brought,<br/>Be <chord name="Bb"/>perfect <chord name="Ebsus4"/>in <chord name="Ebm"/>the land of <chord name="Ab7"/>light!<br/><chord name="Bbm"/>Lord, may we <chord name="Abm"/>day by <chord name="Db7"/>day pre<chord name="Gb"/>pare<br/>To <chord name="Db/F"/>see <chord name="Ab7/Eb"/>Thy <chord name="Db"/>face, and <chord name="Gb"/>serve Thee <chord name="Db"/>there.</lines>
+    </verse>
+  </lyrics>
+</song>

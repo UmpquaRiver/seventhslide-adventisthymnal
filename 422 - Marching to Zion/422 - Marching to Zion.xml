@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Marching to Zion</title>
+    </titles>
+    <authors>
+      <author type="words">Isaac Watts</author>
+      <author type="music">Robert Lowry</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="422"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Isaac Watts, 1707 (1674-1748)</comment>
+      <comment>Music: Robert Lowry, 1867 (1826-1899)</comment>
+      <comment>Meter: S.M. Ref.</comment>
+      <comment>Time signature: 6/8</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Come, we that <chord name="C7"/>love the <chord name="F"/>Lord,<br/>And let our joys be <chord name="C"/>known;<br/>Join <chord name="F"/>in a song with <chord name="Bb"/>sweet accord,<br/>Join <chord name="C"/>in a song with <chord name="G7"/>sweet ac<chord name="C"/>cord,<br/>And <chord name="F"/>thus <chord name="C"/>sur<chord name="F"/>round the <chord name="Gm/Bb"/>throne,<br/>And <chord name="F/C"/>thus sur<chord name="C7"/>round the <chord name="F"/>throne.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="F"/>We're marching to Zion,<br/>Beautiful, beautiful <chord name="C"/>Zion;<br/>We're <chord name="F"/>marching upward to <chord name="Bb"/>Zion,<br/>The <chord name="F/C"/>beautiful <chord name="C7"/>city of <chord name="F"/>God.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Let those re<chord name="C7"/>fuse to <chord name="F"/>sing<br/>Who never knew our <chord name="C"/>God;<br/>But <chord name="F"/>children of the <chord name="Bb"/>heavenly King,<br/>But <chord name="C"/>children of the <chord name="G7"/>heavenly <chord name="C"/>King,<br/>May <chord name="F"/>speak <chord name="C"/>their <chord name="F"/>joys a<chord name="Gm/Bb"/>broad,<br/>May <chord name="F/C"/>speak their <chord name="C7"/>joys a<chord name="F"/>broad.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>The hill of <chord name="C7"/>Zion <chord name="F"/>yields<br/>A thousand sacred <chord name="C"/>sweets,<br/>Be<chord name="F"/>fore we reach the <chord name="Bb"/>heavenly fields,<br/>Be<chord name="C"/>fore we reach the <chord name="G7"/>heavenly <chord name="C"/>fields,<br/>Or <chord name="F"/>walk <chord name="C"/>the <chord name="F"/>golden <chord name="Gm/Bb"/>streets,<br/>Or <chord name="F/C"/>walk the <chord name="C7"/>golden <chord name="F"/>streets.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Then let our <chord name="C7"/>songs a<chord name="F"/>bound,<br/>And every tear be <chord name="C"/>dry;<br/>We're <chord name="F"/>marching through Im<chord name="Bb"/>manuel's ground,<br/>We're <chord name="C"/>marching through Im<chord name="G7"/>manuel's <chord name="C"/>ground,<br/>To <chord name="F"/>fair<chord name="C"/>er <chord name="F"/>worlds on <chord name="Gm/Bb"/>high,<br/>To <chord name="F/C"/>fairer <chord name="C7"/>worlds on <chord name="F"/>high.</lines>
+    </verse>
+  </lyrics>
+</song>

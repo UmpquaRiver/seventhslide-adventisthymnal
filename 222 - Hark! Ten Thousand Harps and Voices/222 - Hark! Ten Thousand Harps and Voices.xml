@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Hark! Ten Thousand Harps and Voices</title>
+    </titles>
+    <authors>
+      <author type="words">Thomas Kelly</author>
+      <author type="music">Lowell Mason</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="222"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Thomas Kelly (1769-1854)</comment>
+      <comment>Music: Lowell Mason (1792-1872)</comment>
+      <comment>Tune: HARWELL</comment>
+      <comment>Meter: 8.7.8.7.7.7.8.6.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Hark! ten thousand harps and <chord name="C"/>voices<br/>Sound the <chord name="F"/>note of <chord name="F/C"/>praise <chord name="C7"/>a<chord name="F"/>bove;<br/>Jesus reigns, and heaven re<chord name="C"/>joices,<br/>Jesus <chord name="F"/>reigns, the <chord name="F/C"/>God <chord name="C7"/>of <chord name="F"/>love:<br/><chord name="C7"/>See, He sits on yonder throne;<chord name="F"/><br/>Jesus rules the world alone.<br/>Alleluia! Alle<chord name="C"/>luia! Alle<chord name="F"/>luia! <chord name="F/C"/>A<chord name="C7"/><chord name="F"/>men.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>King of glory, reign for<chord name="C"/>ever,<br/>Thine an <chord name="F"/>ever<chord name="F/C"/>last<chord name="C7"/>ing <chord name="F"/>crown;<br/>Nothing from Thy love shall <chord name="C"/>sever<br/>Those whom <chord name="F"/>Thou hast <chord name="F/C"/>made <chord name="C7"/>Thine <chord name="F"/>own:<br/><chord name="C7"/>Happy objects of Thy grace,<chord name="F"/><br/>Destined to behold Thy face.<br/>Alleluia! Alle<chord name="C"/>luia! Alle<chord name="F"/>luia! <chord name="F/C"/>A<chord name="C7"/><chord name="F"/>men.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Savior, hasten Thine ap<chord name="C"/>pearing;<br/>Bring, O <chord name="F"/>bring the <chord name="F/C"/>glo<chord name="C7"/>rious <chord name="F"/>day,<br/>When, the awful summons <chord name="C"/>hearing,<br/>Heaven and <chord name="F"/>earth shall <chord name="F/C"/>pass <chord name="C7"/>a<chord name="F"/>way:<br/><chord name="C7"/>Then, with golden harps we'll sing,<chord name="F"/><br/>"Glory, glory to our King!"<br/>Alleluia! Alle<chord name="C"/>luia! Alle<chord name="F"/>luia! <chord name="F/C"/>A<chord name="C7"/><chord name="F"/>men.</lines>
+    </verse>
+  </lyrics>
+</song>

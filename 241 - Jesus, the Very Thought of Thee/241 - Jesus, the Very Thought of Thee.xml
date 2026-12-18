@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jesus, the Very Thought of Thee</title>
+    </titles>
+    <authors>
+      <author type="words">Bernard of Clairvaux</author>
+      <author type="translation" lang="en">Edward Caswall</author>
+      <author type="music">John B. Dykes</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">88</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="241"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Attrib. to Bernard of Clairvaux (1091-1153); Tr. by Edward Caswall, 1849 (1814-1878)</comment>
+      <comment>Music: John B. Dykes, 1866 (1823-1876)</comment>
+      <comment>Tune: ST. AGNES</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Jesus, the <chord name="Am/C"/>ver<chord name="E/B"/>y <chord name="Am"/>thought <chord name="D"/>of <chord name="G"/>Thee,<br/><chord name="D7/A"/>With <chord name="G"/>sweet<chord name="D/F#"/>ness <chord name="G"/>fills <chord name="A7/E"/>my <chord name="D"/>breast;<br/><chord name="Am"/>But sweeter far <chord name="A7"/>Thy <chord name="D"/>face to see,<chord name="D7/C"/><br/><chord name="G/B"/>And <chord name="C"/>in Thy <chord name="G/D"/>pres<chord name="D7"/>ence <chord name="G"/>rest.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>No voice can <chord name="Am/C"/>sing, <chord name="E/B"/>no <chord name="Am"/>heart <chord name="D"/>can <chord name="G"/>frame,<br/><chord name="D7/A"/>Nor <chord name="G"/>can <chord name="D/F#"/>the <chord name="G"/>mem<chord name="A7/E"/>ory <chord name="D"/>find<br/><chord name="Am"/>A sweeter sound <chord name="A7"/>than <chord name="D"/>Jesus' name,<chord name="D7/C"/><br/><chord name="G/B"/>The <chord name="C"/>Savior <chord name="G/D"/>of <chord name="D7"/>man<chord name="G"/>kind.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>O hope of <chord name="Am/C"/>ev<chord name="E/B"/>ery <chord name="Am"/>con<chord name="D"/>trite <chord name="G"/>heart!<br/><chord name="D7/A"/>O <chord name="G"/>joy <chord name="D/F#"/>of <chord name="G"/>all <chord name="A7/E"/>the <chord name="D"/>meek,<br/><chord name="Am"/>To those who fall, <chord name="A7"/>how <chord name="D"/>kind Thou art!<chord name="D7/C"/><br/><chord name="G/B"/>How <chord name="C"/>good to <chord name="G/D"/>those <chord name="D7"/>who <chord name="G"/>seek!</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>But what to <chord name="Am/C"/>those <chord name="E/B"/>who <chord name="Am"/>find? <chord name="D"/>Ah! <chord name="G"/>this<br/><chord name="D7/A"/>Nor <chord name="G"/>tongue <chord name="D/F#"/>nor <chord name="G"/>pen <chord name="A7/E"/>can <chord name="D"/>show:<br/><chord name="Am"/>The love of Je<chord name="A7"/>sus— <chord name="D"/>what it is,<chord name="D7/C"/><br/><chord name="G/B"/>None <chord name="C"/>but His <chord name="G/D"/>loved <chord name="D7"/>ones <chord name="G"/>know.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="G"/>Jesus, our <chord name="Am/C"/>on<chord name="E/B"/>ly <chord name="Am"/>joy <chord name="D"/>be <chord name="G"/>Thou,<br/><chord name="D7/A"/>As <chord name="G"/>Thou <chord name="D/F#"/>our <chord name="G"/>prize <chord name="A7/E"/>wilt <chord name="D"/>be;<br/><chord name="Am"/>In Thee be all <chord name="A7"/>our <chord name="D"/>glory now,<chord name="D7/C"/><br/><chord name="G/B"/>And <chord name="C"/>through e<chord name="G/D"/>ter<chord name="D7"/>ni<chord name="G"/>ty.</lines>
+    </verse>
+  </lyrics>
+</song>

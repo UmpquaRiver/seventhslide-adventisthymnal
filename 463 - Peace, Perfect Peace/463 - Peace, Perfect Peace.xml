@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Peace, Perfect Peace</title>
+    </titles>
+    <authors>
+      <author type="words">Edward H. Bickersteth</author>
+      <author type="music">George T. Caldbeck</author>
+      <author type="music">Charles J. Vincent</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">80</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="463"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Edward H. Bickersteth, 1875 (1825-1906)</comment>
+      <comment>Music: George T. Caldbeck (1852-1918); Arr. by Charles J. Vincent, 1877 (1852-1934)</comment>
+      <comment>Tune: PAX TECUM</comment>
+      <comment>Meter: 10.10.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>Peace, <chord name="F7"/>perfect <chord name="Bb"/>peace,<br/>in <chord name="Eb"/>this <chord name="Cm"/>dark <chord name="F7/A"/>world of <chord name="Bbsus4"/>sin?<chord name="Bb"/><br/><chord name="Bb7/Ab"/>The <chord name="Eb/G"/>blood <chord name="C7b5/Gb"/>of <chord name="Bb/F"/>Je<chord name="F7/Eb"/>sus <chord name="Bb/D"/>whis<chord name="Eb"/>pers <chord name="Bb/F"/>peace <chord name="F7"/>with<chord name="Bb"/>in.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>Peace, <chord name="F7"/>perfect <chord name="Bb"/>peace,<br/>by <chord name="Eb"/>throng<chord name="Cm"/>ing <chord name="F7/A"/>duties <chord name="Bbsus4"/>pressed?<chord name="Bb"/><br/><chord name="Bb7/Ab"/>To <chord name="Eb/G"/>do <chord name="C7b5/Gb"/>the <chord name="Bb/F"/>will <chord name="F7/Eb"/>of <chord name="Bb/D"/>Je<chord name="Eb"/>sus: <chord name="Bb/F"/>this <chord name="F7"/>is <chord name="Bb"/>rest.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>Peace, <chord name="F7"/>perfect <chord name="Bb"/>peace,<br/>with <chord name="Eb"/>loved <chord name="Cm"/>ones <chord name="F7/A"/>far a<chord name="Bbsus4"/>way?<chord name="Bb"/><br/><chord name="Bb7/Ab"/>In <chord name="Eb/G"/>Je<chord name="C7b5/Gb"/>sus' <chord name="Bb/F"/>keep<chord name="F7/Eb"/>ing <chord name="Bb/D"/>we <chord name="Eb"/>are <chord name="Bb/F"/>safe, <chord name="F7"/>and <chord name="Bb"/>they.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Bb"/>Peace, <chord name="F7"/>perfect <chord name="Bb"/>peace,<br/>our <chord name="Eb"/>fu<chord name="Cm"/>ture <chord name="F7/A"/>all un<chord name="Bbsus4"/>known?<chord name="Bb"/><br/><chord name="Bb7/Ab"/>Je<chord name="Eb/G"/>sus <chord name="C7b5/Gb"/>we <chord name="Bb/F"/>know, <chord name="F7/Eb"/>and <chord name="Bb/D"/>He <chord name="Eb"/>is <chord name="Bb/F"/>on <chord name="F7"/>the <chord name="Bb"/>throne.</lines>
+    </verse>
+  </lyrics>
+</song>

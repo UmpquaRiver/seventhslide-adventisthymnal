@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Sevenfold Amen</title>
+    </titles>
+    <authors>
+      <author type="music">John Stainer</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">66</tempo>
+    <key>Ab</key>
+    <verseOrder>v1</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="664"/>
+    </songbooks>
+    <comments>
+      <comment>Music: John Stainer (1840-1901)</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>A<chord name="Ab/C"/>men, <chord name="Bbm7"/>A<chord name="Eb7/Bb"/>men, <chord name="Ab"/>A<chord name="Bbm"/><chord name="Ab/C"/><chord name="Db"/><chord name="Ebsus4"/>men, <chord name="Ebm"/>A<chord name="Eb7/Bb"/><chord name="Db"/><chord name="Bbm"/><chord name="Ab/C"/><chord name="Eb7"/>men, A<chord name="Ab/Eb"/><chord name="Eb7"/>men, <chord name="Fm"/>A<chord name="Eb7/Bb"/><chord name="Bbm7/Ab"/><chord name="Eb7/G"/>men,<chord name="Ab"/> <chord name="Ebsus4"/>A<chord name="Eb7"/><chord name="Ab"/>men.</lines>
+    </verse>
+  </lyrics>
+</song>

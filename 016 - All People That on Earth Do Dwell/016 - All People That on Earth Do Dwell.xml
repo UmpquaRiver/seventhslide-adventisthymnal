@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>All People That on Earth Do Dwell</title>
+    </titles>
+    <authors>
+      <author type="words">William Kethe</author>
+      <author type="music">Louis Bourgeois</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="16"/>
+    </songbooks>
+    <comments>
+      <comment>Words: William Kethe (? -c. 1593)</comment>
+      <comment>Music: Louis Bourgeois, 1551 (c. 1510-1561)</comment>
+      <comment>Tune: OLD HUNDREDTH</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>All peo<chord name="D"/>ple <chord name="Em"/>that <chord name="Bm"/>on <chord name="Em"/>earth <chord name="D"/>do <chord name="G"/>dwell,<br/>Sing <chord name="Em"/>to <chord name="G/B"/>the <chord name="D"/>Lord <chord name="Em"/>with <chord name="C"/>cheer<chord name="G"/>ful <chord name="D"/>voice;<br/><chord name="G"/>Him <chord name="D/F#"/>serve <chord name="G"/>with <chord name="D"/>mirth, <chord name="G/B"/>His <chord name="C"/>praise <chord name="D7/A"/>forth <chord name="G"/>tell,<br/><chord name="Bm"/>Come <chord name="Em"/>ye be<chord name="Am/C"/>fore Him <chord name="G/B"/>and <chord name="Dsus4"/>re<chord name="D"/><chord name="G"/>joice.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Know that <chord name="D"/>the <chord name="Em"/>Lord <chord name="Bm"/>is <chord name="Em"/>God <chord name="D"/>in<chord name="G"/>deed;<br/>With<chord name="Em"/>out <chord name="G/B"/>our <chord name="D"/>aid <chord name="Em"/>He <chord name="C"/>did <chord name="G"/>us <chord name="D"/>make;<br/><chord name="G"/>We <chord name="D/F#"/>are <chord name="G"/>His <chord name="D"/>folk, <chord name="G/B"/>He <chord name="C"/>doth <chord name="D7/A"/>us <chord name="G"/>feed,<br/><chord name="Bm"/>And <chord name="Em"/>for His <chord name="Am/C"/>sheep He <chord name="G/B"/>doth <chord name="Dsus4"/>us<chord name="D"/> <chord name="G"/>take.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>O en<chord name="D"/>ter <chord name="Em"/>then <chord name="Bm"/>His <chord name="Em"/>gates <chord name="D"/>with <chord name="G"/>praise,<br/>Ap<chord name="Em"/>proach <chord name="G/B"/>with <chord name="D"/>joy <chord name="Em"/>His <chord name="C"/>courts <chord name="G"/>un<chord name="D"/>to;<br/><chord name="G"/>Praise, <chord name="D/F#"/>laud, <chord name="G"/>and <chord name="D"/>bless <chord name="G/B"/>His <chord name="C"/>name <chord name="D7/A"/>al<chord name="G"/>ways,<br/><chord name="Bm"/>For <chord name="Em"/>it is <chord name="Am/C"/>seemly <chord name="G/B"/>so <chord name="Dsus4"/>to<chord name="D"/> <chord name="G"/>do.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>For why <chord name="D"/>the <chord name="Em"/>Lord <chord name="Bm"/>our <chord name="Em"/>God <chord name="D"/>is <chord name="G"/>good,<br/>His <chord name="Em"/>mer<chord name="G/B"/>cy <chord name="D"/>is <chord name="Em"/>for<chord name="C"/>ev<chord name="G"/>er <chord name="D"/>sure;<br/><chord name="G"/>His <chord name="D/F#"/>truth <chord name="G"/>at <chord name="D"/>all <chord name="G/B"/>times <chord name="C"/>firm<chord name="D7/A"/>ly <chord name="G"/>stood,<br/><chord name="Bm"/>And <chord name="Em"/>shall from <chord name="Am/C"/>age to <chord name="G/B"/>age <chord name="Dsus4"/>en<chord name="D"/><chord name="G"/>dure.</lines>
+    </verse>
+  </lyrics>
+</song>

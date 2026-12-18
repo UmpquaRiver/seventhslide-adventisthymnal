@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Come, Ye Thankful People, Come</title>
+    </titles>
+    <authors>
+      <author type="words">Henry Alford</author>
+      <author type="music">George J. Elvey</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="557"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Henry Alford, 1844 (1810-1871)</comment>
+      <comment>Music: ST. GEORGE'S, WINDSOR 7.7.7.7.D.; George J. Elvey, 1858 (1816-1893)</comment>
+      <comment>Tune: ST. GEORGE'S, WINDSOR</comment>
+      <comment>Meter: 7.7.7.7.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Come, ye <chord name="C/E"/>thank<chord name="F"/>ful <chord name="Dm"/>peo<chord name="C"/>ple, <chord name="F"/>come,<br/>Raise the <chord name="C/E"/>song <chord name="F"/>of <chord name="Dm"/>har<chord name="Gm/Bb"/>vest <chord name="A"/>home!<br/><chord name="Dm"/>All is <chord name="Gm"/>safely <chord name="C"/>gathered <chord name="F"/>in,<br/>Ere <chord name="G7/D"/>the <chord name="C/E"/>win<chord name="Dm/F"/>ter <chord name="C/G"/>storms <chord name="G"/>be<chord name="C"/>gin;<br/>God, our Mak<chord name="C7/Bb"/>er, <chord name="F/A"/>doth <chord name="Gm7"/>pro<chord name="F"/>vide<br/>For our wants <chord name="F7/Eb"/>to <chord name="Bb/D"/>be <chord name="Cm7"/>sup<chord name="Bb"/>plied;<br/><chord name="D/F#"/>Come to <chord name="Gm"/>God's own <chord name="C/E"/>temple, <chord name="F"/>come;<br/><chord name="Bb/D"/>Raise the <chord name="F/A"/>song <chord name="Dm"/>of <chord name="F/C"/>har<chord name="C"/>vest <chord name="F"/>home!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>We our<chord name="C/E"/>selves <chord name="F"/>are <chord name="Dm"/>God's <chord name="C"/>own <chord name="F"/>field,<br/>Fruit un<chord name="C/E"/>to <chord name="F"/>His <chord name="Dm"/>praise <chord name="Gm/Bb"/>to <chord name="A"/>yield;<br/><chord name="Dm"/>Wheat and <chord name="Gm"/>tares to<chord name="C"/>gether <chord name="F"/>sown,<br/>Un<chord name="G7/D"/>to <chord name="C/E"/>joy <chord name="Dm/F"/>or <chord name="C/G"/>sor<chord name="G"/>row <chord name="C"/>grown;<br/>First the blade <chord name="C7/Bb"/>and <chord name="F/A"/>then <chord name="Gm7"/>the <chord name="F"/>ear,<br/>Then the full <chord name="F7/Eb"/>corn <chord name="Bb/D"/>shall <chord name="Cm7"/>ap<chord name="Bb"/>pear;<br/><chord name="D/F#"/>Grant, O <chord name="Gm"/>harvest <chord name="C/E"/>Lord, that <chord name="F"/>we<br/><chord name="Bb/D"/>Wholesome <chord name="F/A"/>grain <chord name="Dm"/>and <chord name="F/C"/>pure <chord name="C"/>may <chord name="F"/>be.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>For the <chord name="C/E"/>Lord <chord name="F"/>our <chord name="Dm"/>God <chord name="C"/>shall <chord name="F"/>come,<br/>And shall <chord name="C/E"/>take <chord name="F"/>His <chord name="Dm"/>har<chord name="Gm/Bb"/>vest <chord name="A"/>home;<br/><chord name="Dm"/>From His <chord name="Gm"/>field shall <chord name="C"/>purge a<chord name="F"/>way<br/>All <chord name="G7/D"/>that <chord name="C/E"/>doth <chord name="Dm/F"/>of<chord name="C/G"/>fend, <chord name="G"/>that <chord name="C"/>day;<br/>Give His an<chord name="C7/Bb"/>gels <chord name="F/A"/>charge <chord name="Gm7"/>at <chord name="F"/>last<br/>In the fire <chord name="F7/Eb"/>the <chord name="Bb/D"/>tares <chord name="Cm7"/>to <chord name="Bb"/>cast,<br/><chord name="D/F#"/>But the <chord name="Gm"/>fruitful <chord name="C/E"/>ears to <chord name="F"/>store<br/><chord name="Bb/D"/>In His <chord name="F/A"/>gar<chord name="Dm"/>ner <chord name="F/C"/>ev<chord name="C"/>er<chord name="F"/>more.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Then, thou <chord name="C/E"/>church <chord name="F"/>tri<chord name="Dm"/>um<chord name="C"/>phant, <chord name="F"/>come,<br/>Raise the <chord name="C/E"/>song <chord name="F"/>of <chord name="Dm"/>har<chord name="Gm/Bb"/>vest <chord name="A"/>home;<br/><chord name="Dm"/>All are <chord name="Gm"/>safely <chord name="C"/>gathered <chord name="F"/>in,<br/>Free <chord name="G7/D"/>from <chord name="C/E"/>sor<chord name="Dm/F"/>row, <chord name="C/G"/>free <chord name="G"/>from <chord name="C"/>sin;<br/>There forev<chord name="C7/Bb"/>er <chord name="F/A"/>pu<chord name="Gm7"/>ri<chord name="F"/>fied<br/>In God's gar<chord name="F7/Eb"/>ner <chord name="Bb/D"/>to <chord name="Cm7"/>a<chord name="Bb"/>bide;<br/><chord name="D/F#"/>Come, ten <chord name="Gm"/>thousand <chord name="C/E"/>angels, <chord name="F"/>come,<br/><chord name="Bb/D"/>Raise the <chord name="F/A"/>glo<chord name="Dm"/>rious <chord name="F/C"/>har<chord name="C"/>vest <chord name="F"/>home!</lines>
+    </verse>
+  </lyrics>
+</song>

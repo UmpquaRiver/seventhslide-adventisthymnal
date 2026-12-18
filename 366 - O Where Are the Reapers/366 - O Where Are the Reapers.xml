@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O Where Are the Reapers?</title>
+    </titles>
+    <authors>
+      <author type="words">Eben E. Rexford</author>
+      <author type="music">George F. Root</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="366"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Eben E. Rexford (1848-1916)</comment>
+      <comment>Music: George F. Root (1820-1895)</comment>
+      <comment>Meter: 10.10.10.10. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>O where are the reapers that garner in<br/>The <chord name="D"/>sheaves of the good from<chord name="D7"/> the <chord name="G"/>fields <chord name="C"/>of <chord name="G"/>sin?<br/>With sickles of truth must the <chord name="C"/>work be done,<br/>And <chord name="G/B"/>no one may rest <chord name="Am/C"/>till the <chord name="G/D"/>"har<chord name="D7"/>vest <chord name="G"/>home."</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="G"/>Where are the reapers? O who <chord name="D"/>will <chord name="G"/>come<br/>And <chord name="D7"/>share in the <chord name="G"/>glory of the <chord name="D"/>"harvest home"?<br/>O <chord name="G"/>who will help us to <chord name="C"/>garner in<br/>The <chord name="G/B"/>sheaves of good <chord name="Am/C"/>from the <chord name="G/D"/>fields <chord name="D7"/>of <chord name="G"/>sin?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>The fields all are ripening, and far and wide<br/>The <chord name="D"/>world now is waiting<chord name="D7"/> the <chord name="G"/>har<chord name="C"/>vest <chord name="G"/>tide:<br/>But reapers are few, and the <chord name="C"/>work is great,<br/>And <chord name="G/B"/>much will be lost <chord name="Am/C"/>should the <chord name="G/D"/>har<chord name="D7"/>vest <chord name="G"/>wait.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>So come with your sickles, ye sons of men,<br/>And <chord name="D"/>gather together<chord name="D7"/> the <chord name="G"/>gold<chord name="C"/>en <chord name="G"/>grain;<br/>Toil on till the Lord of the <chord name="C"/>harvest come,<br/>Then <chord name="G/B"/>share ye His joy <chord name="Am/C"/>in the <chord name="G/D"/>"har<chord name="D7"/>vest <chord name="G"/>home."</lines>
+    </verse>
+  </lyrics>
+</song>

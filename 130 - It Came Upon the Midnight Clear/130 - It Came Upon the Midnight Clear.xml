@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>It Came Upon the Midnight Clear</title>
+    </titles>
+    <authors>
+      <author type="words">Edmund H. Sears</author>
+      <author type="music">Richard S. Willis</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>Ab</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="130"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Edmund H. Sears, 1849 (1810-1876)</comment>
+      <comment>Music: Richard S. Willis, 1850 (1819-1900)</comment>
+      <comment>Tune: CAROL</comment>
+      <comment>Meter: C.M.D.</comment>
+      <comment>Time signature: 6/8</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Ab"/>It came up<chord name="Db/Ab"/>on the <chord name="Ab"/>midnight clear,<br/>That <chord name="Db"/>glorious <chord name="Bb7/F"/>song of <chord name="Eb"/>old,<br/>From <chord name="Ab"/>angels <chord name="Db/Ab"/>bending <chord name="Ab"/>near the earth<br/>To <chord name="Db"/>touch their <chord name="Eb7"/>harps of <chord name="Ab"/>gold:<br/>"Peace <chord name="C"/>on the earth, good <chord name="Fm/Ab"/>will to men,<br/>From <chord name="Eb/Bb"/>heaven's all<chord name="Bb7"/>-gracious <chord name="Eb"/>King;"<br/>The <chord name="Ab"/>world in <chord name="Db/Ab"/>solemn <chord name="Ab"/>stillness lay,<br/>To <chord name="Db"/>hear the <chord name="Eb7"/>angels <chord name="Ab"/>sing.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Ab"/>Still through the <chord name="Db/Ab"/>cloven <chord name="Ab"/>skies they come,<br/>With <chord name="Db"/>peaceful <chord name="Bb7/F"/>wings un<chord name="Eb"/>furled,<br/>And <chord name="Ab"/>still their <chord name="Db/Ab"/>heavenly <chord name="Ab"/>music floats<br/>O'er <chord name="Db"/>all the <chord name="Eb7"/>weary <chord name="Ab"/>world;<br/>A<chord name="C"/>bove its sad and <chord name="Fm/Ab"/>lowly plains<br/>They <chord name="Eb/Bb"/>bend on <chord name="Bb7"/>hovering <chord name="Eb"/>wing,<br/>And <chord name="Ab"/>ever <chord name="Db/Ab"/>o'er its <chord name="Ab"/>Babel sounds<br/>The <chord name="Db"/>blessed <chord name="Eb7"/>angels <chord name="Ab"/>sing.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Ab"/>And ye, be<chord name="Db/Ab"/>neath life's <chord name="Ab"/>crushing load,<br/>Whose <chord name="Db"/>forms are <chord name="Bb7/F"/>bending <chord name="Eb"/>low,<br/>Who <chord name="Ab"/>toil a<chord name="Db/Ab"/>long the <chord name="Ab"/>climbing way<br/>With <chord name="Db"/>painful <chord name="Eb7"/>steps and <chord name="Ab"/>slow—<br/>Look <chord name="C"/>now! for glad and <chord name="Fm/Ab"/>golden hours<br/>Come <chord name="Eb/Bb"/>swiftly <chord name="Bb7"/>on the <chord name="Eb"/>wing;<br/>O <chord name="Ab"/>rest be<chord name="Db/Ab"/>side the <chord name="Ab"/>weary road,<br/>And <chord name="Db"/>hear the <chord name="Eb7"/>angels <chord name="Ab"/>sing.</lines>
+    </verse>
+  </lyrics>
+</song>

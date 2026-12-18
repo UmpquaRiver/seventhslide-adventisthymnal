@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>This Is the Day the Lord Hath Made</title>
+    </titles>
+    <authors>
+      <author type="words">Isaac Watts</author>
+      <author type="music">Lucius Chapin</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="681"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Isaac Watts, 1719 (1674-1748)</comment>
+      <comment>Music: TWENTY FOURTH C.M.; Attr. to Lucius Chapin (1760-1842)</comment>
+      <comment>Tune: TWENTY FOURTH</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 3/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>This <chord name="Dm"/>is <chord name="C"/>the <chord name="F"/>day <chord name="C"/>the <chord name="F/A"/>Lord <chord name="Bb"/>hath <chord name="C"/>made;<br/>He<chord name="C7/Bb"/> <chord name="F/A"/>calls <chord name="C7/G"/>the <chord name="F"/>hours <chord name="Bb/D"/>His <chord name="Csus4"/>own.<chord name="C"/><br/><chord name="F/A"/>Let <chord name="Gm7"/>heav'n <chord name="C"/>re<chord name="F"/>joice, <chord name="Bb"/>let <chord name="F/A"/>earth <chord name="Bb"/>be <chord name="C"/>glad,<br/>And <chord name="Dm"/>praise <chord name="Gm/Bb"/>sur<chord name="F/A"/>round <chord name="C"/>the <chord name="F"/>throne.</lines>
+    </verse>
+  </lyrics>
+</song>

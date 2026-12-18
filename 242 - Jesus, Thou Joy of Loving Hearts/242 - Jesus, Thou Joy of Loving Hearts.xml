@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jesus, Thou Joy of Loving Hearts</title>
+    </titles>
+    <authors>
+      <author type="words">Bernard of Clairvaux</author>
+      <author type="translation" lang="en">Ray Palmer</author>
+      <author type="music">Herbert S. Oakley</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="242"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Bernard of Clairvaux (1091-1153); Tr. by Ray Palmer (1808-1887)</comment>
+      <comment>Music: Herbert S. Oakley, 1874 (1830-1903)</comment>
+      <comment>Tune: ABENDS</comment>
+      <comment>Meter: L.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Je<chord name="Am7"/>sus, <chord name="G/B"/>Thou <chord name="C"/>joy <chord name="E/B"/>of <chord name="Am"/>lov<chord name="D7/A"/><chord name="G/B"/>ing <chord name="D"/>hearts!<br/><chord name="D7/C"/>Thou <chord name="G/B"/>fount <chord name="D7/A"/>of <chord name="G"/>life! Thou <chord name="D/A"/>light <chord name="A7"/>of <chord name="D"/>men!<br/><chord name="D7/A"/>From <chord name="G"/>the <chord name="D/F#"/>best <chord name="C/G"/>bliss <chord name="G"/>that <chord name="Am/C"/>earth<chord name="D7"/> <chord name="Em"/>im<chord name="D"/>parts,<chord name="D7/C"/><br/><chord name="G/B"/>We turn unfilled<chord name="G7/B"/> <chord name="C"/>to <chord name="G/D"/>Thee <chord name="D7"/>a<chord name="G"/>gain.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Thy <chord name="Am7"/>truth <chord name="G/B"/>un<chord name="C"/>changed <chord name="E/B"/>has <chord name="Am"/>ev<chord name="D7/A"/><chord name="G/B"/>er <chord name="D"/>stood;<br/><chord name="D7/C"/>Thou <chord name="G/B"/>sav<chord name="D7/A"/>est <chord name="G"/>those that <chord name="D/A"/>on <chord name="A7"/>Thee <chord name="D"/>call;<br/><chord name="D7/A"/>To <chord name="G"/>them <chord name="D/F#"/>that <chord name="C/G"/>seek <chord name="G"/>Thee <chord name="Am/C"/>Thou<chord name="D7"/> <chord name="Em"/>art <chord name="D"/>good,<chord name="D7/C"/><br/><chord name="G/B"/>To them that find<chord name="G7/B"/> <chord name="C"/>Thee, <chord name="G/D"/>all <chord name="D7"/>in <chord name="G"/>all.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>We <chord name="Am7"/>taste <chord name="G/B"/>Thee, <chord name="C"/>O <chord name="E/B"/>Thou <chord name="Am"/>liv<chord name="D7/A"/><chord name="G/B"/>ing <chord name="D"/>Bread,<br/><chord name="D7/C"/>And <chord name="G/B"/>long <chord name="D7/A"/>to <chord name="G"/>feast up<chord name="D/A"/>on <chord name="A7"/>Thee <chord name="D"/>still;<br/><chord name="D7/A"/>We <chord name="G"/>drink <chord name="D/F#"/>of <chord name="C/G"/>Thee, <chord name="G"/>the <chord name="Am/C"/>Foun<chord name="D7"/><chord name="Em"/>tain<chord name="D"/>head,<chord name="D7/C"/><br/><chord name="G/B"/>And thirst our souls<chord name="G7/B"/> <chord name="C"/>from <chord name="G/D"/>Thee <chord name="D7"/>to <chord name="G"/>fill!</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>Our <chord name="Am7"/>rest<chord name="G/B"/>less <chord name="C"/>spir<chord name="E/B"/>its <chord name="Am"/>yearn<chord name="D7/A"/> <chord name="G/B"/>for <chord name="D"/>Thee,<br/><chord name="D7/C"/>Where<chord name="G/B"/>e'er <chord name="D7/A"/>our <chord name="G"/>changeful <chord name="D/A"/>lot <chord name="A7"/>is <chord name="D"/>cast;<br/><chord name="D7/A"/>Glad, <chord name="G"/>when <chord name="D/F#"/>Thy <chord name="C/G"/>gra<chord name="G"/>cious <chord name="Am/C"/>smile<chord name="D7"/> <chord name="Em"/>we <chord name="D"/>see,<chord name="D7/C"/><br/><chord name="G/B"/>Blest, when our faith<chord name="G7/B"/> <chord name="C"/>can <chord name="G/D"/>hold <chord name="D7"/>Thee <chord name="G"/>fast.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="G"/>O <chord name="Am7"/>Je<chord name="G/B"/>sus, <chord name="C"/>ev<chord name="E/B"/>er <chord name="Am"/>with<chord name="D7/A"/> <chord name="G/B"/>us <chord name="D"/>stay;<br/><chord name="D7/C"/>Make <chord name="G/B"/>all <chord name="D7/A"/>our <chord name="G"/>moments <chord name="D/A"/>calm <chord name="A7"/>and <chord name="D"/>bright;<br/><chord name="D7/A"/>Chase <chord name="G"/>the <chord name="D/F#"/>dark <chord name="C/G"/>night <chord name="G"/>of <chord name="Am/C"/>sin<chord name="D7"/> <chord name="Em"/>a<chord name="D"/>way,<chord name="D7/C"/><br/><chord name="G/B"/>Shed o'er the world<chord name="G7/B"/> <chord name="C"/>Thy <chord name="G/D"/>ho<chord name="D7"/>ly <chord name="G"/>light!</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Praise, My Soul, the King of Heaven</title>
+    </titles>
+    <authors>
+      <author type="words">Henry Francis Lyte</author>
+      <author type="music">John Goss</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="4"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Henry Francis Lyte (1793-1847)</comment>
+      <comment>Music: John Goss (1800-1880)</comment>
+      <comment>Tune: LAUDA ANIMA</comment>
+      <comment>Meter: 8.7.8.7.8.7.</comment>
+      <comment>Time signature: 2/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Praise, my <chord name="A7/E"/>soul, the <chord name="D/F#"/>King of <chord name="G"/>heav<chord name="D"/>en;<chord name="F#m/C#"/><br/><chord name="G/B"/>To <chord name="D/A"/>His <chord name="G"/>feet <chord name="A"/>thy <chord name="Bm"/>trib<chord name="Em"/>ute <chord name="A"/>bring;<chord name="A7/G"/><br/><chord name="F#"/>Ran<chord name="F#7/E"/>somed, <chord name="Bm/D"/>healed, <chord name="F#7/C#"/>re<chord name="Bm"/>stored, <chord name="Dm/F"/>for<chord name="E7"/>giv<chord name="G#dim7"/>en,<br/><chord name="A/C#"/>Who <chord name="E"/>like <chord name="A"/>thee <chord name="D/F#"/>His <chord name="Bm/D"/>praise <chord name="E7"/>should <chord name="A7"/>sing?<br/><chord name="Bm"/>Praise Him, <chord name="A7/C#"/>praise Him, <chord name="D"/>alle<chord name="Em"/>luia,<br/><chord name="B7"/>Praise <chord name="D#dim7"/>the <chord name="Em/G"/>ever<chord name="A7"/>lasting <chord name="D"/>King.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Praise Him <chord name="A7/E"/>for His <chord name="D/F#"/>grace and <chord name="G"/>fa<chord name="D"/>vor<br/><chord name="G/B"/>To <chord name="D"/>our <chord name="G"/>fa<chord name="D/F#"/>thers <chord name="Bm"/>in <chord name="Em"/>dis<chord name="A7"/>tress;<br/><chord name="F#7/A#"/>Praise Him, <chord name="Bm"/>still <chord name="F#7/C#"/>the <chord name="Bm/D"/>same <chord name="B7/D#"/>for<chord name="E7"/>ev<chord name="E#dim7"/>er,<br/><chord name="F#m"/>Slow <chord name="E7/G#"/>to <chord name="A"/>chide <chord name="D/F#"/>and <chord name="Bm/D"/>swift <chord name="E7"/>to <chord name="A"/>bless;<br/><chord name="D/F#"/>Praise Him, <chord name="G"/>praise <chord name="A7"/>Him, <chord name="Bm"/>alle<chord name="A7/C#"/>luia,<br/><chord name="Bm/D"/>Glo<chord name="A/E"/>rious <chord name="G"/>in His <chord name="D/A"/>faith<chord name="A"/>ful<chord name="D"/>ness.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Tender<chord name="A7/E"/>ly He <chord name="D/F#"/>shields and <chord name="G"/>spares <chord name="D"/>us;<br/><chord name="G/B"/>Well <chord name="D"/>our <chord name="G"/>fee<chord name="D/F#"/>ble <chord name="Bm"/>frame <chord name="Em"/>He <chord name="A7"/>knows;<br/><chord name="F#7/A#"/>In His <chord name="Bm"/>hands <chord name="F#7/C#"/>He <chord name="Bm/D"/>gent<chord name="B7/D#"/>ly <chord name="E7"/>bears <chord name="E#dim7"/>us,<br/><chord name="F#m"/>Res<chord name="E7/G#"/>cues <chord name="A"/>us <chord name="D/F#"/>from <chord name="Bm/D"/>all <chord name="E7"/>our <chord name="A"/>foes:<br/><chord name="D/F#"/>Praise Him, <chord name="G"/>praise <chord name="A7"/>Him, <chord name="Bm"/>alle<chord name="A7/C#"/>luia,<br/><chord name="Bm/D"/>Wide<chord name="A/E"/>ly <chord name="G"/>as His <chord name="D/A"/>mer<chord name="A"/>cy <chord name="D"/>flows.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Angels, <chord name="F#m"/>help us <chord name="Bm7"/>to a<chord name="Esus4"/>dore<chord name="E"/> <chord name="A"/>Him:<chord name="Bm7"/><br/><chord name="A7/C#"/>Ye <chord name="D"/>be<chord name="G"/>hold <chord name="D/F#"/>Him <chord name="Bm"/>face <chord name="Em"/>to <chord name="A"/>face;<chord name="A7/G"/><br/><chord name="F#"/>Sun and <chord name="F#7/C#"/>moon <chord name="F#7/E"/>bow <chord name="Bm/D"/>down <chord name="F#m/C#"/>be<chord name="Bm7"/>fore <chord name="E"/>Him:<br/><chord name="A/C#"/>Dwell<chord name="E"/>ers <chord name="A"/>all <chord name="D/F#"/>in <chord name="Bm/D"/>time <chord name="E7"/>and <chord name="A"/>space,<chord name="A7/G"/><br/><chord name="D"/>Praise Him, <chord name="G/D"/>praise <chord name="A7/D"/>Him, <chord name="D"/>alle<chord name="G/D"/>lu<chord name="A7/D"/>ia,<br/><chord name="Bm/D"/>Praise <chord name="F#m/C#"/>with <chord name="G/B"/>us <chord name="Em/G"/>the <chord name="D/A"/>God <chord name="A7"/>of <chord name="D"/>grace.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Sing Praise to God</title>
+    </titles>
+    <authors>
+      <author type="words">Johann J. Schutz</author>
+      <author type="translation" lang="en">Frances Elizabeth Cox</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">112</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="29"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Johann J. Schutz, 1675 (1640-1690); Tr. Frances Elizabeth Cox, 1864 (1812-1897)</comment>
+      <comment>Music: Bohemian Brethren's Kirchengesänge, Berlin, 1566</comment>
+      <comment>Tune: MIT FREUDEN ZART</comment>
+      <comment>Meter: 8.7.8.7.8.8.7.</comment>
+      <comment>Time signature: 3/2</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Sing praise to God who <chord name="G"/>reigns a<chord name="D"/>bove,<br/><chord name="B"/>The <chord name="Em"/>God of <chord name="A"/>all <chord name="D/F#"/>cre<chord name="A"/>a<chord name="D"/>tion,<br/>The God of power, the <chord name="G"/>God of <chord name="D"/>love,<br/><chord name="B"/>The <chord name="Em"/>God of <chord name="A"/>our <chord name="D/F#"/>sal<chord name="A"/>va<chord name="D"/>tion;<br/><chord name="Bm"/>With <chord name="F#m/C#"/>heal<chord name="C#7"/>ing <chord name="F#m"/>balm <chord name="Bm"/>my <chord name="A/C#"/>soul <chord name="E"/>He <chord name="A"/>fills,<br/>And <chord name="D/F#"/>every faithless <chord name="Bm"/>mur<chord name="E7"/>mur <chord name="A"/>stills;<br/><chord name="D/F#"/>To<chord name="D7"/> <chord name="G"/>God <chord name="Em"/>all <chord name="A"/>praise <chord name="D/F#"/>and <chord name="A"/>glo<chord name="D"/>ry!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>What God's almighty <chord name="G"/>power hath <chord name="D"/>made<br/><chord name="B"/>His <chord name="Em"/>gracious <chord name="A"/>mer<chord name="D/F#"/>cy <chord name="A"/>keep<chord name="D"/>eth;<br/>By morning glow or <chord name="G"/>evening <chord name="D"/>shade,<br/><chord name="B"/>His <chord name="Em"/>watchful <chord name="A"/>eye <chord name="D/F#"/>ne'er <chord name="A"/>sleep<chord name="D"/>eth,<br/><chord name="Bm"/>With<chord name="F#m/C#"/>in <chord name="C#7"/>the <chord name="F#m"/>king<chord name="Bm"/>dom <chord name="A/C#"/>of <chord name="E"/>His <chord name="A"/>might,<br/>Lo! <chord name="D/F#"/>all is just, and <chord name="Bm"/>all <chord name="E7"/>is <chord name="A"/>right:<br/><chord name="D/F#"/>To<chord name="D7"/> <chord name="G"/>God <chord name="Em"/>all <chord name="A"/>praise <chord name="D/F#"/>and <chord name="A"/>glo<chord name="D"/>ry!</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>The Lord is never <chord name="G"/>far a<chord name="D"/>way,<br/><chord name="B"/>Through<chord name="Em"/>out all <chord name="A"/>grief <chord name="D/F#"/>dis<chord name="A"/>tress<chord name="D"/>ing,<br/>An ever-present <chord name="G"/>help and <chord name="D"/>stay,<br/><chord name="B"/>Our <chord name="Em"/>peace, and <chord name="A"/>joy, <chord name="D/F#"/>and <chord name="A"/>bless<chord name="D"/>ing.<br/><chord name="Bm"/>As <chord name="F#m/C#"/>with <chord name="C#7"/>a <chord name="F#m"/>moth<chord name="Bm"/>er's <chord name="A/C#"/>ten<chord name="E"/>der <chord name="A"/>hand,<br/>He <chord name="D/F#"/>leads His own, His <chord name="Bm"/>cho<chord name="E7"/>sen <chord name="A"/>band;<br/><chord name="D/F#"/>To<chord name="D7"/> <chord name="G"/>God <chord name="Em"/>all <chord name="A"/>praise <chord name="D/F#"/>and <chord name="A"/>glo<chord name="D"/>ry!</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Then all my gladsome <chord name="G"/>way a<chord name="D"/>long,<br/><chord name="B"/>I <chord name="Em"/>sing a<chord name="A"/>loud <chord name="D/F#"/>Thy <chord name="A"/>prais<chord name="D"/>es,<br/>That men may hear the <chord name="G"/>grateful <chord name="D"/>song<br/><chord name="B"/>My <chord name="Em"/>voice un<chord name="A"/>wea<chord name="D/F#"/>ried <chord name="A"/>rais<chord name="D"/>es:<br/><chord name="Bm"/>Be <chord name="F#m/C#"/>joy<chord name="C#7"/>ful <chord name="F#m"/>in <chord name="Bm"/>the <chord name="A/C#"/>Lord, <chord name="E"/>my <chord name="A"/>heart!<br/>Both <chord name="D/F#"/>soul and body <chord name="Bm"/>bear <chord name="E7"/>your <chord name="A"/>part!<br/><chord name="D/F#"/>To<chord name="D7"/> <chord name="G"/>God <chord name="Em"/>all <chord name="A"/>praise <chord name="D/F#"/>and <chord name="A"/>glo<chord name="D"/>ry!</lines>
+    </verse>
+  </lyrics>
+</song>

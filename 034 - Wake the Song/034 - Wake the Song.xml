@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Wake the Song</title>
+    </titles>
+    <authors>
+      <author type="words">W. F. Sherwin</author>
+      <author type="music">W. F. Sherwin</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="34"/>
+    </songbooks>
+    <comments>
+      <comment>Words: W. F. Sherwin (1826-1888)</comment>
+      <comment>Music: W. F. Sherwin</comment>
+      <comment>Tune: ANNIVERSARY SONG</comment>
+      <comment>Meter: 8.7.8.7.D. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Wake the song of <chord name="Bb"/>joy and <chord name="F"/>gladness;<br/><chord name="C7"/>Hither bring your <chord name="G7"/>noblest <chord name="C"/>lays;<br/><chord name="C7"/>Banish <chord name="F"/>every <chord name="Bb"/>thought of <chord name="F"/>sadness,<br/>Pouring forth <chord name="Bb"/>your <chord name="F/C"/>high<chord name="C7"/>est <chord name="F"/>praise.<br/><chord name="C"/>Sing to Him whose care has <chord name="C7"/>brought us<br/>Once a<chord name="Dm"/>gain <chord name="C"/>with <chord name="F"/>friends <chord name="G7/D"/>to <chord name="C"/>meet,<br/>And whose <chord name="F"/>lov<chord name="C7"/>ing <chord name="Dm"/>voice <chord name="A"/>has <chord name="Bb"/>taught us<br/>Of the <chord name="F/C"/>way to Je<chord name="C7"/>sus' <chord name="F"/>feet.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="C"/>Wake the song, wake the <chord name="F"/>song,<br/>the <chord name="Bb"/>song of joy and <chord name="F"/>gladness,<br/>Wake the song, wake the <chord name="Bb"/>song,<br/><chord name="C"/>The <chord name="F/A"/>song of Ju<chord name="C7"/>bi<chord name="F"/>lee.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Joyfully with <chord name="Bb"/>songs and <chord name="F"/>banners,<br/><chord name="C7"/>We will greet the <chord name="G7"/>festal <chord name="C"/>day;<br/><chord name="C7"/>Shout a<chord name="F"/>loud our <chord name="Bb"/>glad ho<chord name="F"/>sannas,<br/>And our grate<chord name="Bb"/>ful <chord name="F/C"/>hom<chord name="C7"/>age <chord name="F"/>pay.<br/><chord name="C"/>We will chant our Savior's <chord name="C7"/>glory<br/>While our <chord name="Dm"/>thoughts <chord name="C"/>we <chord name="F"/>raise <chord name="G7/D"/>a<chord name="C"/>bove,<br/>Telling <chord name="F"/>still <chord name="C7"/>"the <chord name="Dm"/>old, <chord name="A"/>old <chord name="Bb"/>story,"<br/>Precious <chord name="F/C"/>theme— redeem<chord name="C7"/>ing <chord name="F"/>love!</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Thanks to Thee, O <chord name="Bb"/>holy <chord name="F"/>Father,<br/><chord name="C7"/>For the mercies <chord name="G7"/>of the <chord name="C"/>year;<br/><chord name="C7"/>May each <chord name="F"/>heart, as <chord name="Bb"/>here we <chord name="F"/>gather,<br/>Swell with grat<chord name="Bb"/>i<chord name="F/C"/>tude <chord name="C7"/>sin<chord name="F"/>cere.<br/><chord name="C"/>Thanks to Thee, O loving <chord name="C7"/>Savior,<br/>For re<chord name="Dm"/>demp<chord name="C"/>tion <chord name="F"/>through <chord name="G7/D"/>Thy <chord name="C"/>blood.<br/>Breathe up<chord name="F"/>on <chord name="C7"/>us, <chord name="Dm"/>Ho<chord name="A"/>ly <chord name="Bb"/>Spirit,<br/>Sweetly <chord name="F/C"/>draw us near <chord name="C7"/>to <chord name="F"/>God.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>My Faith Looks Up to Thee</title>
+    </titles>
+    <authors>
+      <author type="words">Ray Palmer</author>
+      <author type="music">Lowell Mason</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="517"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Ray Palmer, 1830 (1808-1887)</comment>
+      <comment>Music: Lowell Mason, 1832 (1792-1872)</comment>
+      <comment>Tune: OLIVET</comment>
+      <comment>Meter: 6.6.4.6.6.6.4.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>My faith looks <chord name="A/C#"/>up to <chord name="D"/>Thee,<br/><chord name="A"/>Thou Lamb <chord name="A7"/>of Calvary,<br/><chord name="D"/>Sav<chord name="A/E"/>ior <chord name="E7"/>di<chord name="A"/>vine; <chord name="D"/>Now hear me while I<br/>pray, Take all my guilt<br/>away, <chord name="Bm"/>O <chord name="D/A"/>let <chord name="G"/>me <chord name="D/F#"/>from this day Be <chord name="G"/>whol<chord name="A"/>ly <chord name="D"/>Thine.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>May Thy rich <chord name="A/C#"/>grace im<chord name="D"/>part<br/><chord name="A"/>Strength to <chord name="A7"/>my fainting heart,<br/><chord name="D"/>My <chord name="A/E"/>zeal <chord name="E7"/>in<chord name="A"/>spire;<br/><chord name="D"/>As Thou hast died for me,<br/>O may my love to Thee<br/><chord name="Bm"/>Pure, <chord name="D/A"/>warm, <chord name="G"/>and <chord name="D/F#"/>changeless be,<br/>A <chord name="G"/>liv<chord name="A"/>ing <chord name="D"/>fire.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>While life's dark <chord name="A/C#"/>maze I <chord name="D"/>tread,<br/><chord name="A"/>And griefs <chord name="A7"/>around me spread, <chord name="D"/>Be <chord name="A/E"/>Thou <chord name="E7"/>my <chord name="A"/>Guide;<br/><chord name="D"/>Bid darkness turn to day,<br/>Wipe sorrow's tears away. <chord name="Bm"/>Nor <chord name="D/A"/>let <chord name="G"/>me <chord name="D/F#"/>ever stray<br/>From <chord name="G"/>Thee <chord name="A"/>a<chord name="D"/>side.</lines>
+    </verse>
+  </lyrics>
+</song>

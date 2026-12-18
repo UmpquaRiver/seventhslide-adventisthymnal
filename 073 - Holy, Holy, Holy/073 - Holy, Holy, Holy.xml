@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Holy, Holy, Holy</title>
+    </titles>
+    <authors>
+      <author type="words">Reginald Heber</author>
+      <author type="music">John B. Dykes</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">88</tempo>
+    <key>D</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="73"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Reginald Heber, 1826 (1783-1826)</comment>
+      <comment>Music: John B. Dykes, 1861 (1823-1876)</comment>
+      <comment>Tune: NICAEA</comment>
+      <comment>Meter: 11.12.12.10.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="D"/>Holy, <chord name="Bm"/>holy, <chord name="A7"/>ho<chord name="D"/>ly! <chord name="G"/>Lord God Al<chord name="D"/>mighty!<br/><chord name="A/C#"/>Early <chord name="D"/>in <chord name="A/C#"/>the <chord name="Bm"/>morn<chord name="A/C#"/>ing <chord name="D"/>our <chord name="C#m/E"/>song shall <chord name="E7"/>rise to <chord name="A"/>Thee;<chord name="A7"/><br/><chord name="D"/>Holy, <chord name="Bm"/>holy, <chord name="A7"/>ho<chord name="D"/>ly! <chord name="G"/>merciful and <chord name="D"/>mighty!<br/><chord name="Bm"/>God <chord name="D7/F#"/>in three <chord name="G"/>per<chord name="D7"/>sons, <chord name="G"/>blessed <chord name="A7"/>Trini<chord name="D"/>ty!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="D"/>Holy, <chord name="Bm"/>holy, <chord name="A7"/>ho<chord name="D"/>ly! <chord name="G"/>Angels a<chord name="D"/>dore Thee,<br/><chord name="A/C#"/>Casting <chord name="D"/>down <chord name="A/C#"/>their <chord name="Bm"/>bright <chord name="A/C#"/>crowns <chord name="D"/>a<chord name="C#m/E"/>round the <chord name="E7"/>glassy <chord name="A"/>sea;<chord name="A7"/><br/><chord name="D"/>Thousands <chord name="Bm"/>and ten <chord name="A7"/>thou<chord name="D"/>sands <chord name="G"/>worship low be<chord name="D"/>fore Thee,<br/><chord name="Bm"/>Which <chord name="D7/F#"/>wert, and <chord name="G"/>art, <chord name="D7"/>and <chord name="G"/>ever<chord name="A7"/>more shalt <chord name="D"/>be.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="D"/>Holy, <chord name="Bm"/>holy, <chord name="A7"/>ho<chord name="D"/>ly! <chord name="G"/>Though darkness <chord name="D"/>hide Thee,<br/><chord name="A/C#"/>Though the <chord name="D"/>eye <chord name="A/C#"/>of <chord name="Bm"/>man <chord name="A/C#"/>Thy <chord name="D"/>great <chord name="C#m/E"/>glory <chord name="E7"/>may not <chord name="A"/>see;<chord name="A7"/><br/><chord name="D"/>Only <chord name="Bm"/>Thou art <chord name="A7"/>ho<chord name="D"/>ly; <chord name="G"/>there is none be<chord name="D"/>side Thee,<br/><chord name="Bm"/>Per<chord name="D7/F#"/>fect in <chord name="G"/>power, <chord name="D7"/>in <chord name="G"/>love and <chord name="A7"/>puri<chord name="D"/>ty.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="D"/>Holy, <chord name="Bm"/>holy, <chord name="A7"/>ho<chord name="D"/>ly! <chord name="G"/>Lord God Al<chord name="D"/>mighty!<br/><chord name="A/C#"/>All Thy <chord name="D"/>works <chord name="A/C#"/>shall <chord name="Bm"/>praise Thy <chord name="A/C#"/>name <chord name="D"/>in <chord name="C#m/E"/>earth and <chord name="E7"/>sky and <chord name="A"/>sea;<chord name="A7"/><br/><chord name="D"/>Holy, <chord name="Bm"/>holy, <chord name="A7"/>ho<chord name="D"/>ly! <chord name="G"/>merciful and <chord name="D"/>mighty!<br/><chord name="Bm"/>God <chord name="D7/F#"/>in three <chord name="G"/>per<chord name="D7"/>sons, <chord name="G"/>blessed <chord name="A7"/>Trini<chord name="D"/>ty!</lines>
+    </verse>
+  </lyrics>
+</song>

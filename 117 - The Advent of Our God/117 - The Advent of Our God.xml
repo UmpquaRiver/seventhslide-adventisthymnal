@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>The Advent of Our God</title>
+    </titles>
+    <authors>
+      <author type="words">Charles Coffin</author>
+      <author type="translation" lang="en">John Chandler</author>
+      <author type="music">William H. Walter</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>A</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="117"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Charles Coffin (1676-1749); Tr. by John Chandler (1806-1876) and others</comment>
+      <comment>Music: William H. Walter (1825-1893)</comment>
+      <comment>Tune: FESTAL SONG</comment>
+      <comment>Meter: S.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="A"/>The advent of our <chord name="D"/>God<br/><chord name="A"/>With <chord name="D"/>ea<chord name="A"/>ger <chord name="E/B"/>prayers <chord name="B7"/>we <chord name="E"/>greet,<br/>And <chord name="A"/>sing<chord name="E/G#"/>ing <chord name="D/F#"/>haste <chord name="A/E"/>up<chord name="Bm/D"/>on <chord name="B7/D#"/>His <chord name="E"/>road<br/><chord name="A/C#"/>His <chord name="D"/>com<chord name="A/C#"/>ing <chord name="Esus4"/>reign <chord name="E7"/>to <chord name="A"/>meet.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="A"/>The everlasting <chord name="D"/>Son<br/><chord name="A"/>Was <chord name="D"/>born <chord name="A"/>to <chord name="E/B"/>make <chord name="B7"/>us <chord name="E"/>free;<br/>And <chord name="A"/>He <chord name="E/G#"/>a <chord name="D/F#"/>ser<chord name="A/E"/>vant's <chord name="Bm/D"/>form <chord name="B7/D#"/>put <chord name="E"/>on<br/><chord name="A/C#"/>To <chord name="D"/>gain <chord name="A/C#"/>our <chord name="Esus4"/>lib<chord name="E7"/>er<chord name="A"/>ty.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="A"/>As Judge, on clouds of <chord name="D"/>light,<br/><chord name="A"/>He <chord name="D"/>soon <chord name="A"/>will <chord name="E/B"/>come <chord name="B7"/>a<chord name="E"/>gain,<br/>His <chord name="A"/>scat<chord name="E/G#"/>tered <chord name="D/F#"/>peo<chord name="A/E"/>ple <chord name="Bm/D"/>to <chord name="B7/D#"/>u<chord name="E"/>nite<br/><chord name="A/C#"/>With <chord name="D"/>them <chord name="A/C#"/>in <chord name="Esus4"/>heaven <chord name="E7"/>to <chord name="A"/>reign.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="A"/>Praise to the incarnate <chord name="D"/>Son<br/><chord name="A"/>Who <chord name="D"/>comes <chord name="A"/>to <chord name="E/B"/>set <chord name="B7"/>us <chord name="E"/>free,<br/>With <chord name="A"/>Fa<chord name="E/G#"/>ther, <chord name="D/F#"/>Spir<chord name="A/E"/>it, <chord name="Bm/D"/>ev<chord name="B7/D#"/>er <chord name="E"/>one,<br/><chord name="A/C#"/>To <chord name="D"/>all <chord name="A/C#"/>e<chord name="Esus4"/>ter<chord name="E7"/>ni<chord name="A"/>ty.</lines>
+    </verse>
+  </lyrics>
+</song>

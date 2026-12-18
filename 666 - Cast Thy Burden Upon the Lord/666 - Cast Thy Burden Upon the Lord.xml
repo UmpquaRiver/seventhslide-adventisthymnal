@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Cast Thy Burden Upon the Lord</title>
+    </titles>
+    <authors>
+      <author type="music">Felix Mendelssohn</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">80</tempo>
+    <key>Eb</key>
+    <verseOrder>v1 v2</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="666"/>
+    </songbooks>
+    <comments>
+      <comment>Music: BIRMINGHAM Irregular; Felix Mendelssohn, 1846 (1809-1847)</comment>
+      <comment>Tune: BIRMINGHAM</comment>
+      <comment>Meter: Irregular</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Eb"/>Cast thy bur<chord name="Ab"/>den up<chord name="Bb"/>on <chord name="Bb7/D"/>the <chord name="Eb"/>Lord,<br/>And He shall <chord name="Ab"/>sus<chord name="Bbsus4"/>tain<chord name="Bb7"/> <chord name="Eb"/>thee;<br/>He nev<chord name="Cm"/>er will <chord name="Bb/D"/>suf<chord name="Fm"/>fer the <chord name="G"/>righteous to fall;<br/><chord name="Cm"/>He <chord name="Eb/G"/>is <chord name="Ab"/>at thy <chord name="Bb7sus4"/>right<chord name="Bb7"/> <chord name="Eb"/>hand.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>Thy <chord name="Bb7/Ab"/>mer<chord name="C7/G"/>cy, <chord name="Fm"/>Lord, is <chord name="Cm"/>great,<br/>and far above <chord name="F"/>the <chord name="Bb"/>heavens;<br/><chord name="Bb7/D"/>Let <chord name="Eb"/>none <chord name="Eb7/Db"/>be <chord name="Ab/C"/>made <chord name="Bbm"/>a<chord name="Ab"/>sham<chord name="Bb7/Ab"/>ed,<br/>that <chord name="Ab/C"/>wait up<chord name="Bbsus4"/>on<chord name="Bb7"/> <chord name="Eb"/>Thee.</lines>
+    </verse>
+  </lyrics>
+</song>

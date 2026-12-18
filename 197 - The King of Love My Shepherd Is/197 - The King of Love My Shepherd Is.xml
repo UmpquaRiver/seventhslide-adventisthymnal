@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>The King of Love My Shepherd Is</title>
+    </titles>
+    <authors>
+      <author type="words">H. W. Baker</author>
+      <author type="music">John B. Dykes</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="197"/>
+    </songbooks>
+    <comments>
+      <comment>Words: H. W. Baker, 1868 (1821-1877)</comment>
+      <comment>Music: John B. Dykes, 1868 (1823-1876)</comment>
+      <comment>Tune: DOMINUS REGIT ME</comment>
+      <comment>Meter: 8.7.8.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>The <chord name="D"/>King <chord name="C/E"/>of <chord name="G"/>love my <chord name="D7sus4"/>Shep<chord name="D7"/>herd <chord name="Em"/>is,<br/><chord name="D/F#"/>Whose <chord name="Gsus4"/>good<chord name="G"/>ness <chord name="A/E"/>fail<chord name="A7/E"/>eth <chord name="G/D"/>nev<chord name="D"/>er;<br/><chord name="G/B"/>I <chord name="Am7"/>noth<chord name="D"/>ing <chord name="G"/>lack if <chord name="Am/F#"/>I <chord name="B"/>am <chord name="Em"/>His,<br/>And <chord name="D7"/>He is mine <chord name="G/D"/>for<chord name="D7"/>ev<chord name="G"/>er.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>Where <chord name="D"/>streams <chord name="C/E"/>of <chord name="G"/>living <chord name="D7sus4"/>wa<chord name="D7"/>ter <chord name="Em"/>flow<br/><chord name="D/F#"/>My <chord name="Gsus4"/>ran<chord name="G"/>somed <chord name="A/E"/>soul <chord name="A7/E"/>He <chord name="G/D"/>lead<chord name="D"/>eth,<br/><chord name="G/B"/>And, <chord name="Am7"/>where <chord name="D"/>the <chord name="G"/>verdant <chord name="Am/F#"/>pas<chord name="B"/>tures <chord name="Em"/>grow,<br/>With <chord name="D7"/>food celes<chord name="G/D"/>tial <chord name="D7"/>feed<chord name="G"/>eth.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Per<chord name="D"/>verse <chord name="C/E"/>and <chord name="G"/>foolish, <chord name="D7sus4"/>oft <chord name="D7"/>I <chord name="Em"/>strayed,<br/><chord name="D/F#"/>But <chord name="Gsus4"/>yet<chord name="G"/> in <chord name="A/E"/>love <chord name="A7/E"/>He <chord name="G/D"/>sought <chord name="D"/>me,<br/><chord name="G/B"/>And <chord name="Am7"/>on <chord name="D"/>His <chord name="G"/>shoulder <chord name="Am/F#"/>gen<chord name="B"/>tly <chord name="Em"/>laid,<br/>And <chord name="D7"/>home, rejoic<chord name="G/D"/>ing, <chord name="D7"/>brought <chord name="G"/>me.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>And <chord name="D"/>so <chord name="C/E"/>through <chord name="G"/>all the <chord name="D7sus4"/>length <chord name="D7"/>of <chord name="Em"/>days<br/><chord name="D/F#"/>Thy <chord name="Gsus4"/>good<chord name="G"/>ness <chord name="A/E"/>fail<chord name="A7/E"/>eth <chord name="G/D"/>nev<chord name="D"/>er;<br/><chord name="G/B"/>Good <chord name="Am7"/>Shep<chord name="D"/>herd! <chord name="G"/>I would <chord name="Am/F#"/>sing <chord name="B"/>Thy <chord name="Em"/>praise<br/>With<chord name="D7"/>in Thy house <chord name="G/D"/>for<chord name="D7"/>ev<chord name="G"/>er.</lines>
+    </verse>
+  </lyrics>
+</song>

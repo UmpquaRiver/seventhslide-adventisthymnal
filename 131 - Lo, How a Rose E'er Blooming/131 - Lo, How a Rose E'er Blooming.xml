@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Lo, How a Rose E'er Blooming</title>
+    </titles>
+    <authors>
+      <author type="translation" lang="en">Theodore Baker</author>
+      <author type="music">Michael Praetorius</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="131"/>
+    </songbooks>
+    <comments>
+      <comment>Words: 15th century; Tr. by Theodore Baker (1851-1934)</comment>
+      <comment>Music: 15th century; Arr. by Michael Praetorius, 1609 (1571-1621)</comment>
+      <comment>Tune: ES IST EIN ROS</comment>
+      <comment>Meter: 7.6.7.6.6.7.6.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Lo, how a <chord name="Bb"/>rose <chord name="F"/>e'er <chord name="C"/>bloom<chord name="Dm"/>ing<br/><chord name="Bb"/>From <chord name="F"/>ten<chord name="C/E"/>der<chord name="Gm/D"/> <chord name="Dm"/>stem<chord name="F/C"/> <chord name="C"/>hath <chord name="F"/>sprung,<br/>Of Jesse's <chord name="Bb"/>lin<chord name="F"/>eage <chord name="C"/>com<chord name="Dm"/>ing<br/><chord name="Bb"/>As <chord name="F"/>men <chord name="C/E"/>of<chord name="Gm/D"/> <chord name="Dm"/>old<chord name="F/C"/> <chord name="C"/>have <chord name="F"/>sung.<br/>It <chord name="Gm"/>came, <chord name="Am"/>a <chord name="F"/>flower<chord name="G"/>et <chord name="C"/>bright,<br/>Amid <chord name="F"/>the <chord name="Bb"/>cold <chord name="F"/>of <chord name="C"/>win<chord name="D"/>ter<br/><chord name="Gm"/>When <chord name="F/A"/>half <chord name="Gm/Bb"/>spent<chord name="C"/> <chord name="F/C"/>was <chord name="C"/>the <chord name="F"/>night.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Isaiah <chord name="Bb"/>'twas <chord name="F"/>fore<chord name="C"/>told <chord name="Dm"/>it,<br/><chord name="Bb"/>The <chord name="F"/>Rose <chord name="C/E"/>I<chord name="Gm/D"/> <chord name="Dm"/>have<chord name="F/C"/> <chord name="C"/>in <chord name="F"/>mind,<br/>With Mary <chord name="Bb"/>we <chord name="F"/>be<chord name="C"/>held <chord name="Dm"/>it,<br/><chord name="Bb"/>The <chord name="F"/>vir<chord name="C/E"/>gin<chord name="Gm/D"/> <chord name="Dm"/>moth<chord name="F/C"/><chord name="C"/>er <chord name="F"/>kind.<br/>To <chord name="Gm"/>show <chord name="Am"/>God's <chord name="F"/>love <chord name="G"/>a<chord name="C"/>right<br/>She bore <chord name="F"/>to <chord name="Bb"/>them <chord name="F"/>a <chord name="C"/>Sav<chord name="D"/>ior,<br/><chord name="Gm"/>When <chord name="F/A"/>half <chord name="Gm/Bb"/>spent<chord name="C"/> <chord name="F/C"/>was <chord name="C"/>the <chord name="F"/>night.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Give to the Winds Your Fears</title>
+    </titles>
+    <authors>
+      <author type="words">Paul Gerhardt</author>
+      <author type="translation" lang="en">John Wesley</author>
+      <author type="music">Samuel Howard</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="519"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Paul Gerhardt, 1653 (1607-1676); Tr. by John Wesley, 1739 (1703-1791) alt.</comment>
+      <comment>Music: Samuel Howard, 1762 (1710-1781)</comment>
+      <comment>Tune: ST. BRIDE</comment>
+      <comment>Meter: S.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Gm"/>Give to <chord name="Cm/Eb"/>the <chord name="Gm/D"/>winds <chord name="D"/>your <chord name="Gm"/>fears;<br/>In <chord name="Bb"/>hope <chord name="Gm"/>be <chord name="Bb/F"/>un<chord name="F"/>dis<chord name="Bb"/>mayed:<br/>God <chord name="F"/>hears <chord name="Gm"/>your <chord name="Dm"/>sighs <chord name="Eb"/>and <chord name="Bb"/>counts <chord name="Cm"/>your <chord name="D"/>tears,<br/><chord name="Bb"/>God <chord name="Eb"/>shall <chord name="Cm"/>lift <chord name="Gm/D"/>up <chord name="D"/>your <chord name="Gm"/>head.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Gm"/>To Him <chord name="Cm/Eb"/>com<chord name="Gm/D"/>mit <chord name="D"/>your <chord name="Gm"/>griefs;<br/>Your <chord name="Bb"/>ways <chord name="Gm"/>put <chord name="Bb/F"/>in <chord name="F"/>His <chord name="Bb"/>hands—<br/>To <chord name="F"/>His <chord name="Gm"/>sure <chord name="Dm"/>truth <chord name="Eb"/>and <chord name="Bb"/>ten<chord name="Cm"/>der <chord name="D"/>care<br/><chord name="Bb"/>Who <chord name="Eb"/>earth <chord name="Cm"/>and <chord name="Gm/D"/>heaven <chord name="D"/>com<chord name="Gm"/>mands.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Gm"/>O put <chord name="Cm/Eb"/>your <chord name="Gm/D"/>trust <chord name="D"/>in <chord name="Gm"/>God;<br/>In <chord name="Bb"/>du<chord name="Gm"/>ty's <chord name="Bb/F"/>path <chord name="F"/>go <chord name="Bb"/>on.<br/>Walk <chord name="F"/>in <chord name="Gm"/>His <chord name="Dm"/>strength <chord name="Eb"/>with <chord name="Bb"/>faith <chord name="Cm"/>and <chord name="D"/>hope,<br/><chord name="Bb"/>So <chord name="Eb"/>shall <chord name="Cm"/>your <chord name="Gm/D"/>work <chord name="D"/>be <chord name="Gm"/>done.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Gm"/>Leave to <chord name="Cm/Eb"/>His <chord name="Gm/D"/>sov<chord name="D"/>ereign <chord name="Gm"/>sway<br/>To <chord name="Bb"/>choose <chord name="Gm"/>and <chord name="Bb/F"/>to <chord name="F"/>com<chord name="Bb"/>mand;<br/>So <chord name="F"/>you <chord name="Gm"/>shall, <chord name="Dm"/>faith<chord name="Eb"/>ful, <chord name="Bb"/>seek <chord name="Cm"/>His <chord name="D"/>way—<br/><chord name="Bb"/>How <chord name="Eb"/>wise, <chord name="Cm"/>how <chord name="Gm/D"/>strong <chord name="D"/>His <chord name="Gm"/>hand!</lines>
+    </verse>
+  </lyrics>
+</song>

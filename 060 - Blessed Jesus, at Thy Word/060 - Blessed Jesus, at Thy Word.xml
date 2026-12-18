@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Blessed Jesus, at Thy Word</title>
+    </titles>
+    <authors>
+      <author type="words">Tobias Clausnitzer</author>
+      <author type="translation" lang="en">Catherine Winkworth</author>
+      <author type="music">Johann Rudolph Ahle</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">88</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="60"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Tobias Clausnitzer, 1671 (1619-1684); Tr. by Catherine Winkworth, 1858 (1827-1878)</comment>
+      <comment>Music: Johann Rudolph Ahle, 1664 (1625-1673)</comment>
+      <comment>Tune: LIEBSTER JESU</comment>
+      <comment>Meter: 7.8.7.8.8.8.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>Blessed <chord name="D/F#"/>Jesus, <chord name="G"/>at Thy <chord name="D7"/>word<br/><chord name="Em"/>We<chord name="G/B"/> are <chord name="C"/>gath<chord name="G/B"/>ered <chord name="Am"/>all <chord name="G"/>to <chord name="Dsus4"/>hear<chord name="D"/> <chord name="G"/>Thee;<br/>Let our <chord name="D/F#"/>hearts and <chord name="G"/>souls be <chord name="D7"/>stirred<br/><chord name="Em"/>Now<chord name="G/B"/> to <chord name="C"/>seek <chord name="G/B"/>and <chord name="Am"/>love <chord name="G"/>and <chord name="Dsus4"/>fear<chord name="D"/> <chord name="G"/>Thee;<br/>By<chord name="D/F#"/> Thy <chord name="Em"/>teach<chord name="D"/>ings <chord name="G/B"/>sweet <chord name="A7/C#"/>and <chord name="D"/>holy,<br/><chord name="G/B"/>Drawn<chord name="Em"/> from <chord name="D"/>earth <chord name="G/B"/>to <chord name="Am"/>love <chord name="Em"/>Thee <chord name="C"/>sole<chord name="D"/><chord name="G"/>ly.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>All our <chord name="D/F#"/>knowledge, <chord name="G"/>sense, and <chord name="D7"/>sight<br/><chord name="Em"/>Lie<chord name="G/B"/> in <chord name="C"/>deep<chord name="G/B"/>est <chord name="Am"/>dark<chord name="G"/>ness <chord name="Dsus4"/>shroud<chord name="D"/><chord name="G"/>ed,<br/>Till Thy <chord name="D/F#"/>Spirit <chord name="G"/>breaks our <chord name="D7"/>night<br/><chord name="Em"/>With<chord name="G/B"/> the <chord name="C"/>beams <chord name="G/B"/>of <chord name="Am"/>truth <chord name="G"/>un<chord name="Dsus4"/>cloud<chord name="D"/><chord name="G"/>ed.<br/>Thou<chord name="D/F#"/> a<chord name="Em"/>lone <chord name="D"/>to <chord name="G/B"/>God <chord name="A7/C#"/>canst <chord name="D"/>win us;<br/><chord name="G/B"/>Thou<chord name="Em"/> must <chord name="D"/>work <chord name="G/B"/>all <chord name="Am"/>good <chord name="Em"/>with<chord name="C"/>in<chord name="D"/> <chord name="G"/>us.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Glorious <chord name="D/F#"/>Lord, Thy<chord name="G"/>self im<chord name="D7"/>part!<br/><chord name="Em"/>Light<chord name="G/B"/> of <chord name="C"/>light, <chord name="G/B"/>from <chord name="Am"/>God <chord name="G"/>pro<chord name="Dsus4"/>ceed<chord name="D"/><chord name="G"/>ing,<br/>Open <chord name="D/F#"/>Thou our <chord name="G"/>ears and <chord name="D7"/>heart,<br/><chord name="Em"/>Help<chord name="G/B"/> us <chord name="C"/>by <chord name="G/B"/>Thy <chord name="Am"/>Spir<chord name="G"/>it's <chord name="Dsus4"/>plead<chord name="D"/><chord name="G"/>ing,<br/>Hear<chord name="D/F#"/> the <chord name="Em"/>cry <chord name="D"/>Thy <chord name="G/B"/>peo<chord name="A7/C#"/>ple <chord name="D"/>raises,<br/><chord name="G/B"/>Hear,<chord name="Em"/> and <chord name="D"/>bless <chord name="G/B"/>our <chord name="Am"/>prayers <chord name="Em"/>and <chord name="C"/>prais<chord name="D"/><chord name="G"/>es.</lines>
+    </verse>
+  </lyrics>
+</song>

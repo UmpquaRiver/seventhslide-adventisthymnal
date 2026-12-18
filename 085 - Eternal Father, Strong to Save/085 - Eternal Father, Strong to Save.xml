@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Eternal Father, Strong to Save</title>
+    </titles>
+    <authors>
+      <author type="words">William Whiting</author>
+      <author type="music">John B. Dykes</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>C</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="85"/>
+    </songbooks>
+    <comments>
+      <comment>Words: William Whiting (1825-1878)</comment>
+      <comment>Music: John B. Dykes (1823-1876)</comment>
+      <comment>Tune: MELITA</comment>
+      <comment>Meter: 8.8.8.8.8.8.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>Eternal Father, <chord name="F"/>strong <chord name="F/A"/>to <chord name="C"/>save,<br/><chord name="G/D"/>Whose <chord name="Am7"/>arm <chord name="D"/>hath <chord name="G"/>bound the <chord name="Dsus4"/>rest<chord name="D"/>less <chord name="G"/>wave,<br/>Who <chord name="G7/B"/>bid'st the <chord name="C"/>mighty <chord name="A7/C#"/>ocean <chord name="D"/>deep<br/><chord name="B/D#"/>Its <chord name="Em"/>own <chord name="B7/F#"/>ap<chord name="Em/G"/>point<chord name="Am"/>ed <chord name="Em/B"/>lim<chord name="B"/>its <chord name="Em"/>keep;<br/>Oh, <chord name="C7"/>hear us <chord name="F"/>when we <chord name="D7"/>cry to <chord name="G"/>Thee<br/><chord name="G7/B"/>For <chord name="C"/>those <chord name="D7/F#"/>in <chord name="C/G"/>peril <chord name="G7"/>on the <chord name="C"/>sea.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>O Christ, whose voice the <chord name="F"/>wa<chord name="F/A"/>ters <chord name="C"/>heard,<br/><chord name="G/D"/>And <chord name="Am7"/>hushed <chord name="D"/>their <chord name="G"/>raging <chord name="Dsus4"/>at <chord name="D"/>Thy <chord name="G"/>word,<br/>Who <chord name="G7/B"/>walkedst <chord name="C"/>on the <chord name="A7/C#"/>foaming <chord name="D"/>deep,<br/><chord name="B/D#"/>And <chord name="Em"/>calm <chord name="B7/F#"/>a<chord name="Em/G"/>midst <chord name="Am"/>its <chord name="Em/B"/>rage <chord name="B"/>didst <chord name="Em"/>sleep;<br/>Oh, <chord name="C7"/>hear us <chord name="F"/>when we <chord name="D7"/>cry to <chord name="G"/>Thee<br/><chord name="G7/B"/>For <chord name="C"/>those <chord name="D7/F#"/>in <chord name="C/G"/>peril <chord name="G7"/>on the <chord name="C"/>sea.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>O Holy Spirit, <chord name="F"/>who <chord name="F/A"/>didst <chord name="C"/>brood<br/><chord name="G/D"/>Up<chord name="Am7"/>on <chord name="D"/>the <chord name="G"/>waters <chord name="Dsus4"/>dark <chord name="D"/>and <chord name="G"/>rude,<br/>And <chord name="G7/B"/>bid their <chord name="C"/>angry <chord name="A7/C#"/>tumult <chord name="D"/>cease,<br/><chord name="B/D#"/>And <chord name="Em"/>give, <chord name="B7/F#"/>for <chord name="Em/G"/>wild <chord name="Am"/>con<chord name="Em/B"/>fu<chord name="B"/>sion, <chord name="Em"/>peace:<br/>Oh, <chord name="C7"/>hear us <chord name="F"/>when we <chord name="D7"/>cry to <chord name="G"/>Thee<br/><chord name="G7/B"/>For <chord name="C"/>those <chord name="D7/F#"/>in <chord name="C/G"/>peril <chord name="G7"/>on the <chord name="C"/>sea.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="C"/>O Trinity of <chord name="F"/>love <chord name="F/A"/>and <chord name="C"/>power,<br/><chord name="G/D"/>All <chord name="Am7"/>trav<chord name="D"/>'lers <chord name="G"/>shield in <chord name="Dsus4"/>dan<chord name="D"/>ger's <chord name="G"/>hour;<br/>From <chord name="G7/B"/>rock and <chord name="C"/>tempest, <chord name="A7/C#"/>fire and <chord name="D"/>foe,<br/><chord name="B/D#"/>Pro<chord name="Em"/>tect <chord name="B7/F#"/>them <chord name="Em/G"/>where<chord name="Am"/>so<chord name="Em/B"/>e'er <chord name="B"/>they <chord name="Em"/>go;<br/>Thus <chord name="C7"/>ever<chord name="F"/>more shall <chord name="D7"/>rise to <chord name="G"/>Thee<br/><chord name="G7/B"/>Glad <chord name="C"/>hymns <chord name="D7/F#"/>of <chord name="C/G"/>praise from <chord name="G7"/>land and <chord name="C"/>sea.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Hark! the Voice of Jesus Calling</title>
+    </titles>
+    <authors>
+      <author type="words">Daniel March</author>
+      <author type="music">F. E. Belden</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>Db</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="359"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Daniel March, 1868 (1816-1909)</comment>
+      <comment>Music: F. E. Belden, 1886 (1858-1945)</comment>
+      <comment>Tune: FILLMORE</comment>
+      <comment>Meter: 8.7.8.7.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>Hark! the voice of Jesus calling,<br/><chord name="Gb"/>"Who will <chord name="Db"/>go and <chord name="Ab7/Eb"/>work <chord name="Db"/>to<chord name="Ab"/>day?<br/><chord name="Db"/>Fields are white, the harvest waiting,<br/><chord name="Gb"/>Who will <chord name="Db"/>bear the <chord name="Db/Ab"/>sheaves <chord name="Ab7"/>a<chord name="Db"/>way?"<br/>Loud and long the <chord name="Gb/Db"/>Mas<chord name="Db"/>ter calleth,<br/>Rich re<chord name="Ab/Eb"/>ward He of<chord name="Eb7"/>fers <chord name="Ab7"/>free;<br/><chord name="Db"/>Who will answer, gladly saying,<br/><chord name="Gb"/>"Here am <chord name="Db"/>I, O <chord name="Db/Ab"/>Lord, <chord name="Ab7"/>send <chord name="Db"/>me"?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>If you cannot cross the ocean<br/><chord name="Gb"/>And the <chord name="Db"/>heathen <chord name="Ab7/Eb"/>lands <chord name="Db"/>ex<chord name="Ab"/>plore,<br/><chord name="Db"/>You can find the heathen nearer,<br/><chord name="Gb"/>You can <chord name="Db"/>help them <chord name="Db/Ab"/>at <chord name="Ab7"/>your <chord name="Db"/>door;<br/>If you cannot <chord name="Gb/Db"/>speak <chord name="Db"/>like angels,<br/>If you <chord name="Ab/Eb"/>cannot preach <chord name="Eb7"/>like <chord name="Ab7"/>Paul,<br/><chord name="Db"/>You can tell the love of Jesus,<br/><chord name="Gb"/>You can <chord name="Db"/>say He <chord name="Db/Ab"/>died <chord name="Ab7"/>for <chord name="Db"/>all.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>If you cannot be the watchman,<br/><chord name="Gb"/>Standing <chord name="Db"/>high on <chord name="Ab7/Eb"/>Zi<chord name="Db"/>on's <chord name="Ab"/>wall,<br/><chord name="Db"/>Pointing out the path to heaven,<br/><chord name="Gb"/>Offering <chord name="Db"/>life and <chord name="Db/Ab"/>peace <chord name="Ab7"/>to <chord name="Db"/>all;<br/>With your prayers and <chord name="Gb/Db"/>with <chord name="Db"/>your bounties<br/>You can <chord name="Ab/Eb"/>do what Heaven <chord name="Eb7"/>de<chord name="Ab7"/>mands,<br/><chord name="Db"/>You can be like faithful Aaron,<br/><chord name="Gb"/>Holding <chord name="Db"/>up the <chord name="Db/Ab"/>proph<chord name="Ab7"/>et's <chord name="Db"/>hands.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>While the souls of men are dying,<br/><chord name="Gb"/>And the <chord name="Db"/>Master <chord name="Ab7/Eb"/>calls <chord name="Db"/>for <chord name="Ab"/>you,<br/><chord name="Db"/>Let none hear you idly saying,<br/><chord name="Gb"/>"There is <chord name="Db"/>nothing <chord name="Db/Ab"/>I <chord name="Ab7"/>can <chord name="Db"/>do!"<br/>Gladly take the <chord name="Gb/Db"/>task <chord name="Db"/>He gives you,<br/>Let His <chord name="Ab/Eb"/>work your plea<chord name="Eb7"/>sure <chord name="Ab7"/>be;<br/><chord name="Db"/>Answer quickly when He calleth,<br/><chord name="Gb"/>"Here am <chord name="Db"/>I, O <chord name="Db/Ab"/>Lord, <chord name="Ab7"/>send <chord name="Db"/>me."</lines>
+    </verse>
+  </lyrics>
+</song>

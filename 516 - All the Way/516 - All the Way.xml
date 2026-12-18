@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>All the Way</title>
+    </titles>
+    <authors>
+      <author type="words">Fanny J. Crosby</author>
+      <author type="music">Robert Lowry</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="516"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Fanny J. Crosby, 1875; alt. (1820-1915)</comment>
+      <comment>Music: Robert Lowry, 1874 (1826-1899)</comment>
+      <comment>Tune: LOWRY</comment>
+      <comment>Meter: 8.7.8.7.D.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>All the way my Savior leads me;<br/>What have <chord name="D"/>I to <chord name="G/B"/>ask beside?<br/>Can I <chord name="C/G"/>doubt His <chord name="D7"/>tender <chord name="G/D"/>mer<chord name="D"/>cy,<br/>Who through <chord name="A"/>life has <chord name="D/A"/>been <chord name="A7"/>my <chord name="D"/>guide?<br/><chord name="D7"/>Heavenly <chord name="G"/>peace, divinest comfort,<br/>Here by faith in Him to <chord name="D"/>dwell;<br/><chord name="G"/>For I know whate'er be<chord name="C"/>fall me,<br/>Jesus <chord name="G/D"/>doeth all <chord name="D"/>things <chord name="G"/>well;<br/>For I know what<chord name="D7"/>e'er be<chord name="C"/>fall me,<br/>Jesus <chord name="G/D"/>doeth all <chord name="D7"/>things <chord name="G"/>well.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>All the way my Savior leads me;<br/>Cheers each <chord name="D"/>winding <chord name="G/B"/>path I tread;<br/>Gives me <chord name="C/G"/>grace for <chord name="D7"/>every <chord name="G/D"/>tri<chord name="D"/>al,<br/>Feeds me <chord name="A"/>with the <chord name="D/A"/>liv<chord name="A7"/>ing <chord name="D"/>bread;<br/><chord name="D7"/>Though my <chord name="G"/>weary steps may falter,<br/>And my soul athirst may <chord name="D"/>be,<br/><chord name="G"/>Gushing from the Rock be<chord name="C"/>fore me,<br/>Lo, a <chord name="G/D"/>spring of joy <chord name="D"/>I <chord name="G"/>see;<br/>Gushing from the <chord name="D7"/>Rock be<chord name="C"/>fore me,<br/>Lo, a <chord name="G/D"/>spring of joy <chord name="D7"/>I <chord name="G"/>see.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>All the way my Savior leads me;<br/>O the <chord name="D"/>fullness <chord name="G/B"/>of His love!<br/>Perfect <chord name="C/G"/>rest to <chord name="D7"/>me is <chord name="G/D"/>prom<chord name="D"/>ised<br/>In my <chord name="A"/>Father's <chord name="D/A"/>house <chord name="A7"/>a<chord name="D"/>bove;<br/><chord name="D7"/>When I <chord name="G"/>wake to life immortal,<br/>Wing my flight to realms of <chord name="D"/>day,<br/><chord name="G"/>This my song through endless <chord name="C"/>ages,<br/>Jesus <chord name="G/D"/>led me all <chord name="D"/>the <chord name="G"/>way;<br/>This my song through <chord name="D7"/>endless <chord name="C"/>ages,<br/>Jesus <chord name="G/D"/>led me all <chord name="D7"/>the <chord name="G"/>way.</lines>
+    </verse>
+  </lyrics>
+</song>

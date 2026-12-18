@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>We Three Kings</title>
+    </titles>
+    <authors>
+      <author type="words">John H. Hopkins</author>
+      <author type="music">John H. Hopkins</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>G</key>
+    <verseOrder>v1 c v2 c v3 c v4 c v5 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="137"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John H. Hopkins, 1857 (1820-1891)</comment>
+      <comment>Music: John H. Hopkins, 1857</comment>
+      <comment>Tune: KINGS OF ORIENT</comment>
+      <comment>Meter: 8.8.8.6. Ref.</comment>
+      <comment>Time signature: 3/8</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Em"/>We three kings of <chord name="B7"/>Orient <chord name="Em"/>are;<br/>Bearing gifts we <chord name="B7"/>traverse a<chord name="Em"/>far<br/>Field and <chord name="D"/>fountain, <chord name="G"/>moor and mountain,<br/><chord name="Am"/>Following <chord name="Em/B"/>yon<chord name="B7"/>der <chord name="Em"/>star.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="D"/>O<chord name="D7"/> <chord name="G"/>star of wonder, <chord name="C"/>star of <chord name="G"/>night,<br/>Star with royal <chord name="C"/>beauty <chord name="G"/>bright,<br/><chord name="Em"/>Westward <chord name="D"/>lead<chord name="G"/>ing, <chord name="C"/>still <chord name="G"/>pro<chord name="D"/>ceed<chord name="G"/>ing,<br/>Guide us to Thy <chord name="C"/>perfect <chord name="G"/>light.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Em"/>Born a King on <chord name="B7"/>Bethlehem's <chord name="Em"/>plain,<br/>Gold I bring to <chord name="B7"/>crown Him a<chord name="Em"/>gain,<br/>King for<chord name="D"/>ever, <chord name="G"/>ceasing never<br/><chord name="Am"/>Over us <chord name="Em/B"/>all <chord name="B7"/>to <chord name="Em"/>reign.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Em"/>Frankincense to <chord name="B7"/>offer have <chord name="Em"/>I;<br/>Incense owns a <chord name="B7"/>Deity <chord name="Em"/>nigh;<br/>Prayer and <chord name="D"/>praising <chord name="G"/>all men raising,<br/><chord name="Am"/>Worship Him, <chord name="Em/B"/>God <chord name="B7"/>on <chord name="Em"/>high.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Em"/>Myrrh is mine; its <chord name="B7"/>bitter per<chord name="Em"/>fume<br/>Breathes a life of <chord name="B7"/>gathering <chord name="Em"/>gloom:<br/>Sorrowing, <chord name="D"/>sighing, <chord name="G"/>bleeding, dying,<br/><chord name="Am"/>Sealed in the <chord name="Em/B"/>stone<chord name="B7"/>cold <chord name="Em"/>tomb.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="Em"/>Glorious now be<chord name="B7"/>hold Him a<chord name="Em"/>rise,<br/>King and God and <chord name="B7"/>sacri<chord name="Em"/>fice;<br/>Alle<chord name="D"/>luia, <chord name="G"/>Alleluia!<br/><chord name="Am"/>Sounds through the <chord name="Em/B"/>earth <chord name="B7"/>and <chord name="Em"/>skies.</lines>
+    </verse>
+  </lyrics>
+</song>

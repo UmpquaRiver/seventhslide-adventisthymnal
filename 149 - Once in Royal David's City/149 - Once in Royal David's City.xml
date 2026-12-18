@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Once in Royal David's City</title>
+    </titles>
+    <authors>
+      <author type="words">Cecil Frances Alexander</author>
+      <author type="music">Henry J. Gauntlett</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="149"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Cecil Frances Alexander, 1848 (1818-1895)</comment>
+      <comment>Music: Henry J. Gauntlett, 1849 (1805-1876)</comment>
+      <comment>Tune: IRBY</comment>
+      <comment>Meter: 8.7.8.7.7.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F/A"/>Once <chord name="C7/G"/>in <chord name="F"/>royal David's <chord name="C7/F"/>cit<chord name="F"/>y<br/>Stood <chord name="Dm"/>a <chord name="F/A"/>lowly <chord name="Gm/Bb"/>cat<chord name="C"/>tle <chord name="F"/>shed,<br/><chord name="F/A"/>Where <chord name="C7/G"/>a <chord name="F"/>mother <chord name="G7/D"/>laid her <chord name="C"/>Ba<chord name="F"/>by<br/>In <chord name="Dm"/>a <chord name="F/A"/>manger <chord name="Gm/Bb"/>for <chord name="C"/>His <chord name="F"/>bed;<br/><chord name="Bb"/>Mary <chord name="F"/>was that <chord name="Gm"/>moth<chord name="C7"/>er <chord name="F"/>mild,<br/><chord name="Bb"/>Je<chord name="Bb/D"/>sus <chord name="C7/F"/>Christ<chord name="F"/> her <chord name="Gm/Bb"/>lit<chord name="C"/>tle <chord name="F"/>Child.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F/A"/>He <chord name="C7/G"/>came <chord name="F"/>down to earth from <chord name="C7/F"/>heav<chord name="F"/>en,<br/>Who <chord name="Dm"/>is <chord name="F/A"/>God and <chord name="Gm/Bb"/>Lord <chord name="C"/>of <chord name="F"/>all,<br/><chord name="F/A"/>And <chord name="C7/G"/>His <chord name="F"/>shelter <chord name="G7/D"/>was a <chord name="C"/>sta<chord name="F"/>ble,<br/>And <chord name="Dm"/>His <chord name="F/A"/>cradle <chord name="Gm/Bb"/>was <chord name="C"/>a <chord name="F"/>stall;<br/><chord name="Bb"/>With the <chord name="F"/>poor, and <chord name="Gm"/>mean, <chord name="C7"/>and <chord name="F"/>lowly,<br/><chord name="Bb"/>Lived <chord name="Bb/D"/>on <chord name="C7/F"/>earth<chord name="F"/> our <chord name="Gm/Bb"/>Sav<chord name="C"/>ior <chord name="F"/>holy.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F/A"/>And <chord name="C7/G"/>through <chord name="F"/>all His wondrous <chord name="C7/F"/>child<chord name="F"/>hood<br/>He <chord name="Dm"/>would <chord name="F/A"/>honor <chord name="Gm/Bb"/>and <chord name="C"/>o<chord name="F"/>bey,<br/><chord name="F/A"/>Love <chord name="C7/G"/>and <chord name="F"/>watch the <chord name="G7/D"/>lowly <chord name="C"/>moth<chord name="F"/>er<br/>In <chord name="Dm"/>whose <chord name="F/A"/>gentle <chord name="Gm/Bb"/>arms <chord name="C"/>He <chord name="F"/>lay.<br/><chord name="Bb"/>Christian <chord name="F"/>children <chord name="Gm"/>all <chord name="C7"/>must <chord name="F"/>be<br/><chord name="Bb"/>Mild, <chord name="Bb/D"/>o<chord name="C7/F"/>be<chord name="F"/>dient, <chord name="Gm/Bb"/>good <chord name="C"/>as <chord name="F"/>He.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F/A"/>And <chord name="C7/G"/>our <chord name="F"/>eyes at last shall <chord name="C7/F"/>see <chord name="F"/>Him,<br/>Through <chord name="Dm"/>His <chord name="F/A"/>own re<chord name="Gm/Bb"/>deem<chord name="C"/>ing <chord name="F"/>love;<br/><chord name="F/A"/>For <chord name="C7/G"/>that <chord name="F"/>Child so <chord name="G7/D"/>dear and <chord name="C"/>gen<chord name="F"/>tle<br/>Is <chord name="Dm"/>our <chord name="F/A"/>Lord in <chord name="Gm/Bb"/>heaven <chord name="C"/>a<chord name="F"/>bove;<br/><chord name="Bb"/>And He <chord name="F"/>leads His <chord name="Gm"/>chil<chord name="C7"/>dren <chord name="F"/>on<br/><chord name="Bb"/>To <chord name="Bb/D"/>the <chord name="C7/F"/>place<chord name="F"/> where <chord name="Gm/Bb"/>He <chord name="C"/>is <chord name="F"/>gone.</lines>
+    </verse>
+  </lyrics>
+</song>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Am I a Soldier of the Cross?</title>
+    </titles>
+    <authors>
+      <author type="words">Isaac Watts</author>
+      <author type="music">Thomas A. Arne</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4 v5 v6</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="609"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Isaac Watts, 1724 (1674-1748)</comment>
+      <comment>Music: ARLINGTON C.M.; Thomas A. Arne, 1762 (1710-1778)</comment>
+      <comment>Tune: ARLINGTON</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Am I a sol<chord name="C7"/>dier <chord name="Dm"/>of the cross,<br/><chord name="C"/>A <chord name="F"/>follower <chord name="C7/G"/>of <chord name="F"/>the <chord name="F/C"/>Lamb?<chord name="C"/><br/><chord name="C7"/>And <chord name="F"/>shall I fear to own His cause?<br/>Or <chord name="Gm/Bb"/>blush to <chord name="F/C"/>speak <chord name="C7"/>His <chord name="F"/>name?</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Must I be car<chord name="C7"/>ried <chord name="Dm"/>to the skies<br/><chord name="C"/>On <chord name="F"/>flowery <chord name="C7/G"/>beds <chord name="F"/>of <chord name="F/C"/>ease,<chord name="C"/><br/><chord name="C7"/>Whilst <chord name="F"/>others fought to win the prize,<br/>And <chord name="Gm/Bb"/>sailed through <chord name="F/C"/>blood<chord name="C7"/>y <chord name="F"/>seas?</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Are there no foes <chord name="C7"/>for <chord name="Dm"/>me to face?<br/><chord name="C"/>Must <chord name="F"/>I not <chord name="C7/G"/>stem <chord name="F"/>the <chord name="F/C"/>flood?<chord name="C"/><br/><chord name="C7"/>Is <chord name="F"/>this vile world a friend of grace,<br/>To <chord name="Gm/Bb"/>help me <chord name="F/C"/>on <chord name="C7"/>to <chord name="F"/>God?</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Sure I must fight <chord name="C7"/>if <chord name="Dm"/>I would reign;<br/><chord name="C"/>In<chord name="F"/>crease my <chord name="C7/G"/>cour<chord name="F"/>age, <chord name="F/C"/>Lord;<chord name="C"/><br/><chord name="C7"/>I'll <chord name="F"/>bear the toil, endure the pain,<br/>Sup<chord name="Gm/Bb"/>ported <chord name="F/C"/>by <chord name="C7"/>Thy <chord name="F"/>word.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="F"/>Thy saints in all <chord name="C7"/>this <chord name="Dm"/>glorious war<br/><chord name="C"/>Shall <chord name="F"/>conquer, <chord name="C7/G"/>though <chord name="F"/>they <chord name="F/C"/>die;<chord name="C"/><br/><chord name="C7"/>They <chord name="F"/>see the triumph from afar,<br/>With <chord name="Gm/Bb"/>faith's dis<chord name="F/C"/>cern<chord name="C7"/>ing <chord name="F"/>eye.</lines>
+    </verse>
+    <verse name="v6">
+      <lines><chord name="F"/>When that illus<chord name="C7"/>trious <chord name="Dm"/>day shall rise,<br/><chord name="C"/>And <chord name="F"/>all Thy <chord name="C7/G"/>ar<chord name="F"/>mies <chord name="F/C"/>shine<chord name="C"/><br/><chord name="C7"/>In <chord name="F"/>robes of victory through the skies,<br/>The <chord name="Gm/Bb"/>glory <chord name="F/C"/>shall <chord name="C7"/>be <chord name="F"/>Thine.</lines>
+    </verse>
+  </lyrics>
+</song>

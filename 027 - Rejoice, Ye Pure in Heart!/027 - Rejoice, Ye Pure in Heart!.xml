@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Rejoice, Ye Pure in Heart!</title>
+    </titles>
+    <authors>
+      <author type="words">Edward H. Plumptre</author>
+      <author type="music">Arthur H. Messiter</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c v4 c v5 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="27"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Edward H. Plumptre, 1865 (1821-1891) alt.</comment>
+      <comment>Music: Arthur H. Messiter, 1883 (1834-1916)</comment>
+      <comment>Tune: MARION</comment>
+      <comment>Meter: S.M. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Re<chord name="C/E"/>joice, ye <chord name="Dm"/>pure <chord name="C"/>in <chord name="F"/>heart!<br/><chord name="A7/E"/>Re<chord name="Dm"/>joice, give thanks, <chord name="G7/D"/>and <chord name="C"/>sing;<br/><chord name="F7"/>Your <chord name="Bb"/>festal <chord name="Dsus4"/>ban<chord name="D"/>ner <chord name="Em7"/>wave <chord name="A7"/>on <chord name="D"/>high,<br/><chord name="Dm7/C"/>The <chord name="Gm/Bb"/>cross of <chord name="Gm7"/>Christ <chord name="F/A"/>your <chord name="C"/>King.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="C"/>Rejoice! Rejoice!<chord name="F"/><br/><chord name="F7/Eb"/>Re<chord name="Bb/D"/>joice, <chord name="F/C"/>give thanks, <chord name="C7"/>and <chord name="F"/>sing!</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>With <chord name="C/E"/>voice as <chord name="Dm"/>full <chord name="C"/>and <chord name="F"/>strong<br/><chord name="A7/E"/>As <chord name="Dm"/>ocean's surg<chord name="G7/D"/>ing <chord name="C"/>praise,<br/><chord name="F7"/>Send <chord name="Bb"/>forth the <chord name="Dsus4"/>stur<chord name="D"/>dy <chord name="Em7"/>hymns <chord name="A7"/>of <chord name="D"/>old,<br/><chord name="Dm7/C"/>The <chord name="Gm/Bb"/>psalms of <chord name="Gm7"/>an<chord name="F/A"/>cient <chord name="C"/>days.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>With <chord name="C/E"/>all the <chord name="Dm"/>an<chord name="C"/>gel <chord name="F"/>choirs,<br/><chord name="A7/E"/>With <chord name="Dm"/>all the saints <chord name="G7/D"/>on <chord name="C"/>earth<br/><chord name="F7"/>Pour <chord name="Bb"/>out the <chord name="Dsus4"/>strains <chord name="D"/>of <chord name="Em7"/>joy <chord name="A7"/>and <chord name="D"/>bliss,<br/><chord name="Dm7/C"/>True <chord name="Gm/Bb"/>rapture, <chord name="Gm7"/>no<chord name="F/A"/>blest <chord name="C"/>mirth.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Yes, <chord name="C/E"/>on through <chord name="Dm"/>life's <chord name="C"/>long <chord name="F"/>path,<br/><chord name="A7/E"/>Still <chord name="Dm"/>chanting as <chord name="G7/D"/>ye <chord name="C"/>go;<br/><chord name="F7"/>From <chord name="Bb"/>youth to <chord name="Dsus4"/>age, <chord name="D"/>by <chord name="Em7"/>night <chord name="A7"/>and <chord name="D"/>day,<br/><chord name="Dm7/C"/>In <chord name="Gm/Bb"/>gladness <chord name="Gm7"/>and <chord name="F/A"/>in <chord name="C"/>woe.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="F"/>Praise <chord name="C/E"/>Him who <chord name="Dm"/>reigns <chord name="C"/>on <chord name="F"/>high,<br/><chord name="A7/E"/>The <chord name="Dm"/>Lord whom we <chord name="G7/D"/>a<chord name="C"/>dore<br/><chord name="F7"/>The <chord name="Bb"/>Father, <chord name="Dsus4"/>Son, <chord name="D"/>and <chord name="Em7"/>Ho<chord name="A7"/>ly <chord name="D"/>Ghost,<br/><chord name="Dm7/C"/>One <chord name="Gm/Bb"/>God for<chord name="Gm7"/>ev<chord name="F/A"/>er<chord name="C"/>more.</lines>
+    </verse>
+  </lyrics>
+</song>

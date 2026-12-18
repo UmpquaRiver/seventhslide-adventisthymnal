@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O for a Faith</title>
+    </titles>
+    <authors>
+      <author type="words">William H. Bathurst</author>
+      <author type="music">Jeremiah Ingalls</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4 v5</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="533"/>
+    </songbooks>
+    <comments>
+      <comment>Words: William H. Bathurst, 1830 (1796-1877)</comment>
+      <comment>Music: NORTHFIELD C.M.; Jeremiah Ingalls (1764-1828)</comment>
+      <comment>Tune: NORTHFIELD</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>O for <chord name="D7"/>a <chord name="G"/>faith that will not <chord name="D"/>shrink,<br/>Though <chord name="G"/>pressed by <chord name="D/F#"/>man<chord name="A7/E"/>y a <chord name="D"/>foe; That <chord name="G"/>will <chord name="Em"/>not tremble <chord name="Am"/>on <chord name="D7"/>the brink Of <chord name="G"/>poverty,<br/>Of <chord name="D7"/>poverty or <chord name="G"/>woe; Of pov<chord name="C"/>er<chord name="G/D"/>ty <chord name="D7"/>or <chord name="G"/>woe;</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>That will <chord name="D7"/>not <chord name="G"/>murmur or com<chord name="D"/>plain<br/>Be<chord name="G"/>neath the <chord name="D/F#"/>chas<chord name="A7/E"/>tening <chord name="D"/>rod,<br/>But <chord name="G"/>in <chord name="Em"/>the hour of <chord name="Am"/>grief <chord name="D7"/>or pain, of <chord name="G"/>grief or pain<br/>Can <chord name="D7"/>lean upon its <chord name="G"/>God; Can lean <chord name="C"/>up<chord name="G/D"/>on <chord name="D7"/>its <chord name="G"/>God.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>A faith <chord name="D7"/>that <chord name="G"/>shines more bright and <chord name="D"/>clear<br/>When <chord name="G"/>tempests <chord name="D/F#"/>rage <chord name="A7/E"/>with<chord name="D"/>out;<br/>That <chord name="G"/>when <chord name="Em"/>in danger <chord name="Am"/>knows <chord name="D7"/>no fear,<br/>knows <chord name="G"/>of no fear,<br/>In <chord name="D7"/>darkness feels no <chord name="G"/>doubt; In dark<chord name="C"/>ness <chord name="G/D"/>feels <chord name="D7"/>no <chord name="G"/>doubt.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>That bears <chord name="D7"/>un<chord name="G"/>moved the world's dread <chord name="D"/>frown,<br/>Nor <chord name="G"/>heeds its <chord name="D/F#"/>scorn<chord name="A7/E"/>ful <chord name="D"/>smile;<br/>That <chord name="G"/>sin's <chord name="Em"/>wild ocean <chord name="Am"/>can<chord name="D7"/>not drown, no, <chord name="G"/>cannot drown,<br/>Nor <chord name="D7"/>its soft arts be<chord name="G"/>guile;<br/>Nor its <chord name="C"/>soft <chord name="G/D"/>arts <chord name="D7"/>be<chord name="G"/>guile.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="G"/>Lord, give <chord name="D7"/>me <chord name="G"/>such a faith as <chord name="D"/>this,<br/>And <chord name="G"/>then, what<chord name="D/F#"/>e'er <chord name="A7/E"/>may <chord name="D"/>come<br/>I'll <chord name="G"/>taste <chord name="Em"/>e'en here the <chord name="Am"/>hal<chord name="D7"/>lowed bliss,<br/>the <chord name="G"/>hallowed bliss<br/>Of <chord name="D7"/>an eternal <chord name="G"/>home;<br/>Of an <chord name="C"/>e<chord name="G/D"/>ter<chord name="D7"/>nal <chord name="G"/>home.</lines>
+    </verse>
+  </lyrics>
+</song>

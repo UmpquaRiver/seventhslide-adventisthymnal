@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>What Heavenly Music</title>
+    </titles>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="452"/>
+    </songbooks>
+    <comments>
+      <comment>Words: James White's Hymns for God's Peculiar People . . ., 1849</comment>
+      <comment>Music: From Hymns and Tunes, 1886</comment>
+      <comment>Tune: HEAVENLY MUSIC</comment>
+      <comment>Meter: 11.11.12.11.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>What heavenly <chord name="F/C"/>mu<chord name="C"/>sic <chord name="C7"/>steals <chord name="Dm"/>o<chord name="Gm/Bb"/>ver <chord name="C"/>the <chord name="F"/>sea!<br/>Entrancing the <chord name="F/C"/>sens<chord name="C"/>es <chord name="C7"/>like <chord name="Dm"/>sweet <chord name="Gm/Bb"/>mel<chord name="C7"/>o<chord name="F"/>dy!<br/><chord name="C"/>'Tis the voice of the <chord name="F"/>angels <chord name="Gm/Bb"/>borne soft<br/>on <chord name="Bb/D"/>the <chord name="F/C"/>air;<chord name="C"/><br/><chord name="F"/>For me they are <chord name="F/C"/>sing<chord name="C"/>ing;<br/><chord name="C7"/>their <chord name="Dm"/>wel<chord name="Gm/Bb"/>come <chord name="C7"/>I <chord name="F"/>hear.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>On the banks of old <chord name="F/C"/>Jor<chord name="C"/>dan, <chord name="C7"/>here <chord name="Dm"/>gaz<chord name="Gm/Bb"/>ing <chord name="C"/>I <chord name="F"/>stand,<br/>And earnestly <chord name="F/C"/>long<chord name="C"/>ing, <chord name="C7"/>I <chord name="Dm"/>stretch <chord name="Gm/Bb"/>forth <chord name="C7"/>my <chord name="F"/>hand;<br/><chord name="C"/>Send a convoy of <chord name="F"/>angels, <chord name="Gm/Bb"/>dear Jesus, <chord name="Bb/D"/>I <chord name="F/C"/>pray!<chord name="C"/><br/><chord name="F"/>Let me join that sweet <chord name="F/C"/>mu<chord name="C"/>sic; <chord name="C7"/>come, <chord name="Dm"/>take <chord name="Gm/Bb"/>me <chord name="C7"/>a<chord name="F"/>way.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Though dark are the <chord name="F/C"/>wa<chord name="C"/>ters <chord name="C7"/>and <chord name="Dm"/>rough <chord name="Gm/Bb"/>is <chord name="C"/>the <chord name="F"/>wave,<br/>If Jesus per<chord name="F/C"/>mit, <chord name="C"/>the <chord name="C7"/>wild <chord name="Dm"/>surg<chord name="Gm/Bb"/>es <chord name="C7"/>I'll <chord name="F"/>brave;<br/><chord name="C"/>For that heavenly <chord name="F"/>music <chord name="Gm/Bb"/>hath ravished <chord name="Bb/D"/>me <chord name="F/C"/>so,<chord name="C"/><br/><chord name="F"/>I must join in that <chord name="F/C"/>cho<chord name="C"/>rus!<br/><chord name="C7"/>I'll <chord name="Dm"/>go! <chord name="Gm/Bb"/>let <chord name="C7"/>me <chord name="F"/>go!</lines>
+    </verse>
+  </lyrics>
+</song>
