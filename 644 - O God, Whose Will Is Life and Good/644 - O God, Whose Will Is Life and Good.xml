@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>O God, Whose Will Is Life and Good</title>
+    </titles>
+    <authors>
+      <author type="words">Hardwicke D. Rawnsley</author>
+      <author type="music">Jeremiah Clark</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="644"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Hardwicke D. Rawnsley (1851-1920) alt.</comment>
+      <comment>Music: BISHOPTHORPE C.M.; Jeremiah Clark, 1700 (1669-1707)</comment>
+      <comment>Tune: BISHOPTHORPE</comment>
+      <comment>Meter: C.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C/E"/>O <chord name="F"/>God, whose <chord name="C7/Bb"/>will<chord name="Bb"/> is <chord name="F/C"/>life <chord name="C7/Bb"/>and <chord name="F/A"/>good<br/><chord name="C7/G"/>For <chord name="F"/>all of <chord name="Dm7"/>mor<chord name="C7/E"/><chord name="F"/>tal breath:<chord name="C"/><br/><chord name="Cm"/>U<chord name="D7"/>nite in <chord name="Gm"/>bonds of <chord name="C7"/>servant<chord name="F"/>-hood<br/><chord name="C/E"/>All <chord name="F"/>those who <chord name="Bb"/>strive<chord name="F/C"/> <chord name="C"/>with <chord name="F"/>death.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C/E"/>Make <chord name="F"/>strong their <chord name="C7/Bb"/>hands<chord name="Bb"/><br/>and <chord name="F/C"/>hearts <chord name="C7/Bb"/>and <chord name="F/A"/>wills<br/><chord name="C7/G"/>To <chord name="F"/>drive dis<chord name="Dm7"/>ease<chord name="C7/E"/> <chord name="F"/>afar,<chord name="C"/><br/><chord name="Cm"/>To <chord name="D7"/>strive a<chord name="Gm"/>gainst the <chord name="C7"/>body's <chord name="F"/>ills<br/><chord name="C/E"/>And <chord name="F"/>wage Your <chord name="Bb"/>heal<chord name="F/C"/><chord name="C"/>ing <chord name="F"/>war.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C/E"/>By <chord name="F"/>healing <chord name="C7/Bb"/>of<chord name="Bb"/> the <chord name="F/C"/>sick <chord name="C7/Bb"/>and <chord name="F/A"/>blind,<br/><chord name="C7/G"/>Christ's <chord name="F"/>mercy <chord name="Dm7"/>they<chord name="C7/E"/> <chord name="F"/>proclaim,<chord name="C"/><br/><chord name="Cm"/>Make <chord name="D7"/>known the <chord name="Gm"/>great phy<chord name="C7"/>sician's <chord name="F"/>mind,<br/><chord name="C/E"/>Af<chord name="F"/>firm the <chord name="Bb"/>Sav<chord name="F/C"/><chord name="C"/>ior's <chord name="F"/>name.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="C/E"/>Be<chord name="F"/>fore them <chord name="C7/Bb"/>set<chord name="Bb"/> Your <chord name="F/C"/>gra<chord name="C7/Bb"/>cious <chord name="F/A"/>will,<br/><chord name="C7/G"/>That <chord name="F"/>they, with <chord name="Dm7"/>heart<chord name="C7/E"/> <chord name="F"/>and soul,<chord name="C"/><br/><chord name="Cm"/>To <chord name="D7"/>You may <chord name="Gm"/>conse<chord name="C7"/>crate their <chord name="F"/>skill<br/><chord name="C/E"/>And <chord name="F"/>make the <chord name="Bb"/>suf<chord name="F/C"/><chord name="C"/>ferer <chord name="F"/>whole.</lines>
+    </verse>
+  </lyrics>
+</song>

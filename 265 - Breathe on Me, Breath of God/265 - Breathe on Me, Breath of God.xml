@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Breathe on Me, Breath of God</title>
+    </titles>
+    <authors>
+      <author type="words">Edwin Hatch</author>
+      <author type="music">Joseph Harker</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>Db</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="265"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Edwin Hatch, 1878 (1835-1889)</comment>
+      <comment>Music: Joseph Harker, 1914 (1880-1970)</comment>
+      <comment>Tune: PARACLETE</comment>
+      <comment>Meter: S.M.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Db"/>Breathe on me, <chord name="Dbdim7"/>Breath <chord name="Db"/>of God,<br/><chord name="Gb"/>Fill <chord name="Ab7/C"/>me <chord name="Db"/>with <chord name="Bbm6"/>life <chord name="Eb7"/>a<chord name="Ab"/>new,<br/>That I may <chord name="Ab7"/>love what Thou <chord name="Adim7"/>dost <chord name="Bbm"/>love,<br/>And <chord name="Gb"/>do what <chord name="Fm/Ab"/>Thou <chord name="Ab7"/>wouldst <chord name="Db"/>do.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Db"/>Breathe on me, <chord name="Dbdim7"/>Breath <chord name="Db"/>of God,<br/><chord name="Gb"/>Un<chord name="Ab7/C"/>til <chord name="Db"/>my <chord name="Bbm6"/>heart <chord name="Eb7"/>is <chord name="Ab"/>pure,<br/>Until with <chord name="Ab7"/>Thee I will <chord name="Adim7"/>one <chord name="Bbm"/>will,<br/>To <chord name="Gb"/>do and <chord name="Fm/Ab"/>to <chord name="Ab7"/>en<chord name="Db"/>dure.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Db"/>Breathe on me, <chord name="Dbdim7"/>Breath <chord name="Db"/>of God,<br/><chord name="Gb"/>Till <chord name="Ab7/C"/>I <chord name="Db"/>am <chord name="Bbm6"/>whol<chord name="Eb7"/>ly <chord name="Ab"/>Thine,<br/>Until this <chord name="Ab7"/>earthly part <chord name="Adim7"/>of <chord name="Bbm"/>me<br/>Glows <chord name="Gb"/>with Thy <chord name="Fm/Ab"/>fire <chord name="Ab7"/>di<chord name="Db"/>vine.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Db"/>Breathe on me, <chord name="Dbdim7"/>Breath <chord name="Db"/>of God,<br/><chord name="Gb"/>So <chord name="Ab7/C"/>shall <chord name="Db"/>I <chord name="Bbm6"/>con<chord name="Eb7"/>stant <chord name="Ab"/>be,<br/>And live with <chord name="Ab7"/>Thee the per<chord name="Adim7"/>fect <chord name="Bbm"/>life<br/>Of <chord name="Gb"/>Thine e<chord name="Fm/Ab"/>ter<chord name="Ab7"/>ni<chord name="Db"/>ty.</lines>
+    </verse>
+  </lyrics>
+</song>

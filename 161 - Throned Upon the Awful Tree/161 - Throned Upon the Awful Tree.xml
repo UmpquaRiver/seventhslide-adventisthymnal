@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Throned Upon the Awful Tree</title>
+    </titles>
+    <authors>
+      <author type="words">John Ellerton</author>
+      <author type="music">Hugh Davies</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="161"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John Ellerton, 1875 (1826-1893) alt.</comment>
+      <comment>Music: Traditional melody, France and Wales; Adapt. by Hugh Davies, c. 1906 (1844-1907)</comment>
+      <comment>Tune: ARFON</comment>
+      <comment>Meter: 7.7.7.7.7.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Gm"/>Throned up<chord name="D"/>on the <chord name="Gm/Bb"/>aw<chord name="D"/>ful <chord name="Gm"/>tree,<br/><chord name="D7/F#"/>Lamb <chord name="Gm"/>of <chord name="D"/>God, <chord name="Eb"/>Your <chord name="Cm7"/>grief <chord name="Gm/D"/>we<chord name="D"/> <chord name="Gm"/>see.<br/>Dark<chord name="D/F#"/>ness <chord name="Gm"/>veils Your <chord name="Am7"/>an<chord name="Gm"/>guished <chord name="D"/>face;<br/><chord name="Gm/Bb"/>None its lines <chord name="Gm7/F"/>of <chord name="Cm/Eb"/>woe <chord name="Cm7"/>can <chord name="Gm/D"/>trace.<chord name="D"/><br/><chord name="D7/C"/>None <chord name="Gm/Bb"/>can <chord name="D7/A"/>tell <chord name="D7/C"/>what <chord name="Gm/Bb"/>pangs <chord name="D"/>un<chord name="Gm"/>known<br/><chord name="D7/F#"/>Hold <chord name="Gm"/>You <chord name="D"/>si<chord name="Eb"/>lent <chord name="Cm7"/>and <chord name="Gm/D"/>a<chord name="D7"/><chord name="Gm"/>lone.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Gm"/>Silent <chord name="D"/>through those <chord name="Gm/Bb"/>three <chord name="D"/>dread <chord name="Gm"/>hours,<br/><chord name="D7/F#"/>Wres<chord name="Gm"/>tling <chord name="D"/>with <chord name="Eb"/>the <chord name="Cm7"/>e<chord name="Gm/D"/>vil<chord name="D"/> <chord name="Gm"/>powers,<br/>Left <chord name="D/F#"/>a<chord name="Gm"/>lone with <chord name="Am7"/>hu<chord name="Gm"/>man <chord name="D"/>sin,<br/><chord name="Gm/Bb"/>Gloom around <chord name="Gm7/F"/>You <chord name="Cm/Eb"/>and <chord name="Cm7"/>with<chord name="Gm/D"/>in,<chord name="D"/><br/><chord name="D7/C"/>Till <chord name="Gm/Bb"/>th'ap<chord name="D7/A"/>point<chord name="D7/C"/>ed <chord name="Gm/Bb"/>time <chord name="D"/>is <chord name="Gm"/>nigh,<br/><chord name="D7/F#"/>Till <chord name="Gm"/>the <chord name="D"/>Lamb <chord name="Eb"/>of <chord name="Cm7"/>God <chord name="Gm/D"/>may<chord name="D7"/> <chord name="Gm"/>die.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Gm"/>Hark, that <chord name="D"/>cry that <chord name="Gm/Bb"/>peals <chord name="D"/>a<chord name="Gm"/>loud<br/><chord name="D7/F#"/>Up<chord name="Gm"/>ward <chord name="D"/>through <chord name="Eb"/>the <chord name="Cm7"/>whelm<chord name="Gm/D"/>ing<chord name="D"/> <chord name="Gm"/>cloud!<br/>You, <chord name="D/F#"/>the <chord name="Gm"/>Father's <chord name="Am7"/>on<chord name="Gm"/>ly <chord name="D"/>Son,<br/><chord name="Gm/Bb"/>You, His own <chord name="Gm7/F"/>a<chord name="Cm/Eb"/>noint<chord name="Cm7"/>ed <chord name="Gm/D"/>one,<chord name="D"/><br/><chord name="D7/C"/>You <chord name="Gm/Bb"/>are <chord name="D7/A"/>ask<chord name="D7/C"/>ing— <chord name="Gm/Bb"/>can <chord name="D"/>it <chord name="Gm"/>be?<br/><chord name="D7/F#"/>"Why <chord name="Gm"/>have <chord name="D"/>You <chord name="Eb"/>for<chord name="Cm7"/>sak<chord name="Gm/D"/>en<chord name="D7"/> <chord name="Gm"/>Me?"</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Gm"/>Lord, should <chord name="D"/>fear and <chord name="Gm/Bb"/>an<chord name="D"/>guish <chord name="Gm"/>roll<br/><chord name="D7/F#"/>Dark<chord name="Gm"/>ly <chord name="D"/>o'er <chord name="Eb"/>our <chord name="Cm7"/>sin<chord name="Gm/D"/>ful<chord name="D"/> <chord name="Gm"/>soul,<br/>You, <chord name="D/F#"/>who <chord name="Gm"/>once were <chord name="Am7"/>thus <chord name="Gm"/>be<chord name="D"/>reft<br/><chord name="Gm/Bb"/>That Your own <chord name="Gm7/F"/>might <chord name="Cm/Eb"/>ne'er <chord name="Cm7"/>be <chord name="Gm/D"/>left,<chord name="D"/><br/><chord name="D7/C"/>Teach <chord name="Gm/Bb"/>us <chord name="D7/A"/>by <chord name="D7/C"/>that <chord name="Gm/Bb"/>bit<chord name="D"/>ter <chord name="Gm"/>cry<br/><chord name="D7/F#"/>In <chord name="Gm"/>the <chord name="D"/>gloom <chord name="Eb"/>to <chord name="Cm7"/>know <chord name="Gm/D"/>You<chord name="D7"/> <chord name="Gm"/>nigh.</lines>
+    </verse>
+  </lyrics>
+</song>

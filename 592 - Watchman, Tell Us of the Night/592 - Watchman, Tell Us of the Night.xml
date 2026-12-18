@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Watchman, Tell Us of the Night</title>
+    </titles>
+    <authors>
+      <author type="words">John Bowring</author>
+      <author type="music">Joseph Parry</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">92</tempo>
+    <key>F</key>
+    <verseOrder>v1 v2 v3</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="592"/>
+    </songbooks>
+    <comments>
+      <comment>Words: John Bowring, 1825 (1792-1872) alt. 1972</comment>
+      <comment>Music: ABERYSTWYTH 7.7.7.7.D.; Joseph Parry, 1879 (1841-1903)</comment>
+      <comment>Tune: ABERYSTWYTH</comment>
+      <comment>Meter: 7.7.7.7.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Dm"/>Watchman, tell <chord name="F"/>us <chord name="Dm/A"/>of <chord name="A"/>the <chord name="Dm"/>night,<br/>What <chord name="A/E"/>its <chord name="Dm/F"/>signs <chord name="A7/G"/>of <chord name="Dm/F"/>promise <chord name="A"/>are.<br/><chord name="Dm"/>Traveler, o'er <chord name="F"/>yon <chord name="Dm/A"/>moun<chord name="A"/>tain's <chord name="Dm"/>height,<br/><chord name="A"/>See <chord name="Dm"/>that <chord name="F"/>glo<chord name="C7/G"/>ry<chord name="Dm/A"/>beam<chord name="A"/>ing <chord name="Dm"/>star. <chord name="Bb"/>Watch<chord name="F"/>man, <chord name="Bb"/>does <chord name="C7/G"/>its <chord name="F"/>beau<chord name="C"/>teous<br/><chord name="F"/>ray <chord name="Dm"/>Aught <chord name="A"/>of <chord name="Dm"/>joy <chord name="C"/>or <chord name="F"/>hope<br/><chord name="Am/E"/>fore<chord name="E7"/><chord name="Am"/>tell? <chord name="Bb"/>Traveler, <chord name="F/A"/>yes; it <chord name="Dm"/>brings <chord name="Gm/Bb"/>the <chord name="A"/>day,<br/><chord name="Dm/F"/>Promised day <chord name="F"/>of <chord name="Dm/A"/>Is<chord name="A"/>ra<chord name="Dm"/>el.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Dm"/>Watchman, tell <chord name="F"/>us <chord name="Dm/A"/>of <chord name="A"/>the <chord name="Dm"/>night,<br/>High<chord name="A/E"/>er <chord name="Dm/F"/>yet <chord name="A7/G"/>that <chord name="Dm/F"/>star as<chord name="A"/>cends.<br/><chord name="Dm"/>Traveler, bless<chord name="F"/>ed<chord name="Dm/A"/>ness <chord name="A"/>and <chord name="Dm"/>light,<br/><chord name="A"/>Peace <chord name="Dm"/>and <chord name="F"/>truth <chord name="C7/G"/>its <chord name="Dm/A"/>course <chord name="A"/>por<chord name="Dm"/>tends.<br/><chord name="Bb"/>Watch<chord name="F"/>man, <chord name="Bb"/>will <chord name="C7/G"/>its <chord name="F"/>beams <chord name="C"/>a<chord name="F"/>lone<br/><chord name="Dm"/>Gild <chord name="A"/>the <chord name="Dm"/>spot <chord name="C"/>that <chord name="F"/>gave <chord name="Am/E"/>them<chord name="E7"/> <chord name="Am"/>birth?<br/><chord name="Bb"/>Traveler, <chord name="F/A"/>ages <chord name="Dm"/>are <chord name="Gm/Bb"/>its <chord name="A"/>own;<br/><chord name="Dm/F"/>See, it bursts <chord name="F"/>o'er <chord name="Dm/A"/>all <chord name="A"/>the <chord name="Dm"/>earth.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Dm"/>Watchman, tell <chord name="F"/>us <chord name="Dm/A"/>of <chord name="A"/>the <chord name="Dm"/>night,<br/>For <chord name="A/E"/>the <chord name="Dm/F"/>morn<chord name="A7/G"/>ing <chord name="Dm/F"/>seems to <chord name="A"/>dawn.<br/><chord name="Dm"/>Traveler, dark<chord name="F"/>ness <chord name="Dm/A"/>takes <chord name="A"/>its <chord name="Dm"/>flight,<br/><chord name="A"/>Doubt <chord name="Dm"/>and <chord name="F"/>ter<chord name="C7/G"/>ror <chord name="Dm/A"/>are <chord name="A"/>with<chord name="Dm"/>drawn.<br/><chord name="Bb"/>Watch<chord name="F"/>man, <chord name="Bb"/>let <chord name="C7/G"/>your <chord name="F"/>wan<chord name="C"/>derings <chord name="F"/>cease;<br/><chord name="Dm"/>Has<chord name="A"/>ten <chord name="Dm"/>to <chord name="C"/>your <chord name="F"/>qui<chord name="Am/E"/>et<chord name="E7"/> <chord name="Am"/>home.<br/><chord name="Bb"/>Traveler, <chord name="F/A"/>lo, the <chord name="Dm"/>Prince <chord name="Gm/Bb"/>of <chord name="A"/>Peace,<br/><chord name="Dm/F"/>Lo, the Son <chord name="F"/>of <chord name="Dm/A"/>God <chord name="A"/>is <chord name="Dm"/>come!</lines>
+    </verse>
+  </lyrics>
+</song>

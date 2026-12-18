@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Moment by Moment</title>
+    </titles>
+    <authors>
+      <author type="words">Daniel W. Whittle</author>
+      <author type="music">Mary Whittle</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>F</key>
+    <verseOrder>v1 c v2 c v3 c v4 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="507"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Daniel W. Whittle, 1893 (1840-1901)</comment>
+      <comment>Music: Mary Whittle, 1893</comment>
+      <comment>Meter: 10.10.10.10. Ref.</comment>
+      <comment>Time signature: 3/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="F"/>Dying with Jesus, by <chord name="Bb/F"/>death reck<chord name="Bbm/F"/>oned <chord name="F"/>mine,<br/><chord name="C"/>Liv<chord name="C7"/>ing <chord name="Cdim7"/>with <chord name="C7"/>Jesus, a <chord name="F"/>new <chord name="Bdim7/F"/>life di<chord name="C/E"/>vine,<chord name="C7/E"/><br/><chord name="F"/>Looking to Jesus <chord name="F7/Eb"/>till <chord name="Bb/D"/>glory <chord name="Db7"/>doth <chord name="F/C"/>shine,<br/><chord name="F7"/>Moment by <chord name="Gm/Bb"/>moment, <chord name="G7/B"/>O <chord name="C"/>Lord, I <chord name="C7"/>am <chord name="F"/>Thine.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="F"/>Moment by moment I'm <chord name="C"/>kept in His <chord name="F"/>love;<br/>Moment by mo<chord name="C7"/>ment <chord name="Dm"/>I've <chord name="G7/F"/>life from a<chord name="C"/>bove;<chord name="C7"/><br/><chord name="F"/>Looking to Jesus <chord name="Cm6/Eb"/>till <chord name="D"/>glory <chord name="D7"/>doth <chord name="Gm"/>shine;<br/>Mo<chord name="D7/A"/>ment <chord name="Gm/Bb"/>by moment, <chord name="G7/B"/>O <chord name="C"/>Lord, I <chord name="C7"/>am <chord name="F"/>Thine.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="F"/>Never a trial that <chord name="Bb/F"/>He is <chord name="Bbm/F"/>not <chord name="F"/>there,<br/><chord name="C"/>Nev<chord name="C7"/>er <chord name="Cdim7"/>a <chord name="C7"/>burden that <chord name="F"/>He <chord name="Bdim7/F"/>doth not <chord name="C/E"/>bear,<chord name="C7/E"/><br/><chord name="F"/>Never a sorrow <chord name="F7/Eb"/>that <chord name="Bb/D"/>He doth <chord name="Db7"/>not <chord name="F/C"/>share,<br/><chord name="F7"/>Moment by <chord name="Gm/Bb"/>moment <chord name="G7/B"/>I'm <chord name="C"/>under <chord name="C7"/>His <chord name="F"/>care.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="F"/>Never a heartache, and <chord name="Bb/F"/>never <chord name="Bbm/F"/>a <chord name="F"/>groan,<br/><chord name="C"/>Nev<chord name="C7"/>er <chord name="Cdim7"/>a <chord name="C7"/>teardrop and <chord name="F"/>nev<chord name="Bdim7/F"/>er a <chord name="C/E"/>moan;<chord name="C7/E"/><br/><chord name="F"/>Never a danger <chord name="F7/Eb"/>but <chord name="Bb/D"/>there on <chord name="Db7"/>the <chord name="F/C"/>throne,<br/><chord name="F7"/>Moment by <chord name="Gm/Bb"/>moment <chord name="G7/B"/>He <chord name="C"/>thinks of <chord name="C7"/>His <chord name="F"/>own.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="F"/>Never a weakness that <chord name="Bb/F"/>He doth <chord name="Bbm/F"/>not <chord name="F"/>feel,<br/><chord name="C"/>Nev<chord name="C7"/>er <chord name="Cdim7"/>a <chord name="C7"/>sickness that <chord name="F"/>He <chord name="Bdim7/F"/>cannot <chord name="C/E"/>heal;<chord name="C7/E"/><br/><chord name="F"/>Moment by moment, <chord name="F7/Eb"/>in <chord name="Bb/D"/>woe or <chord name="Db7"/>in <chord name="F/C"/>weal,<br/><chord name="F7"/>Jesus, my <chord name="Gm/Bb"/>Savior, <chord name="G7/B"/>a<chord name="C"/>bides with <chord name="C7"/>me <chord name="F"/>still.</lines>
+    </verse>
+  </lyrics>
+</song>

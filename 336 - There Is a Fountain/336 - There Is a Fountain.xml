@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>There Is a Fountain</title>
+    </titles>
+    <authors>
+      <author type="words">William Cowper</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">100</tempo>
+    <key>Bb</key>
+    <verseOrder>v1 v2 v3 v4 v5 v6</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="336"/>
+    </songbooks>
+    <comments>
+      <comment>Words: William Cowper, 1770 (1731-1800)</comment>
+      <comment>Music: Early American Melody</comment>
+      <comment>Tune: CLEANSING FOUNTAIN</comment>
+      <comment>Meter: C.M.D.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Bb"/>There is a fountain <chord name="Eb"/>filled with <chord name="Bb"/>blood,<br/>Drawn from Immanuel's <chord name="F"/>veins;<br/><chord name="Bb"/>And sinners plunged be<chord name="Eb"/>neath that <chord name="Bb"/>flood,<br/>Lose all their <chord name="F7"/>guilty <chord name="Bb"/>stains,<br/>Lose all their <chord name="F7"/>guilt<chord name="Bb"/>y <chord name="Eb"/>stains,<br/>Lose <chord name="Bb"/>all their guilty <chord name="F"/>stains;<br/><chord name="Bb"/>And sinners plunged be<chord name="Eb"/>neath that <chord name="Bb"/>flood,<br/>Lose all their <chord name="F7"/>guilty <chord name="Bb"/>stains.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="Bb"/>The dying theif re<chord name="Eb"/>joiced to <chord name="Bb"/>see<br/>That fountain in his <chord name="F"/>day;<br/><chord name="Bb"/>And there may I, though <chord name="Eb"/>vile as <chord name="Bb"/>he,<br/>Wash all my <chord name="F7"/>sins a<chord name="Bb"/>way,<br/>Wash all my <chord name="F7"/>sins <chord name="Bb"/>a<chord name="Eb"/>way,<br/>Wash <chord name="Bb"/>all my sins a<chord name="F"/>way;<br/><chord name="Bb"/>And there may I, though <chord name="Eb"/>vile as <chord name="Bb"/>he,<br/>Wash all my <chord name="F7"/>sins a<chord name="Bb"/>way.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="Bb"/>Thou dying Lamb! Thy <chord name="Eb"/>precious <chord name="Bb"/>blood<br/>Shall never lose its <chord name="F"/>power,<br/><chord name="Bb"/>Till all the ransomed <chord name="Eb"/>church of <chord name="Bb"/>God<br/>Are saved, to <chord name="F7"/>sin no <chord name="Bb"/>more,<br/>Are saved, to <chord name="F7"/>sin <chord name="Bb"/>no <chord name="Eb"/>more,<br/>Are <chord name="Bb"/>saved, to sin no <chord name="F"/>more;<br/><chord name="Bb"/>Till all the ransomed <chord name="Eb"/>church of <chord name="Bb"/>God<br/>Are saved, to <chord name="F7"/>sin no <chord name="Bb"/>more.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="Bb"/>E'er since by faith I <chord name="Eb"/>saw the <chord name="Bb"/>stream<br/>Thy flowing wounds sup<chord name="F"/>ply,<br/><chord name="Bb"/>Redeeming love has <chord name="Eb"/>been my <chord name="Bb"/>theme,<br/>And shall be <chord name="F7"/>till I <chord name="Bb"/>die,<br/>And shall be <chord name="F7"/>till <chord name="Bb"/>I <chord name="Eb"/>die,<br/>And <chord name="Bb"/>shall be till I <chord name="F"/>die;<br/><chord name="Bb"/>Redeeming love has <chord name="Eb"/>been my <chord name="Bb"/>theme,<br/>And shall be <chord name="F7"/>till I <chord name="Bb"/>die.</lines>
+    </verse>
+    <verse name="v5">
+      <lines><chord name="Bb"/>Lord, I believe Thou <chord name="Eb"/>hast pre<chord name="Bb"/>pared,<br/>Unworthy though I <chord name="F"/>be,<br/><chord name="Bb"/>For me a blood-bought, <chord name="Eb"/>free re<chord name="Bb"/>ward,<br/>A golden <chord name="F7"/>harp for <chord name="Bb"/>me!<br/>A golden <chord name="F7"/>harp <chord name="Bb"/>for <chord name="Eb"/>me!<br/>A <chord name="Bb"/>golden harp for <chord name="F"/>me!<br/><chord name="Bb"/>For me a blood-bought, <chord name="Eb"/>free re<chord name="Bb"/>ward,<br/>A golden <chord name="F7"/>harp for <chord name="Bb"/>me!</lines>
+    </verse>
+    <verse name="v6">
+      <lines><chord name="Bb"/>There in a nobler, <chord name="Eb"/>sweeter <chord name="Bb"/>song,<br/>I'll sing Thy power to <chord name="F"/>save,<br/><chord name="Bb"/>When this poor lisping, <chord name="Eb"/>stammering <chord name="Bb"/>tongue<br/>Is ransomed <chord name="F7"/>from the <chord name="Bb"/>grave,<br/>Is ransomed <chord name="F7"/>from <chord name="Bb"/>the <chord name="Eb"/>grave,<br/>Is <chord name="Bb"/>ransomed from the <chord name="F"/>grave;<br/><chord name="Bb"/>When this poor lisping, <chord name="Eb"/>stammering <chord name="Bb"/>tongue<br/>Is ransomed <chord name="F7"/>from the <chord name="Bb"/>grave.</lines>
+    </verse>
+  </lyrics>
+</song>

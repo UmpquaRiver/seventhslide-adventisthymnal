@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Let All Mortal Flesh Keep Silence</title>
+    </titles>
+    <authors>
+      <author type="translation" lang="en">Gerard Moultrie</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">76</tempo>
+    <key>F</key>
+    <verseOrder>v1</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="662"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Liturgy of St. James; Tr. by Gerard Moultrie, 1864 (1829-1885)</comment>
+      <comment>Music: PICARDY 8.7.8.7.8.7.; 17th century French carol</comment>
+      <comment>Tune: PICARDY</comment>
+      <comment>Meter: 8.7.8.7.8.7.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="Dm"/>Let all mortal flesh <chord name="Bb"/>keep <chord name="F"/>silence,<br/><chord name="Dm"/>And with <chord name="F7/C"/>fear and <chord name="Bb"/>trembling <chord name="A"/>stand;<br/><chord name="Bb"/>Ponder nothing <chord name="F"/>earth<chord name="Gm7"/>ly <chord name="Dm"/>minded,<br/>For with <chord name="F7/C"/>blessing <chord name="Bb"/>in His<chord name="C7/Bb"/> <chord name="F"/>hand,<br/><chord name="D/F#"/>Christ our God to <chord name="Gm"/>earth de<chord name="Dm"/>scend<chord name="C"/>eth,<br/><chord name="Dm/F"/>Our full homage <chord name="Gm"/>to <chord name="C"/>de<chord name="F/A"/><chord name="Dm"/>mand.<br/><chord name="Gm"/>A<chord name="D"/>men.</lines>
+    </verse>
+  </lyrics>
+</song>

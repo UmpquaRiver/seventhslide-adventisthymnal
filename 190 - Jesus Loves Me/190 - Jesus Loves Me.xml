@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>Jesus Loves Me</title>
+    </titles>
+    <authors>
+      <author type="words">Anna B. Warner</author>
+      <author type="music">William B. Bradbury</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">96</tempo>
+    <key>C</key>
+    <verseOrder>v1 c v2 c v3 c</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="190"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Anna B. Warner (1827-1915) alt.</comment>
+      <comment>Music: William B. Bradbury, 1862 (1816-1868)</comment>
+      <comment>Tune: BRADBURY</comment>
+      <comment>Meter: 7.7.7.7. Ref.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="C"/>Jesus loves <chord name="G"/>me! <chord name="C"/>this <chord name="G7/D"/>I <chord name="C/E"/>know,<br/><chord name="F"/>For the Bible tells <chord name="G/C"/>me so;<br/><chord name="C"/>Little ones <chord name="G"/>to <chord name="C"/>Him <chord name="G7/D"/>be<chord name="C/E"/>long,<br/><chord name="F"/>They <chord name="Dm"/>are <chord name="C/E"/>weak, <chord name="F"/>but <chord name="C/G"/>He <chord name="G7"/>is <chord name="C"/>strong.</lines>
+    </verse>
+    <verse name="c">
+      <lines><chord name="C"/>Yes, Jesus <chord name="F"/>loves me!<br/><chord name="C/E"/>Yes, Je<chord name="D7/A"/>sus <chord name="C/G"/>loves <chord name="G"/>me!<chord name="G7/F"/><br/><chord name="C/E"/>Yes, Jesus <chord name="F"/>loves me!<br/><chord name="Dm7"/>The <chord name="C/E"/>Bi<chord name="F"/>ble <chord name="C/G"/>tells <chord name="G7"/>me <chord name="C"/>so.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="C"/>Jesus loves <chord name="G"/>me! <chord name="C"/>He <chord name="G7/D"/>who <chord name="C/E"/>died<br/><chord name="F"/>Heaven's gate to o<chord name="G/C"/>pen wide:<br/><chord name="C"/>He will wash <chord name="G"/>a<chord name="C"/>way <chord name="G7/D"/>my <chord name="C/E"/>sin,<br/><chord name="F"/>Let <chord name="Dm"/>His <chord name="C/E"/>lit<chord name="F"/>tle <chord name="C/G"/>child <chord name="G7"/>come <chord name="C"/>in.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="C"/>Jesus, take <chord name="G"/>this <chord name="C"/>heart <chord name="G7/D"/>of <chord name="C/E"/>mine,<br/><chord name="F"/>Make it pure and whol<chord name="G/C"/>ly Thine;<br/><chord name="C"/>On the cross <chord name="G"/>You <chord name="C"/>died <chord name="G7/D"/>for <chord name="C/E"/>me,<br/><chord name="F"/>I <chord name="Dm"/>will <chord name="C/E"/>love <chord name="F"/>and <chord name="C/G"/>live <chord name="G7"/>for <chord name="C"/>Thee.</lines>
+    </verse>
+  </lyrics>
+</song>

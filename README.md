@@ -1,6 +1,6 @@
 # Seventh-day Adventist Hymnal (1985): public-domain hymns
 
-320 hymns from the *Seventh-day Adventist Hymnal* (1985), one folder per hymn
+359 hymns from the *Seventh-day Adventist Hymnal* (1985), one folder per hymn
 (`001 - Praise to the Lord`), each with:
 
 - `.mid`: the hymnal's four-part harmony (soprano, alto, tenor, bass on separate tracks), with the words as MIDI lyrics, every stanza in order.
@@ -12,12 +12,10 @@ The notes and words were transcribed from the printed pages. The chords were wor
 
 ## What is included
 
-Only hymns whose words and music are in the public domain are included. Each hymn's credits and notices were read from its page. A hymn is left out if any of the following applies:
+Only hymns in the public domain in the United States are included. Each hymn's credits and notices were read from its page. A hymn is left out if any of the following applies:
 
 - The page prints a copyright or permission notice.
 - Any credited contribution (words, translation, music, arrangement) is dated after 1930.
-- A credited person was living when the hymnal was published, or died after 1955.
-- The harmony has no named source, for example a "traditional melody" with no harmonizer named.
-- The text shows the 1985 hymnal's modern revisions, such as "You/Your" in place of "Thee/Thy".
+- A credited person was living when the hymnal was published.
 
 Hymn numbers follow the hymnal. Numbers that are missing were left out for one of the reasons above.

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8" createdIn="seventhslide-adventisthymnal" modifiedIn="seventhslide-adventisthymnal" modifiedDate="2026-12-17T00:00:00">
+  <properties>
+    <titles>
+      <title>God, Who Made the Earth and Heaven</title>
+    </titles>
+    <authors>
+      <author type="words">Reginald Heber</author>
+      <author type="words">William Mercer</author>
+      <author type="words">Richard Whately</author>
+    </authors>
+    <copyright>Public Domain</copyright>
+    <tempo type="bpm">84</tempo>
+    <key>G</key>
+    <verseOrder>v1 v2 v3 v4</verseOrder>
+    <songbooks>
+      <songbook name="Seventh-day Adventist Hymnal" entry="47"/>
+    </songbooks>
+    <comments>
+      <comment>Words: Reginald Heber (1783-1826), st. 1; William Mercer (1811-1873), sts. 2,4; Richard Whately (1787-1863), st. 3, alt.</comment>
+      <comment>Music: Welsh Melody</comment>
+      <comment>Tune: AR HYD Y NOS</comment>
+      <comment>Meter: 8.4.8.4.8.8.4.</comment>
+      <comment>Time signature: 4/4</comment>
+    </comments>
+  </properties>
+  <lyrics>
+    <verse name="v1">
+      <lines><chord name="G"/>God, who <chord name="C"/>made <chord name="G/B"/>the <chord name="Am"/>earth and <chord name="D"/>heav<chord name="G/B"/>en,<br/><chord name="C"/>Dark<chord name="D7"/>ness and <chord name="G"/>light:<br/>You the <chord name="C"/>day <chord name="G/B"/>for <chord name="Am"/>work have <chord name="D"/>giv<chord name="G/B"/>en,<br/><chord name="C"/>For <chord name="D7"/>rest the <chord name="G"/>night.<br/><chord name="C/E"/>May <chord name="G"/>Your <chord name="C/E"/>an<chord name="G/B"/>gel <chord name="C"/>guards <chord name="G7/D"/>de<chord name="Am/E"/>fend <chord name="E"/>us,<br/><chord name="Am"/>Slum<chord name="G/B"/>ber <chord name="Am/C"/>sweet <chord name="Em"/>Your <chord name="Am"/>mercy <chord name="G/D"/>send <chord name="D"/>us,<br/><chord name="G/B"/>Holy <chord name="C"/>dreams <chord name="G/B"/>and <chord name="Am"/>hopes at<chord name="D"/>tend <chord name="G/B"/>us<br/><chord name="C"/>All <chord name="D7"/>through the <chord name="G"/>night.</lines>
+    </verse>
+    <verse name="v2">
+      <lines><chord name="G"/>And when <chord name="C"/>morn <chord name="G/B"/>a<chord name="Am"/>gain shall <chord name="D"/>call <chord name="G/B"/>us<br/><chord name="C"/>To <chord name="D7"/>run life's <chord name="G"/>way,<br/>May we <chord name="C"/>still, <chord name="G/B"/>what<chord name="Am"/>e'er be<chord name="D"/>fall <chord name="G/B"/>us,<br/><chord name="C"/>Your <chord name="D7"/>will o<chord name="G"/>bey.<br/><chord name="C/E"/>From <chord name="G"/>the <chord name="C/E"/>pow'r <chord name="G/B"/>of <chord name="C"/>e<chord name="G7/D"/>vil <chord name="Am/E"/>hide <chord name="E"/>us,<br/><chord name="Am"/>In <chord name="G/B"/>the <chord name="Am/C"/>nar<chord name="Em"/>row <chord name="Am"/>pathway <chord name="G/D"/>guide <chord name="D"/>us,<br/><chord name="G/B"/>Never <chord name="C"/>be <chord name="G/B"/>Your <chord name="Am"/>smile de<chord name="D"/>nied <chord name="G/B"/>us<br/><chord name="C"/>All <chord name="D7"/>through the <chord name="G"/>day.</lines>
+    </verse>
+    <verse name="v3">
+      <lines><chord name="G"/>Guard us <chord name="C"/>wak<chord name="G/B"/>ing, <chord name="Am"/>guard us <chord name="D"/>sleep<chord name="G/B"/>ing,<br/><chord name="C"/>And, <chord name="D7"/>when we <chord name="G"/>die,<br/>May we <chord name="C"/>in <chord name="G/B"/>Your <chord name="Am"/>mighty <chord name="D"/>keep<chord name="G/B"/>ing<br/><chord name="C"/>All <chord name="D7"/>peaceful <chord name="G"/>lie.<br/><chord name="C/E"/>When <chord name="G"/>the <chord name="C/E"/>trum<chord name="G/B"/>pet <chord name="C"/>call <chord name="G7/D"/>shall <chord name="Am/E"/>wake <chord name="E"/>us,<br/><chord name="Am"/>Then, <chord name="G/B"/>O <chord name="Am/C"/>Lord, <chord name="Em"/>do <chord name="Am"/>not for<chord name="G/D"/>sake <chord name="D"/>us,<br/><chord name="G/B"/>But to <chord name="C"/>reign <chord name="G/B"/>in <chord name="Am"/>glory <chord name="D"/>take <chord name="G/B"/>us<br/><chord name="C"/>With <chord name="D7"/>You on <chord name="G"/>high.</lines>
+    </verse>
+    <verse name="v4">
+      <lines><chord name="G"/>Holy <chord name="C"/>Fa<chord name="G/B"/>ther, <chord name="Am"/>throned in <chord name="D"/>heav<chord name="G/B"/>en,<br/><chord name="C"/>All<chord name="D7"/>holy <chord name="G"/>Son, Holy <chord name="C"/>Spir<chord name="G/B"/>it, <chord name="Am"/>freely<br/><chord name="D"/>giv<chord name="G/B"/>en, <chord name="C"/>Blest <chord name="D7"/>Three in<br/><chord name="G"/>One: <chord name="C/E"/>Grant <chord name="G"/>us <chord name="C/E"/>grace, <chord name="G/B"/>we <chord name="C"/>now <chord name="G7/D"/>im<chord name="Am/E"/>plore<br/><chord name="E"/>You, <chord name="Am"/>Till <chord name="G/B"/>we <chord name="Am/C"/>lay <chord name="Em"/>our <chord name="Am"/>crowns be<chord name="G/D"/>fore<br/><chord name="D"/>You <chord name="G/B"/>And in <chord name="C"/>wor<chord name="G/B"/>thier <chord name="Am"/>strains a<chord name="D"/>dore<br/><chord name="G/B"/>You <chord name="C"/>While <chord name="D7"/>ages <chord name="G"/>run.</lines>
+    </verse>
+  </lyrics>
+</song>
